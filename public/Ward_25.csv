@@ -1,0 +1,896 @@
+PROPERTY ID,WARD NAME,MOHALLA NAME,HOUSE NO,OWNER NAME,FATHER NAME,ADDRESS,MOBILE NO,PROPERTY USE AS,OLD HOUSE TAX 2025-2026,HOUSE TAX ARRER 2025-2026,OLD WATER TAX 2025-2026,WATER TAX ARRER 2025-2026,OLD WATER TANK TAX 2025-2026,OLD WATER TANK ARRER 2025-2026
+1,25-Afgnan,Afganan ,1,Hamida,Irshad,Afganan ,9152320650,Residential Self ,66,1205,66,1205,347,1348
+2,25-Afgnan,Afganan ,2,Hasim ,Sharif,Afganan ,9012133440,Residential Self ,77,162,77,162,333,333
+3,25-Afgnan,Afganan ,2,Salim,Rahamtulla,Afganan , -, -,44,699,44,699,0,0
+4,25-Afgnan,Afganan ,A/03,Rumana,Moh. Ahmad Khan,Afganan , -, -,88,0,88,0,0,0
+5,25-Afgnan,Afganan ,A/04,Salim,Rahamtulla,Afganan , -, -,55,873,55,873,0,0
+6,25-Afgnan,Afganan ,A/05,Arshad,Yamin,Afganan ,8279680118,Residential Self ,44,803,44,801,0,0
+7,25-Afgnan,Afganan ,A/06,Yasin,Karamat,Afganan , -, -,0,0,0,0,0,0
+8,25-Afgnan,Afganan ,A/09,Israiel, -,Afganan , -,Residential Self ,198,4640,198,4640,0,0
+9,25-Afgnan,Afganan ,A/10,Nafeesa,Naseem,Afganan ,9588108370,Residential Self ,77,0,77,0,343,0
+10,25-Afgnan,Afganan ,A/11,Nur Ahamad,Seeda,Afganan ,9760328970,Residential Self ,100,306,66,66,0,0
+11,25-Afgnan,Afganan ,A/12,Dilshad,Shabbir,Afganan ,8273239654,Residential Self ,66,0,66,0,0,0
+12,25-Afgnan,Afganan ,A/13,Shafiq,Ajij,Afganan ,8872154084,Residential Self ,70,665,77,471,343,1655
+13,25-Afgnan,Afganan ,A/14,Zarif,Ajij,Afganan ,8872154084,Residential Self ,70,665,77,1407,343,3014
+14,25-Afgnan,Afganan ,A/15,Anis, -,Afganan , -, -,0,0,0,0,0,0
+15,25-Afgnan,Afganan ,A/16,Zarif,Sageer,Afganan ,7217200839,Residential Self ,50,166,55,183,0,0
+16,25-Afgnan,Afganan ,A/17,Gado Ka Makan, -,Afganan , -, -,0,0,0,0,0,0
+17,25-Afgnan,Afganan ,A/18,Shamshad,Mangta,Afganan ,8755567106,Residential Self ,50,50,55,55,365,1765
+18,25-Afgnan,Afganan ,A/19,Nafeesa,Nafees,Afganan , -,Residential Self ,50,476,55,1007,0,0
+19,25-Afgnan,Afganan ,A/17A,Mahmooda,Ramjani,Afganan , -,Residential Self ,55,0,55,0,365,0
+20,25-Afgnan,Afganan ,A/20,Nafeesa,Nafees,Afganan , -,Residential Self ,0,0,0,0,0,0
+21,25-Afgnan,Afganan ,A/21,Ashraf,Rasid,Afganan , -,Residential Self ,55,55,55,55,365,365
+22,25-Afgnan,Afganan ,A/22,Shafikan,Moh. Iqbal,Afganan ,7455962185,Residential Self ,44,0,44,0,376,0
+23,25-Afgnan,Afganan ,A/23,Rashid,Rasid,Afganan , -,Residential Self ,66,1205,66,1205,0,0
+24,25-Afgnan,Afganan ,A/24,Saadiya,Naseem,Afganan , -,Residential Self ,66,1205,66,1205,354,3132
+25,25-Afgnan,Afganan ,A/25,Moh. Ali,Ikram,Afganan , -,Residential Self ,77,909,77,909,343,2324
+26,25-Afgnan,Afganan ,A/26,Hasreen,Isbadin,Afganan , -,Residential Self ,55,524,55,524,0,0
+27,25-Afgnan,Afganan ,A/27,Shabbira,Ninna,Afganan ,8559870210,Residential Self ,264,1610,264,1610,0,0
+28,25-Afgnan,Afganan ,A/28,Masjid Abbubkar,-,Afganan , -,Mosque,0,0,0,0,0,0
+29,25-Afgnan,Afganan ,A/29,Naseem,Ansari,Afganan , -,Residential Self ,65,0,0,0,0,0
+30,25-Afgnan,Afganan ,A/30,Sharif,Yamin,Afganan ,8650452844,Residential Self ,55,55,55,55,365,365
+31,25-Afgnan,Afganan ,A/31,Raisa,Yasin,Afganan ,9997171269,Residential Self ,44,417,48,455,376,2332
+32,25-Afgnan,Afganan ,1,Nousad,Kamyab Ali,Afganan ,9520206692,Residential Self ,73,338,73,428,0,0
+33,25-Afgnan,Afganan ,1/1,Mustakeem,Shabbira,Afganan ,7351809493,Residential Self ,45,276,45,276,375,1815
+34,25-Afgnan,Afganan ,1/1A,Jinda,Habib,Afganan , -,Residential Self ,48,223,48,223,0,0
+35,25-Afgnan,Afganan ,1/A,Salim,Ali Ahmad,Afganan ,9027300537,Residential Self ,45,95,45,95,375,750
+36,25-Afgnan,Afganan ,1/2,Sabra,Habibula,Afganan ,9897549965,Residential Self ,44,0,44,0,376,0
+37,25-Afgnan,Afganan ,1/2A,Islam,Yamin,Afganan , -,Residential Self ,0,0,0,0,0,0
+38,25-Afgnan,Afganan ,1/2A/1,Shahrukh,Ikram,Afganan ,6398017704,Residential Self ,44,204,44,204,376,1464
+39,25-Afgnan,Afganan ,1/B,Raees,Jija Luhar,Afganan ,9896334923,Residential Self ,45,823,45,823,375,3620
+40,25-Afgnan,Afganan ,1/C,Anis Urf Nisa,Eidu Luhar,Afganan ,7818930098,Residential Self ,48,293,48,293,372,1800
+41,25-Afgnan,Afganan ,1/D,Nasro,Karamilahi,Afganan ,8533882072,Residential Self ,46,214,46,558,0,0
+42,25-Afgnan,Afganan ,1/E,Jagveer  V Jagrosan,Antu,Afganan ,9634179234,Commercial  Self ,66,139,66,219,0,0
+43,25-Afgnan,Afganan ,1/F,Kailashon,Ompal,Afganan ,9306102132,Commercial  Self ,48,1454,48,1454,372,4360
+44,25-Afgnan,Afganan ,1/2B,Dilshad,Shabbir,Afganan ,9398767270,Residential Self ,61,470,61,470,354,1710
+45,25-Afgnan,Afganan ,1/2B/1,Kafiya,Akram,Afganan ,7668797284,Residential Self ,0,0,55,1060,0,0
+46,25-Afgnan,Afganan ,1/2B/2,Tofiq,Vahid,Afganan ,7668763327,Residential Self ,44,1045,44,1033,0,0
+47,25-Afgnan,Afganan ,1/2B/3,Nurdeen,Seeda,Afganan ,8439181045,Residential Self ,60,0,66,0,0,0
+48,25-Afgnan,Afganan ,1/2B/4,Inam V Irshad,Shabbir,Afganan ,9997961154,Residential Self ,50,387,55,873,365,3000
+49,25-Afgnan,Afganan ,1/4A,Zakiya,Athar,Afganan , -,Residential Self ,0,0,0,0,0,0
+50,25-Afgnan,Afganan ,1/5A,Maherban,Nazim,Afganan , -,Commercial  Self ,0,0,0,0,0,0
+51,25-Afgnan,Afganan ,1/6A,Rashid,Babban,Afganan , -,Residential Self ,44,1507,48,2476,0,0
+52,25-Afgnan,Afganan ,1/7,Premo,Devi Prakash,Afganan ,7983481521,Residential Self ,80,80,88,88,332,1288
+53,25-Afgnan,Afganan ,1/8,Anis,Amir Ahmad,Afganan , -,Residential Self ,0,0,0,0,0,0
+54,25-Afgnan,Afganan ,1/9,Sinnu Gadda, -,Afganan , -,Open Plot,0,0,0,0,0,0
+55,25-Afgnan,Afganan ,1/10,Khursid V Fareed Urf Balla,Yamin,Afganan , -,Residential Self ,44,802,44,802,0,0
+56,25-Afgnan,Afganan ,1/11,Nafeesa Begum,Intezar,Afganan , -,Residential Self ,110,110,110,110,310,310
+57,25-Afgnan,Afganan ,1/12,Anwar,Ramjani,Afganan , -,Residential Self ,110,110,110,110,0,0
+58,25-Afgnan,Afganan ,1/13,Akbar,Ramjani,Afganan , -,Residential Self ,110,110,110,110,310,310
+59,25-Afgnan,Afganan ,1/14,Saeed,Naseebu,Afganan , -,Residential Self ,0,0,0,0,0,0
+60,25-Afgnan,Afganan ,1/15,Molvi Shokeen,Muda,Afganan , -,Residential Self ,0,0,0,0,0,0
+61,25-Afgnan,Afganan ,1/15A,Anisa,Jinda Hasan,Afganan , -,Residential Self ,55,55,55,55,365,365
+62,25-Afgnan,Afganan ,1/16,Moh. Ahamad,Sharif,Afganan , -,Residential Self ,80,0,80,0,0,0
+63,25-Afgnan,Afganan ,1/17,Sarkari Nalkoop, -,Afganan , -,Residential Self ,0,0,0,0,0,0
+64,25-Afgnan,Afganan ,1/18,Feeka,Khuda Baksh,Afganan , -,Residential Self ,48,2464,61,2476,0,0
+65,25-Afgnan,Afganan ,1/19,Shakil,Sharif,Afganan , -,Residential Self ,61,372,73,489,359,1735
+66,25-Afgnan,Afganan ,1/19C,Jaan Mohd.,Mahboob,Afganan ,9728465100,Residential Self ,73,1160,45,1160,347,2824
+67,25-Afgnan,Afganan ,1/20,Aabid,Jaheer,Afganan ,9045440120,Residential Self ,45,45,264,45,375,375
+68,25-Afgnan,Afganan ,1/21,Moh. Ali,Maksood,Afganan , -,Residential Self ,264,6185,0,6185,0,0
+69,25-Afgnan,Afganan ,1/22,Babu,Sito,Afganan , -,Residential Self ,49,299,0,0,0,0
+70,25-Afgnan,Afganan ,1/23,Sinu Gada, -,Afganan , -,Open Plot,0,0,0,0,0,0
+71,25-Afgnan,Afganan ,1/24,Sabir,Tulla,Afganan , -,Residential Self ,45,530,45,530,375,2613
+72,25-Afgnan,Afganan ,1/25,Shakir,Saddiq,Afganan ,9548141621,Residential Self ,44,519,44,519,0,0
+73,25-Afgnan,Afganan ,1/25B,Leela Gada,-,Afganan , -,Residential Self ,55,1280,55,1289,0,0
+74,25-Afgnan,Afganan ,1/26,Saeed,Tulla,Afganan ,8791114847,Residential Self ,45,530,45,530,375,2580
+75,25-Afgnan,Afganan ,1/27,Naseem,-,Afganan , -,Residential Self ,0,0,0,0,0,0
+76,25-Afgnan,Afganan ,1/28,Kalu,Bashir,Afganan ,9012129235,Residential Self ,660,2185,660,2185,0,0
+77,25-Afgnan,Afganan ,1/28A,Kalu,Bashir,Afganan ,9012129235,Commercial  Self ,528,1748,528,1748,0,0
+78,25-Afgnan,Afganan ,1/28B,Kalu,Bashir,Afganan ,9012129235,Commercial  Self ,660,2185,660,2185,0,0
+79,25-Afgnan,Afganan ,1/28C,Kalu,Bashir,Afganan ,9012129235,Commercial  Self ,660,2185,660,2185,0,0
+80,25-Afgnan,Afganan ,1/28D,Kalu,Bashir,Afganan ,9012129235,Commercial  Self ,660,2185,660,2185,0,0
+81,25-Afgnan,Afganan ,1/28E,Kalu,Bashir,Afganan ,9012129235,Commercial  Self ,660,2185,660,2185,0,0
+82,25-Afgnan,Afganan ,1/28F,Kalu,Bashir,Afganan ,9012129235,Commercial  Self ,660,2185,660,2185,0,0
+83,25-Afgnan,Afganan ,1/28G,Kalu,Bashir,Afganan ,9012129235,Commercial  Self ,0,0,0,0,0,0
+84,25-Afgnan,Afganan ,1/28H,Kalu,Bashir,Afganan ,9012129235,Commercial  Self ,0,0,0,0,0,0
+85,25-Afgnan,Afganan ,1/28I,Kalu,Bashir,Afganan ,9012129235,Commercial  Self ,0,0,0,0,0,0
+86,25-Afgnan,Afganan ,1/29,Kalu,Bashir,Afganan ,9012129235,Commercial  Self ,73,348,73,0,0,0
+87,25-Afgnan,Afganan ,1/30,Dasa,Mullan,Afganan ,9045417999,Residential Self ,44,520,44,337,376,3368
+88,25-Afgnan,Afganan ,1/31,Mustkeem,Mahmud,Afganan , -,Open Plot,48,877,48,597,0,0
+89,25-Afgnan,Afganan ,1/31A,Mukeem,Mahmud,Afganan ,9045546747,Residential Self ,55,55,55,0,0,0
+90,25-Afgnan,Afganan ,1/31B,"Sayyada W/O Salim, Salim S/O Ali Ahmad", -,Afganan ,9027300537,Residential Self ,44,0,44,44,376,0
+91,25-Afgnan,Afganan ,1/31C,Vaheed,Ali Ahmad,Afganan ,9557791726,Residential Self ,0,0,0,0,0,0
+92,25-Afgnan,Afganan ,1/31D,Mahmood,Bundu,Afganan ,9045566747,Residential Self ,44,1033,44,565,0,0
+93,25-Afgnan,Afganan ,1/31E,Rafeeq,Iddu,Afganan ,8439600414,Residential Self ,66,404,66,404,354,1710
+94,25-Afgnan,Afganan ,Jan-32,Salimudeen,Mamudeen,Afganan ,8533882072,Residential Self ,46,0,46,0,0,0
+95,25-Afgnan,Afganan ,Jan-33,Chatra,Dinna,Afganan ,9634253811,Residential Self ,46,0,46,0,0,0
+96,25-Afgnan,Afganan ,1/33A,Chatra,Jitta,Afganan ,9634253811,Residential Self ,66,0,66,0,354,0
+97,25-Afgnan,Afganan ,1/33B,Nasro,Karmilahi,Afganan , -,Residential Self ,44,339,48,840,0,0
+98,25-Afgnan,Afganan ,Jan-34,Sushil,Sardara,Afganan ,8126896423,Residential Self ,110,671,110,671,0,0
+99,25-Afgnan,Afganan ,1/34A,Rajo,Chatra,Afganan ,9691769676,Residential Self ,55,0,55,0,365,0
+100,25-Afgnan,Afganan ,Jan-35,Gopi,Jageera,Afganan ,8923681144,Residential Self ,66,977,66,219,0,0
+101,25-Afgnan,Afganan ,2,Ashok Aadi,Ramgopal,Afganan ,8923681144,Residential Self ,87,423,87,1028,0,0
+102,25-Afgnan,Afganan ,3,Sunderlal,Nakli,Afganan ,8923481118,Residential Self ,55,55,55,55,365,365
+103,25-Afgnan,Afganan ,4,Inder,Nakli,Afganan ,8193954500,Residential Self ,46,0,46,0,420,0
+104,25-Afgnan,Afganan ,5,Prem,Nakli,Afganan ,9045649613,Residential Self ,46,46,46,46,374,374
+105,25-Afgnan,Afganan ,5/2,"Roshanlal S/0 Dasaram, Mamtesh Roshanlal",Dasaram,Afganan ,9719260143,Residential Self ,48,455,48,455,0,0
+106,25-Afgnan,Afganan ,5/2A,Rekha,Omprakash,Afganan ,7520666675,Residential Self ,44,1033,44,1033,0,0
+107,25-Afgnan,Afganan ,5/2B,Ramesh,Tungal,Afganan ,9719260143,Residential Self ,44,268,44,268,0,0
+108,25-Afgnan,Afganan ,5/2D,Nafees,Sharif,Afganan , -,Residential Self ,55,256,55,256,0,0
+109,25-Afgnan,Afganan ,5/2E,Vasila,Manjura,Afganan ,8439661665,Residential Self ,198,3612,198,4127,222,1716
+110,25-Afgnan,Afganan ,5/2F,Ninna,Banda,Afganan , -,Residential Self ,264,873,264,1482,0,0
+111,25-Afgnan,Afganan ,5/3,Ompal,Omma,Afganan ,8937061583,Residential Self ,55,279,55,524,365,2255
+112,25-Afgnan,Afganan ,5/3A,Geeta,Paali,Afganan ,8439668386,Residential Self ,48,48,48,48,372,1096
+113,25-Afgnan,Afganan ,5/3B,"Diya Wo Tilakram, Tilakram So Sadhu",Sadhuram,Afganan ,7351720867,Residential Self ,0,0,0,0,0,0
+114,25-Afgnan,Afganan ,5/4,Inder,Balvir,Afganan , -,Residential Self ,0,0,0,0,0,0
+115,25-Afgnan,Afganan ,5/6,Rishi,Ratan,Afganan , -,Residential Self ,44,44,44,44,376,2076
+116,25-Afgnan,Afganan ,5/7,Raju,Hukumchand,Afganan ,7818834973,Residential Self ,46,46,46,46,374,1810
+117,25-Afgnan,Afganan ,5/8,Kamlesh,Chandra,Afganan ,9837203909,Residential Self ,165,165,165,165,255,255
+118,25-Afgnan,Afganan ,5/9,Bhopal,Jai Singh,Afganan ,9045676862,Residential Self ,44,44,44,44,376,1108
+119,25-Afgnan,Afganan ,5/10,Baby,Madanlal,Afganan ,9548383974,Residential Self ,110,0,110,1853,0,0
+120,25-Afgnan,Afganan ,5/11,Ramde Wale,-,Afganan , -,Open Plot,0,0,0,0,0,0
+121,25-Afgnan,Afganan ,5/12,Pathano Wala Plat,-,Afganan , -,Open Plot,0,0,0,0,0,0
+122,25-Afgnan,Afganan ,5/13,Plat Ansari,-,Afganan , -,Open Plot,0,0,0,0,0,0
+123,25-Afgnan,Afganan ,5/14,Ramde Wale,-,Afganan , -,Open Plot,0,0,0,0,0,0
+124,25-Afgnan,Afganan ,5/15,Jaipal,Malkhan,Afganan ,8267976693,Residential Self ,55,55,55,55,0,0
+125,25-Afgnan,Afganan ,5/16,Sheela,Badluram,Afganan ,7310825726,Residential Self ,48,370,48,565,372,2556
+126,25-Afgnan,Afganan ,5/17,Bhopal,Jai Singh,Afganan ,9045676762,Residential Self ,61,61,61,61,0,0
+127,25-Afgnan,Afganan ,5/18,Mamchand,Jai Singh,Afganan ,9761392274,Residential Self ,48,48,48,48,372,1800
+128,25-Afgnan,Afganan ,6,Sommi,Atmaram,Afganan ,8126879535,Residential Self ,46,45,46,45,374,2064
+129,25-Afgnan,Afganan ,7,Ashok Aadi,-,Afganan , -,Open Plot,50,387,0,0,0,0
+130,25-Afgnan,Afganan ,7/1,Satyapal,Aabheram,Afganan ,6396385412,Residential Self ,44,44,44,44,0,0
+131,25-Afgnan,Afganan ,8,Dharmveer,Aabheram,Afganan ,9634243805,Residential Self ,55,1099,55,1166,365,2500
+132,25-Afgnan,Afganan ,8/1,Pramod,Pratap,Afganan ,9634243705,Residential Self ,55,55,55,55,0,0
+133,25-Afgnan,Afganan ,8/2,Naveen Mistri,Pratap,Afganan ,9927238393,Residential Self ,55,1007,55,1007,0,0
+134,25-Afgnan,Afganan ,8/3,Praveen V Pappu,Pratap,Afganan ,9045309041,Residential Self ,55,183,55,183,365,3000
+135,25-Afgnan,Afganan ,9,Birjo,Tungal,Afganan ,9568427603,Residential Self ,55,524,55,524,365,2255
+136,25-Afgnan,Afganan ,9/1,Harpal,Tungal,Afganan ,9568427603,Residential Self ,55,55,55,55,0,0
+137,25-Afgnan,Afganan ,9/2,Palturam,Aasaram,Afganan ,9458559328,Residential Self ,0,0,0,0,0,0
+138,25-Afgnan,Afganan ,9/3,Palturam,Aasaram,Afganan ,9458559328,Commercial  Self ,0,0,0,0,0,0
+139,25-Afgnan,Afganan ,10,Pirthi,Aasaram,Afganan ,9411930155,Residential Self ,66,307,66,307,354,1376
+140,25-Afgnan,Afganan ,10/1,Palturam,Aasaram,Afganan ,9458559328,Commercial  Self ,44,204,44,204,376,1464
+141,25-Afgnan,Afganan ,10/2,Pirthi,Aasaram,Afganan ,9411930155,Commercial  Self ,77,358,77,358,0,0
+142,25-Afgnan,Afganan ,10/3,Pirthi,Aasaram,Afganan ,9411930155,Commercial  Self ,77,358,77,358,0,0
+143,25-Afgnan,Afganan ,10/4,Pirthi,Aasaram,Afganan ,9411930155,Commercial  Self ,77,358,77,358,0,0
+144,25-Afgnan,Afganan ,10/5,Pirthi,Aasaram,Afganan ,9411930155,Commercial  Self ,77,358,77,358,0,0
+145,25-Afgnan,Afganan ,11,Sompal,Aabheram,Afganan ,9045509322,Residential Self ,48,48,48,48,332,332
+146,25-Afgnan,Afganan ,12,Puran,Aabheram,Afganan ,7818853833,Residential Self ,48,101,48,101,0,0
+147,25-Afgnan,Afganan ,12/1,Dharmveer,Mangal Singh,Afganan ,9761360180,Residential Self ,55,426,55,427,365,2010
+148,25-Afgnan,Afganan ,12/2,Roshanlal,Mangal Singh,Afganan ,8755635773,Residential Self ,77,77,77,77,0,0
+149,25-Afgnan,Afganan ,12/3,Kilasha,Mangal Singh,Afganan ,7818853833,Residential Self ,50,50,50,1184,370,1790
+150,25-Afgnan,Afganan ,13,Nareder,Baburam,Afganan ,9557008968,Residential Self ,48,48,48,48,372,372
+151,25-Afgnan,Afganan ,14,Mahipal,Kaliram,Afganan ,8439714137,Residential Self ,48,0,48,0,352,0
+152,25-Afgnan,Afganan ,14/1,Manga,Kaliram,Afganan ,8439714137,Residential Self ,48,0,48,0,0,0
+153,25-Afgnan,Afganan ,14/2,Mahendra,Kaliram,Afganan ,6396061914,Residential Self ,48,0,48,0,0,0
+154,25-Afgnan,Afganan ,14/3,Rajkumar,Kaliram,Afganan ,6396061914,Residential Self ,48,0,48,0,372,0
+155,25-Afgnan,Afganan ,15,Shabbir ,Raseed,Afganan ,7895463568,Residential Self ,46,0,46,0,420,0
+156,25-Afgnan,Afganan ,16,Shakur,Ruda,Afganan ,7895463568,Residential Self ,46,46,46,1247,374,2120
+157,25-Afgnan,Afganan ,17,Palla,Banwari,Afganan ,7668284832,Residential Self ,46,0,46,0,354,1544
+158,25-Afgnan,Afganan ,17/1,"Anwari Wo Raseed Ahmad, Shabnam Wo Shokeen",Raseed,Afganan ,9389838211,Residential Self ,88,1685,88,1607,0,0
+159,25-Afgnan,Afganan ,17/2,Shabnam,Shokeen,Afganan ,9627079979,Residential Self ,55,1007,55,1007,0,0
+160,25-Afgnan,Afganan ,17/3,Nasreen,Islam,Afganan ,8755191216,Residential Self ,66,69,66,66,0,0
+161,25-Afgnan,Afganan ,17/4,Yamiin,Yasin,Afganan ,9997171269,Residential Self ,44,927,44,927,376,3108
+162,25-Afgnan,Afganan ,17/5,Shabbir,Nuna,Afganan ,9690496355,Residential Self ,0,0,0,0,0,0
+163,25-Afgnan,Afganan ,17/6,Islam S/O Sappo V Saista Wo Islam,Suppo,Afganan ,9690496355,Residential Self ,55,1007,55,1007,0,0
+164,25-Afgnan,Afganan ,17/7,Sajid,Ansari,Afganan , -,Residential Self ,330,7733,330,7733,0,0
+165,25-Afgnan,Afganan ,17/8,Liyakat,Shafi,Afganan ,7817868090,Residential Self ,55,337,55,337,0,0
+166,25-Afgnan,Afganan ,17/10,Anil,Kalu,Afganan ,9639605445,Residential Self ,44,0,44,506,0,0
+167,25-Afgnan,Afganan ,18,Shafiq,Kallu,Afganan , -,Residential Self ,0,0,0,0,0,0
+168,25-Afgnan,Afganan ,18/1,Fika,Raseed,Afganan , -,Residential Self ,30,477,0,0,0,0
+169,25-Afgnan,Afganan ,19,Palla V Manglu,Hukumchand,Afganan ,6397496743,Residential Self ,44,339,44,339,376,1820
+170,25-Afgnan,Afganan ,19/1,Palla,Hukumchand,Afganan ,6397496743,Residential Self ,44,417,44,417,0,0
+171,25-Afgnan,Afganan ,20,Naresh,Samaysingh,Afganan ,8218542412,Residential Self ,44,699,44,699,376,3377
+172,25-Afgnan,Afganan ,21,Ramavtar,Samaysingh,Afganan ,8439993794,Residential Self ,46,153,46,153,0,0
+173,25-Afgnan,Afganan ,22,Kiran,Samaysingh,Afganan ,9045412733,Residential Self ,46,46,46,1733,0,0
+174,25-Afgnan,Afganan ,23,Puran,Samaysingh,Afganan ,7500158733,Residential Self ,46,153,46,153,374,2322
+175,25-Afgnan,Afganan ,24,Manglu,Hukumchand,Afganan ,7500158733,Residential Self ,53,246,53,246,365,1424
+176,25-Afgnan,Afganan ,25,Jagdish,Dataram,Afganan ,7505283241,Residential Self ,61,61,61,61,0,0
+177,25-Afgnan,Afganan ,26,Kafiya Begum,Moh. Farukh,Afganan ,8077001610,Residential Self ,110,1535,46,541,0,0
+178,25-Afgnan,Afganan ,26/2,Mustkeem,Nijamu,Afganan ,9997149394,Residential Self ,46,541,46,2362,0,0
+179,25-Afgnan,Afganan ,26/3,"Saleem, Shameem",Baru,Afganan ,9997149394,Residential Self ,46,2337,46,541,0,0
+180,25-Afgnan,Afganan ,26/4,Jahid,Saddiq,Afganan ,8126935731,Residential Self ,55,426,55,499,0,0
+181,25-Afgnan,Afganan ,26/5,Yasin,Muda,Afganan , -,Residential Self ,46,2362,46,2362,0,0
+182,25-Afgnan,Afganan ,26/7,Nanu,Bishan,Afganan ,8171371058,Residential Self ,44,44,44,44,0,0
+183,25-Afgnan,Afganan ,26/8,Shamina,Salim,Afganan ,8791672478,Residential Self ,528,2451,528,2451,0,0
+184,25-Afgnan,Afganan ,27,Brijpal,Sitaram,Afganan ,9991296455,Residential Self ,45,45,45,1219,0,0
+185,25-Afgnan,Afganan ,28,Sito,Hamira,Afganan ,9991296455,Residential Self ,110,671,110,671,310,1490
+186,25-Afgnan,Afganan ,29,Vijaypal S/O Rama V Sadhuram V Bharanpal S/O Rama,Rama,Afganan ,9991296455,Residential Self ,45,276,45,276,375,1815
+187,25-Afgnan,Afganan ,30,Ragveeri,Baru,Afganan ,9991296455,Residential Self ,45,0,45,0,0,0
+188,25-Afgnan,Afganan ,31,Satish,Mahaveer,Afganan ,9520025942,Residential Self ,48,48,48,48,0,0
+189,25-Afgnan,Afganan ,32,Kishan,Malkhan,Afganan ,9520025942,Residential Self ,45,0,45,105,375,0
+190,25-Afgnan,Afganan ,33,Chota,Ramjilal,Afganan ,9520025942,Residential Self ,0,0,0,0,0,0
+191,25-Afgnan,Afganan ,34,Jagdish,Nakli,Afganan ,9917034083,Residential Self ,88,88,48,48,332,1812
+192,25-Afgnan,Afganan ,35,Baru,Nakli,Afganan ,9917034083,Residential Self ,44,1331,44,1331,0,0
+193,25-Afgnan,Afganan ,36,Shiv Mandir,-,Afganan ,8439146900,Tample,0,0,0,0,420,4140
+194,25-Afgnan,Afganan ,37/A,Chakresh Kumar,Antu,Afganan ,9917919055,Residential Self ,88,0,88,0,332,0
+195,25-Afgnan,Afganan ,37/1,Fool Kumar,Sagar,Afganan ,9897752500,Residential Self ,55,55,55,55,0,0
+196,25-Afgnan,Afganan ,38,Hukumchand,Sudhva,Afganan ,9897752500,Residential Self ,61,202,61,202,0,0
+197,25-Afgnan,Afganan ,39,Bishan,Ratiram,Afganan , -,Residential Self ,48,288,48,370,372,752
+198,25-Afgnan,Afganan ,40,Nakli,Kirparam,Afganan ,7310772267,Residential Self ,42,0,46,214,374,4127
+199,25-Afgnan,Afganan ,41,Kiran,Samaysingh,Afganan ,8630741879,Residential Self ,40,185,44,204,0,0
+200,25-Afgnan,Afganan ,42,Subhas,Samaysingh,Afganan ,8171527936,Residential Self ,44,417,44,417,0,0
+201,25-Afgnan,Afganan ,42/1,Mindu,Jai Singh,Afganan ,8171527936,Residential Self ,55,55,55,55,0,0
+202,25-Afgnan,Afganan ,43,Gangaram,Ratiram,Afganan ,8869040990,Residential Self ,55,55,55,55,0,0
+203,25-Afgnan,Afganan ,44,Ballu Urf Kashiram,Dasaram,Afganan ,8979293112,Residential Self ,55,1007,55,1007,365,3512
+204,25-Afgnan,Afganan ,45,Sarju,Mangal Singh,Afganan ,7017324380,Residential Self ,110,1297,110,1297,310,2260
+205,25-Afgnan,Afganan ,46,Sonna,Sukhveer,Afganan ,9457305792,Residential Self ,0,0,0,0,0,0
+206,25-Afgnan,Afganan ,47,Dharsimgh,Mamchand,Afganan ,8818017978,Residential Self ,55,55,55,55,0,0
+207,25-Afgnan,Afganan ,48,Seva,Mamchand,Afganan ,8818017978,Residential Self ,61,61,61,61,359,359
+208,25-Afgnan,Afganan ,49,Tara,Genda,Afganan ,8279956141,Residential Self ,44,0,44,0,376,0
+209,25-Afgnan,Afganan ,50,"Vinod Kumar,Ramdas",Sevaram,Afganan ,9412582844,Residential Self ,85,811,191,401,335,670
+210,25-Afgnan,Afganan ,51,Buddhan,Kundan,Afganan , -,Residential Self ,110,1298,110,1298,0,0
+211,25-Afgnan,Afganan ,52,Ramviri,Prakash,Afganan , -,Residential Self ,44,339,44,339,0,0
+212,25-Afgnan,Afganan ,53,Kabristan Ansari Biradari,-,Afganan , -,Kabristan,0,0,0,0,0,0
+213,25-Afgnan,Afganan ,54,Alimudeen,Femudeen,Afganan , -,Residential Self ,55,704,55,256,0,0
+214,25-Afgnan,Afganan ,55,Rashida W/O Shabir V Ahsan V Rijwan So. Shabbir,Shabbir,Afganan ,7017520335,Residential Self ,165,347,165,347,0,0
+215,25-Afgnan,Afganan ,55/1,Shahzad,Rafiq Ahamd,Afganan , -,Residential Self ,48,565,48,560,372,4210
+216,25-Afgnan,Afganan ,55/1A,Shabbir Gada,-,Afganan , -,Residential Self ,330,7576,330,7576,0,0
+217,25-Afgnan,Afganan ,55/2,Shamim,Rafiq Ahamd,Afganan ,9084983188,Residential Self ,48,48,48,370,372,372
+218,25-Afgnan,Afganan ,55/3,Naseem,Rafiq Ahamd,Afganan ,9558182192,Residential Self ,110,0,110,0,310,910
+219,25-Afgnan,Afganan ,55/3A,Firoj,Naseem,Afganan ,7505115425,Residential Self ,55,183,55,183,0,0
+220,25-Afgnan,Afganan ,55/4,"Shahina W/O Afjal V Savej Javed S/O Afjal V Kumari Sajiya, Kumari Najiya D/O Afjal",Afjal,Afganan ,9548957023,Residential Self ,44,44,44,44,376,376
+221,25-Afgnan,Afganan ,55/5,Badulla,Ahmadulla,Afganan , -,Residential Self ,73,2236,73,1160,0,0
+222,25-Afgnan,Afganan ,55/6,Sharafat,Suleman,Afganan , -,Open Plot,0,0,0,0,0,0
+223,25-Afgnan,Afganan ,56,Saleem Ahmad,Latif,Afganan ,9896793227,Residential Self ,88,3387,88,3387,332,5064
+224,25-Afgnan,Afganan ,57,Raees,Kalla,Afganan ,8437721833,Residential Self ,73,338,73,338,347,1348
+225,25-Afgnan,Afganan ,58,Inam,Mittu,Afganan ,7217418190,Residential Self ,110,1516,110,1510,310,2260
+226,25-Afgnan,Afganan ,59,Ikbal,Shabbir,Afganan ,8430544183,Residential Self ,66,307,66,307,0,0
+227,25-Afgnan,Afganan ,60,Haji Jareef,Femudeen,Afganan ,9758263456,Residential Self ,97,321,97,321,323,919
+228,25-Afgnan,Afganan ,61,Fatma Begum,Dulla,Afganan ,7417342311,Residential Self ,198,3145,198,3145,0,0
+229,25-Afgnan,Afganan ,61/1,Dilshad,Ahmadulla,Afganan , -,Residential Self ,220,1343,220,1343,200,940
+230,25-Afgnan,Afganan ,61/B/1,Shahdeen S/O Tahir V Mahmud S/O Shahdeen,Shahdeen,Afganan ,9557956189,Residential Self ,55,1007,55,337,0,0
+231,25-Afgnan,Afganan ,61/B/2,Shahdeen S/O Tahir V Mahmud S/O Shahdeen,Shahdeen,Afganan ,9557956189,Residential Self ,66,1547,66,404,0,0
+232,25-Afgnan,Afganan ,62,Gaffar S/O Sattar,Sattar,Afganan , -,Open Plot,0,0,0,0,0,0
+233,25-Afgnan,Afganan ,62/1,Raees V Ahmad S/O Abdula,Abdulla,Afganan , -,Open Plot,0,0,0,0,0,0
+234,25-Afgnan,Afganan ,62/2,Liyakat,Maseta,Afganan , -,Open Plot,0,0,0,0,0,0
+235,25-Afgnan,Afganan ,62/3,Yunus Pathan, -,Afganan , -,Open Plot,0,0,0,0,0,0
+236,25-Afgnan,Afganan ,62/4,Kamil,Salim,Afganan ,9997706686,Residential Self ,198,198,198,198,0,0
+237,25-Afgnan,Afganan ,628/5,Pathan, -,Afganan , -,Open Plot,0,0,0,0,0,0
+238,25-Afgnan,Afganan ,63,Guljar ,Idrees,Afganan ,7417919431,Residential Self ,200,1812,200,1812,372,2052
+239,25-Afgnan,Afganan ,64,Ayyub,Nura,Afganan ,6396321271,Residential Self ,73,1160,73,1160,0,0
+240,25-Afgnan,Afganan ,65,Dilshad,Saddiq,Afganan ,8930763814,Residential Self ,45,349,45,349,0,0
+241,25-Afgnan,Afganan ,66,Nafees,Yasin,Afganan ,9896369462,Residential Self ,88,292,88,1007,332,4940
+242,25-Afgnan,Afganan ,67,Salim,Mustaq,Afganan ,7983642969,Residential Self ,88,409,88,409,332,3572
+243,25-Afgnan,Afganan ,67/1A,Rafiq,Yasin,Afganan ,9756929309,Residential Self ,88,551,88,409,332,1288
+244,25-Afgnan,Afganan ,67/2,Yameen,Yasin,Afganan ,9756929309,Commercial  Self ,145,674,145,674,275,1060
+245,25-Afgnan,Afganan ,67/3,Yameen,Yasin,Afganan ,9756929309,Commercial  Self ,0,0,0,0,0,0
+246,25-Afgnan,Afganan ,67/1,Salim,Yasin,Afganan ,9760652062,Residential Self ,48,841,48,841,372,3064
+247,25-Afgnan,Afganan ,68,Jahida,Shahzad,Afganan ,9729229773,Residential Self ,55,55,55,55,0,0
+248,25-Afgnan,Afganan ,69,Subhash V Ramkumar,Aabheram,Afganan ,8477809298,Residential Self ,45,276,45,276,420,2040
+249,25-Afgnan,Afganan ,70,"Atar Singh,Jaipal Singh",Bhullan Singh,Afganan ,9457858466,Residential Self ,48,48,48,48,372,1096
+250,25-Afgnan,Afganan ,71,Rampal ,Aasharam,Afganan , -,Residential Self ,97,592,97,592,323,1555
+251,25-Afgnan,Afganan ,72,Surajbhan,Sugga,Afganan ,8026143764,Residential Self ,55,337,55,337,365,1765
+252,25-Afgnan,Afganan ,73,Naseem,Yamin,Afganan , -,Residential Self ,55,757,55,756,365,2750
+253,25-Afgnan,Afganan ,73/1,Sattar,Yasin,Afganan ,9368451154,Residential Self ,110,671,110,671,310,1490
+254,25-Afgnan,Afganan ,74,Yusuf,Alladiya,Afganan ,9634511741,Residential Self ,48,293,48,293,372,1800
+255,25-Afgnan,Afganan ,75,Sabir,Sharif,Afganan ,9466494580,Residential Self ,67,409,67,409,353,1705
+256,25-Afgnan,Afganan ,76,Shahdin,Tahir,Afganan , -,Residential Self ,61,372,61,372,420,2040
+257,25-Afgnan,Afganan ,76/1,Shameem,Habib,Afganan ,7417247485,Residential Self ,55,256,55,256,0,0
+258,25-Afgnan,Afganan ,76/2,Jahid,Habib,Afganan ,9528122496,Residential Self ,88,0,88,0,332,0
+259,25-Afgnan,Afganan ,77,Naseem,Habib,Afganan ,9991831619,Residential Self ,48,223,88,223,372,1448
+260,25-Afgnan,Afganan ,78,Nafees,Raseed,Afganan ,9312286014,Residential Self ,198,920,198,920,0,0
+261,25-Afgnan,Afganan ,78/1,Saleem,Raseed,Afganan ,7217264347,Residential Self ,198,922,198,920,0,0
+262,25-Afgnan,Afganan ,79,Naeema,Naseem,Afganan ,9812286054,Residential Self ,66,139,66,139,0,0
+263,25-Afgnan,Afganan ,79/1A,Khalik,Jameel,Afganan ,9759845858,Residential Self ,44,802,44,802,0,0
+264,25-Afgnan,Afganan ,79/2,Anis,Jareef,Afganan ,9997522375,Residential Self ,570,1887,0,1887,0,0
+265,25-Afgnan,Afganan ,79/3,Abdul Hameed,Babu,Afganan ,7668643413,Residential Self ,198,416,198,1210,0,0
+266,25-Afgnan,Afganan ,"79/4, 79/5",Salim,Jareef,Afganan ,8433220575,Residential Self ,198,1428,198,3637,0,0
+267,25-Afgnan,Afganan ,"79/6,","Nasim, Samim",Habib,Afganan ,9991831619,Residential Self ,0,0,0,0,0,0
+268,25-Afgnan,Afganan ,79/7,Faizan,Sabbir,Afganan ,8295835622,Residential Self ,594,3599,330,5283,0,0
+269,25-Afgnan,Afganan ,79/8,Vaseem,Jareef,Afganan ,8126445243,Residential Self ,121,121,121,121,299,299
+270,25-Afgnan,Afganan ,79/9,Nafees,Ninna,Afganan , -,Residential Self ,44,44,44,44,0,0
+271,25-Afgnan,Afganan ,79/10,Saleem,Kalla,Afganan , -,Open Plot,0,0,0,0,0,0
+272,25-Afgnan,Afganan ,79/1,Anis,Jareef,Afganan , -,Open Plot,48,159,48,161,0,0
+273,25-Afgnan,Afganan ,79/11,Raees,Kalla,Afganan , -,Open Plot,0,0,0,0,0,0
+274,25-Afgnan,Afganan ,79/12,Aasif,Habib,Afganan ,9045542354,Residential Self ,73,1160,73,1331,0,0
+275,25-Afgnan,Afganan ,79/13,Anis S/O Hanif Bilkish Wo Anis V Aas Moh. Abdul Ahmad S/0 Anis,Anis,Afganan ,8307769621,Residential Self ,198,4413,198,2838,0,0
+276,25-Afgnan,Afganan ,79/14,Naeem,Jareef,Afganan , -,Residential Self ,55,257,55,257,0,0
+277,25-Afgnan,Afganan ,79/15,Naseer,Naseem,Afganan ,8813933096,Residential Self ,55,426,55,426,0,0
+278,25-Afgnan,Afganan ,79/16,Ruksana,Shahid,Afganan ,7983840436,Residential Self ,66,0,66,0,0,0
+279,25-Afgnan,Afganan ,79/17,Aarif,Habib,Afganan , -,Open Plot,0,0,0,0,0,0
+280,25-Afgnan,Afganan ,80,Shahid,Sharif,Afganan ,8077328206,Residential Self ,80,836,88,1036,332,2236
+281,25-Afgnan,Afganan ,81,Rashid Aadi Khalid V Ninna,Sharif Ahmad,Afganan ,9706095702,Residential Self ,48,370,48,376,0,0
+282,25-Afgnan,Afganan ,81/1,Abdul Kayyum,Saeed,Afganan ,7902035086,Residential Self ,55,55,55,55,0,0
+283,25-Afgnan,Afganan ,"82, 82/1",Salim,Jahid,Afganan ,9320658979,Residential Self ,370,0,176,0,0,0
+284,25-Afgnan,Afganan ,82/2,Shabbir,Bashir,Afganan ,9320658979,Residential Self ,0,0,0,0,0,0
+285,25-Afgnan,Afganan ,82/3,Masjid Chand Wali Ibadatgah,-,Afganan ,8053431159,Mosque,0,0,0,0,0,0
+286,25-Afgnan,Afganan ,82/4,Kaamil,Salim,Afganan ,8630627252,Residential Self ,528,12372,528,12372,0,0
+287,25-Afgnan,Afganan ,82/5,Tahir,Hanif,Afganan , -,Residential Self ,55,1007,55,1289,0,0
+288,25-Afgnan,Afganan ,82/3A,Rashid,Jameel,Afganan ,7417769063,Residential Self ,330,4805,330,5536,0,0
+289,25-Afgnan,Afganan ,82/3B,"Shafiq S/O Rajaullah, Maksooda W/O Shafiq",Rajaulla,Afganan ,9758942936,Residential Self ,198,0,198,0,0,0
+290,25-Afgnan,Afganan ,82/3C,Najir,Bashir,Afganan ,8791885552,Residential Self ,264,982,264,1224,0,0
+291,25-Afgnan,Afganan ,82/3D,Shafiq,Yasin,Afganan ,9917484872,Residential Self ,55,256,55,256,0,0
+292,25-Afgnan,Afganan ,82/3E,Tahir,Shareef,Afganan , -,Residential Self ,55,1290,55,1007,0,0
+293,25-Afgnan,Afganan ,82/3F,Shafiq,Yaseen,Afganan ,9917484872,Residential Self ,55,1007,55,1007,0,0
+294,25-Afgnan,Afganan ,82/6,Salim,Shabbir,Afganan ,8630627252,Residential Self ,198,0,198,4640,0,0
+295,25-Afgnan,Afganan ,82/7,Shamim,Hanif,Afganan , -,Residential Self ,0,0,0,0,0,0
+296,25-Afgnan,Afganan ,82/8,Yasin,Islam,Afganan , -,Residential Self ,0,0,0,0,0,0
+297,25-Afgnan,Afganan ,82/9,Naseem,Ahmad,Afganan , -,Residential Self ,0,0,0,0,0,0
+298,25-Afgnan,Afganan ,82/10,Mahfuj,Naseem,Afganan ,8053835691,Open Plot,0,0,0,0,0,0
+299,25-Afgnan,Afganan ,82/11,Riyasat,Ainudeen,Afganan ,6397464582,Residential Self ,61,372,61,372,359,1735
+300,25-Afgnan,Afganan ,82/12,Umar,Najim,Afganan ,8791885552,Residential Self ,500,3799,500,2612,0,0
+301,25-Afgnan,Afganan ,82/13,Tahira,Aashiq,Afganan ,6397965074,Residential Self ,198,1880,198,1880,222,1254
+302,25-Afgnan,Afganan ,82/14,Kala,Nasra,Afganan ,8273543209,Residential Self ,45,1687,45,1688,0,0
+303,25-Afgnan,Afganan ,82/15,Sharif,Ramjani,Afganan , -,Residential Self ,110,0,110,0,310,310
+304,25-Afgnan,Afganan ,82/16,Naeem,Zahir,Afganan ,9045114409,Residential Self ,0,0,0,0,0,0
+305,25-Afgnan,Afganan ,82/17,Shamim,Zahir,Afganan ,9045114409,Residential Self ,0,0,0,0,0,0
+306,25-Afgnan,Afganan ,82/18,Sajid,Babu,Afganan ,8950033700,Open Plot,0,0,0,0,0,0
+307,25-Afgnan,Afganan ,83,Firdosh,Yunus,Afganan ,7505078225,Residential Self ,61,372,61,3822,420,2040
+308,25-Afgnan,Afganan ,84,Shamshad,Abdul Hamid,Afganan ,9045165011,Residential Self ,198,1210,198,1210,0,0
+309,25-Afgnan,Afganan ,85,Faijab Khan,Kallu Khan,Afganan ,6398387530,Residential Self ,88,1607,88,1607,332,1600
+310,25-Afgnan,Afganan ,85/1,Dilshad Khan,Akhtar,Afganan ,7906500524,Residential Self ,48,293,48,293,0,0
+311,25-Afgnan,Afganan ,86,Yasin,Shamshu,Afganan ,7505118328,Residential Self ,0,0,0,0,0,0
+312,25-Afgnan,Afganan ,87,"Yamin S/O Shamshu, Nafees S/O Nasra",Shamshu,Afganan ,7505118328,Residential Self ,55,650,55,650,0,0
+313,25-Afgnan,Afganan ,88,Ikram,Midda,Afganan ,9045165011,Residential Self ,88,292,88,292,332,976
+314,25-Afgnan,Afganan ,88/1,Ahsan,Middu,Afganan ,9034980968,Residential Self ,300,3452,300,3430,0,0
+315,25-Afgnan,Afganan ,89,Shamshad,Midda,Afganan ,9034980968,Residential Self ,88,538,88,538,332,1600
+316,25-Afgnan,Afganan ,90,Naasir,Mustaq,Afganan ,7417727908,Residential Self ,88,88,88,88,332,332
+317,25-Afgnan,Afganan ,91,Shabbira,Bashir,Afganan ,9896656090,Residential Self ,61,372,0,0,359,1735
+318,25-Afgnan,Afganan ,92,Saalim,Shabbir,Afganan ,9812282139,Residential Self ,61,283,61,570,359,1695
+319,25-Afgnan,Afganan ,93,Nasir,Ali Hasan,Afganan ,9760155721,Residential Self ,61,2276,61,2276,359,4682
+320,25-Afgnan,Afganan ,94,Shahista,Ali Ahmad,Afganan ,8077920604,Residential Self ,19.8,920,198,920,222,848
+321,25-Afgnan,Afganan ,94/1,Anis,Nisar,Afganan ,7027708074,Residential Self ,73,0,73,0,347,0
+322,25-Afgnan,Afganan ,95,Kamil,Salim,Afganan ,8630627252,Residential Self ,48,48,48,48,372,372
+323,25-Afgnan,Afganan ,96,"Ramrati Devi W/O Rosan Boby, Madan S/O Roshan",Roshanlal,Afganan ,8077500474,Residential Self ,88,538,88,538,332,1600
+324,25-Afgnan,Afganan ,97,Fajal,Mustkeem,Afganan ,9084923067,Residential Self ,61,283,61,283,359,1398
+325,25-Afgnan,Afganan ,98,Jagdish Saini,Kala,Afganan ,7895835350,Residential Self ,88,1607,88,1607,332,3116
+326,25-Afgnan,Afganan ,99,Mahboob,Islam,Afganan ,6396168177,Residential Self ,88,2373,88,2373,332,3572
+327,25-Afgnan,Afganan ,100,Saeed,Dulla,Afganan ,9997862402,Residential Self ,55,337,55,337,365,1765
+328,25-Afgnan,Afganan ,101,Naseem Ahmad,Rafiq Ahamd,Afganan ,8053835691,Residential Self ,132,132,132,133,420,420
+329,25-Afgnan,Afganan ,101/1,Naseem Ahmad,Rafiq Ahamd,Afganan ,8053835691,Residential Self ,0,0,0,0,0,0
+330,25-Afgnan,Afganan ,102,Omprakash,Fool Singh,Afganan ,8791216047,Residential Self ,44,417,44,417,0,0
+331,25-Afgnan,Afganan ,103,Jaiprakash,Fool Singh,Afganan ,9897324019,Residential Self ,61,372,61,372,359,1735
+332,25-Afgnan,Afganan ,103/A,Jaiprakash,Fool Singh,Afganan ,9897324019,Residential Self ,88,538,88,538,0,0
+333,25-Afgnan,Afganan ,103/1,Anis Urf Pradhan,Yasin,Afganan ,9557494325,Residential Self ,145,886,145,886,275,1315
+334,25-Afgnan,Afganan ,104,Anis Urf Pradhan,Yasin,Afganan ,9557494325,Residential Self ,85,520,88,538,0,0
+335,25-Afgnan,Afganan ,104/1,Raees,Yasin,Afganan ,9557494325,Residential Self ,145,674,145,674,0,0
+336,25-Afgnan,Afganan ,104/2,Naeem,Yasin,Afganan ,9897474325,Residential Self ,73,338,73,338,347,1348
+337,25-Afgnan,Afganan ,104/2A,Yamin ,Yasin,Afganan ,9557003115,Residential Self ,97,2344,97,2344,323,3232
+338,25-Afgnan,Afganan ,105,Raees,Yasin,Afganan ,7037442273,Residential Self ,97,450,97,450,323,1252
+339,25-Afgnan,Afganan ,106,Maherban,Islam,Afganan ,9027884849,Residential Self ,97,1144,97,592,323,1555
+340,25-Afgnan,Afganan ,106/1,Yasin,Islam,Afganan ,8171177640,Residential Self ,109,229,109,229,311,622
+341,25-Afgnan,Afganan ,107,Nafees,Bashir,Afganan ,9761916361,Residential Self ,73,73,73,73,347,347
+342,25-Afgnan,Afganan ,107/1,Naseem,Bashir,Afganan ,9997539025,Residential Self ,55,337,55,503,365,1165
+343,25-Afgnan,Afganan ,108,Riyasat Thekedar,Ainudeen,Afganan ,8077185499,Residential Self ,48,166,48,159,372,1096
+344,25-Afgnan,Afganan ,109,Noor Ahmad,Banda,Afganan ,9548153540,Residential Self ,88,409,88,409,332,1288
+345,25-Afgnan,Afganan ,110,Hamid,Abdul Rahim,Afganan ,9045446271,Residential Self ,61,283,61,284,359,1396
+346,25-Afgnan,Afganan ,111,Sanaulla Khan,Ahmadulla,Afganan ,9917251993,Residential Self ,48,223,48,223,372,1448
+347,25-Afgnan,Afganan ,112,Sanaulla Khan,Ahmadulla,Afganan ,9917251993,Commercial  Self ,48,223,48,223,0,0
+348,25-Afgnan,Afganan ,113,Sanaulla Khan,Ahmadulla,Afganan ,9917251993,Commercial  Self ,48,223,48,223,0,0
+349,25-Afgnan,Afganan ,114,Sanaulla Khan,Ahmadulla,Afganan ,9917251993,Commercial  Self ,79,367,79,367,0,0
+350,25-Afgnan,Afganan ,115,Khalda Begum,Aslam Khan,Afganan ,9897577025,Residential Self ,250,0,250,0,0,0
+351,25-Afgnan,Afganan ,115/A,Khalda Begum,Aslam Khan,Afganan ,9897577025,Residential Self ,44,0,44,0,0,0
+352,25-Afgnan,Afganan ,115/1,Munfaid Khan,Shamshad Khan,Afganan ,9557494325,Residential Self ,0,0,0,0,0,0
+353,25-Afgnan,Afganan ,116,Munfaid Khan,Shamshad Khan,Afganan ,9557494325,Residential Self ,44,0,44,0,0,0
+354,25-Afgnan,Afganan ,117,Munfaid Khan,Shamshad Khan,Afganan ,9557494325,Commercial  Self ,145,0,145,0,275,0
+355,25-Afgnan,Afganan ,118,Saleem,Zahir,Afganan ,7417816890,Residential Self ,121,933,121,3457,299,4332
+356,25-Afgnan,Afganan ,119,Hanif,Rafiq,Afganan ,9466852676,Residential Self ,61,971,61,971,0,0
+357,25-Afgnan,Afganan ,120,Irshad,Rafiq,Afganan ,8307422474,Residential Self ,88,409,88,411,332,1288
+358,25-Afgnan,Afganan ,121,Shamshad,Rafiq,Afganan ,8053757643,Residential Self ,88,1607,88,1607,332,2896
+359,25-Afgnan,Afganan ,122,Naseem,Rafiq,Afganan ,9528882666,Residential Self ,73,0,73,0,347,0
+360,25-Afgnan,Afganan ,122/1,Naeem,Zahir,Afganan ,8221882264,Residential Self ,264,1610,264,1610,0,0
+361,25-Afgnan,Afganan ,123,Shameem,Zahir,Afganan ,8281882264,Residential Self ,97,3263,97,3283,420,5940
+362,25-Afgnan,Afganan ,124,Shakeel,Najir,Afganan ,9045508876,Residential Self ,0,0,0,0,0,0
+363,25-Afgnan,Afganan ,125,Sajid,Najir,Afganan ,8684809084,Residential Self ,61,721,61,721,0,0
+364,25-Afgnan,Afganan ,126,Jahid Urf Lila,Najir,Afganan ,9756241521,Residential Self ,73,445,73,445,347,1675
+365,25-Afgnan,Afganan ,127,Tahir,Najir,Afganan ,6398363479,Residential Self ,55,256,55,256,365,1420
+366,25-Afgnan,Afganan ,128,Mohammad,Habib,Afganan ,9045288845,Residential Self ,88,185,88,1607,332,2896
+367,25-Afgnan,Afganan ,129,Aarif,Habib,Afganan ,9045288845,Residential Self ,88,1210,88,1210,0,0
+368,25-Afgnan,Afganan ,130,Mahmood,Najir,Afganan ,6396695340,Residential Self ,88,0,88,0,332,0
+369,25-Afgnan,Afganan ,131,Nisar,Samad,Afganan ,8477951280,Residential Self ,85,520,85,520,335,1615
+370,25-Afgnan,Afganan ,132,Bashir,Jarif,Afganan ,9812999567,Residential Self ,67,409,67,409,353,1705
+371,25-Afgnan,Afganan ,132/1,Bashir,Jarif,Afganan ,9812999567,Residential Self ,0,0,61,372,0,0
+372,25-Afgnan,Afganan ,132/2,Imran,Riyasat,Afganan ,8439152039,Residential Self ,61,372,61,372,0,0
+373,25-Afgnan,Afganan ,133,Salim,Sharif,Afganan ,8439152039,Residential Self ,218,1331,218,1331,0,0
+374,25-Afgnan,Afganan ,134,Imran,Riyasat Ali,Afganan ,8439152039,Residential Self ,97,1151,97,592,323,1555
+375,25-Afgnan,Afganan ,135,Zahid,Vajir,Afganan ,8439152039,Residential Self ,61,372,61,372,0,0
+376,25-Afgnan,Afganan ,136,Laeek,Rafiq,Afganan , -,Residential Self ,73,2433,73,4295,0,0
+377,25-Afgnan,Afganan ,137,Gulzar,Alladiya,Afganan ,8791827771,Residential Self ,61,0,61,0,0,0
+378,25-Afgnan,Afganan ,137/1,Gulzar,Alladiya,Afganan ,8791827771,Residential Self ,61,0,61,0,359,0
+379,25-Afgnan,Afganan ,138,Dilshad,Hanif,Afganan ,8053986786,Residential Self ,110,671,110,671,310,1490
+380,25-Afgnan,Afganan ,139,Shafiq,Fika,Afganan ,7818905718,Residential Self ,73,5813,73,4295,0,0
+381,25-Afgnan,Afganan ,139/1,Vajir,Bashir,Afganan ,7818905718,Residential Self ,48,1168,48,293,420,2040
+382,25-Afgnan,Afganan ,140,Dusri Said Mai Gaya, -,Afganan , -, -,0,0,0,0,0,0
+383,25-Afgnan,Afganan ,141,Imran,Riyasat,Afganan ,8439152039,Residential Self ,45,276,45,276,420,2040
+384,25-Afgnan,Afganan ,142,Rashid Aadi S/O Hanif,Hanif,Afganan ,9520859727,Residential Self ,55,337,55,337,365,2010
+385,25-Afgnan,Afganan ,143,Vajir,Bashir,Afganan ,7818905718,Residential Self ,73,1522,73,1522,347,3292
+386,25-Afgnan,Afganan ,144,Intezar,Niyaj,Afganan ,7017831870,Residential Self ,110,671,110,671,310,1492
+387,25-Afgnan,Afganan ,145,Ruksana,Husain Ahmad,Afganan ,7906227794,Residential Self ,66,627,66,627,354,2187
+388,25-Afgnan,Afganan ,146,Lukman Alhak,Iikram Alhak,Afganan ,8439761567,Residential Self ,309,1762,309,1762,335,1300
+389,25-Afgnan,Afganan ,147, -, -,Afganan , -, -,0,0,0,0,0,0
+390,25-Afgnan,Afganan ,148, -, -,Afganan , -, -,0,0,0,0,0,0
+391,25-Afgnan,Afganan ,149,Nafees,Yasin,Afganan ,9917458616,Residential Self ,73,0,73,73,347,347
+392,25-Afgnan,Afganan ,150,Shafiq,Yasin,Afganan ,9917791000,Residential Self ,73,338,73,338,347,1348
+393,25-Afgnan,Afganan ,151,Ramjani,Barkat,Afganan ,9045706482,Residential Self ,66,139,66,139,0,0
+394,25-Afgnan,Afganan ,152,Vaheed,Abdul Rahim,Afganan ,9467503111,Residential Self ,88,88,88,88,332,664
+395,25-Afgnan,Afganan ,"153, 154",Naseer,Rasheed,Afganan ,8053431159,Residential Self ,88,0,88,0,0,0
+396,25-Afgnan,Afganan ,155,Majid,Mustaq,Afganan ,6396845403,Residential Self ,61,372,61,372,359,1735
+397,25-Afgnan,Afganan ,156,Sanaulla Khan,Ahmadulla,Afganan ,9917251993,Residential Self ,66,404,66,404,0,0
+398,25-Afgnan,Afganan ,156/1A,Islam ,Latif,Afganan ,9045611141,Residential Self ,55,256,55,256,0,0
+399,25-Afgnan,Afganan ,156/2,Nafees,Bashir,Afganan , -,Open Plot,44,1033,44,1033,0,0
+400,25-Afgnan,Afganan ,156/2A,Yakub,Nasir,Afganan ,6396416246,Residential Self ,110,510,110,510,310,1200
+401,25-Afgnan,Afganan ,156/3,"Sageer S/O Bashir, Naseem W/O Sagir",Bashir,Afganan ,7082509225,Residential Self ,88,88,88,88,332,332
+402,25-Afgnan,Afganan ,156/4,Shahjaha Begum,Raees,Afganan ,9045100761,Residential Self ,110,2291,110,671,310,2870
+403,25-Afgnan,Afganan ,156/5,Bashir,Jarif,Afganan ,8384822616,Residential Self ,55,4637,55,1290,0,0
+404,25-Afgnan,Afganan ,156/6,Shahid,Saddiq,Afganan ,8006985674,Residential Self ,61,61,88,88,420,420
+405,25-Afgnan,Afganan ,155/1,Rashid,Jameel,Afganan ,9528593610,Residential Self ,61,3382,61,0,0,0
+406,25-Afgnan,Afganan ,156/7,Umardaraj,Najeer,Afganan ,9045043000,Residential Self ,55,1007,55,1313,0,0
+407,25-Afgnan,Afganan ,156/8,Athaulla Khan,Ahmadulla Khan,Afganan ,7417869166,Residential Self ,73,445,73,445,347,1675
+408,25-Afgnan,Afganan ,156/9,Athaulla Khan,Ahmadulla Khan,Afganan ,7417869166,Residential Self ,55,1007,55,1007,0,0
+409,25-Afgnan,Afganan ,157,"Munni W/O Nasra, Khurshid Mursheed S/O Nasra",Nasra,Afganan ,9675185997,Residential Self ,200,1221,200,1526,0,0
+410,25-Afgnan,Afganan ,158,Yamin S/O Habeeb V Faimeeda W/O Yamin,Yamin,Afganan , -,Open Plot,61,283,61,283,359,1396
+411,25-Afgnan,Afganan ,159,Bano,Shamim,Afganan ,8281882264,Residential Self ,73,1542,73,1522,0,0
+412,25-Afgnan,Afganan ,160,Akhlaq V Afjal S/O Sattar,Sattar,Afganan , -,Residential Self ,73,455,73,455,0,0
+413,25-Afgnan,Afganan ,160/1,Kamil,Masita,Afganan , -,Residential Self ,45,276,45,272,375,1815
+414,25-Afgnan,Afganan ,160/2,Imran,Ashvaq,Afganan ,9896016235,Residential Self ,45,210,45,210,375,1460
+415,25-Afgnan,Afganan ,161,Latif,Niyaj,Afganan , -,Residential Self ,48,293,0,0,0,0
+416,25-Afgnan,Afganan ,162,"Nafees, Naseem V Nafees",Bashir,Afganan , -,Residential Self ,73,73,73,73,420,420
+417,25-Afgnan,Afganan ,163,Farid,Ahmdulla,Afganan ,8077339606,Residential Self ,48,48,48,48,420,964
+418,25-Afgnan,Afganan ,164,Naseer,Bashir,Afganan ,8791855720,Residential Self ,61,61,61,61,359,359
+419,25-Afgnan,Afganan ,164/1,Vajir,Bashir,Afganan ,8954808104,Residential Self ,61,283,61,283,359,1396
+420,25-Afgnan,Afganan ,165,Aalim,Latif,Afganan ,9548076837,Residential Self ,88,3281,88,3281,332,4256
+421,25-Afgnan,Afganan ,166,Saalim,Latif,Afganan ,9548076837,Residential Self ,88,538,88,538,332,1600
+422,25-Afgnan,Afganan ,167,Shafiq V Ikbal S/O Rafiq,Rafiq,Afganan ,8279977638,Residential Self ,88,1125,88,2125,332,3806
+423,25-Afgnan,Afganan ,168,Gaffar ,Sattar,Afganan ,8006781101,Residential Self ,48,0,48,0,372,0
+424,25-Afgnan,Afganan ,168/1,Navab,Sattar,Afganan ,8171380996,Commercial  Self ,61,61,61,61,0,0
+425,25-Afgnan,Afganan ,168/2,Navab,Sattar,Afganan ,8171380996,Commercial  Self ,61,61,61,61,0,0
+426,25-Afgnan,Afganan ,168/3,Navab,Sattar,Afganan ,8171380996,Commercial  Self ,61,61,61,61,0,0
+427,25-Afgnan,Afganan ,168/4,Navab,Sattar,Afganan ,8171380996,Commercial  Self ,61,61,61,150,0,0
+428,25-Afgnan,Afganan ,168/5,Navab,Sattar,Afganan ,8171380996,Commercial  Self ,61,61,61,150,0,0
+429,25-Afgnan,Afganan ,169,"Farid, Mahmood, Yakub Shokat, Liyakat, Sharafat S/O Najim",Najim,Afganan ,6395952494,Residential Self ,88,836,88,1399,332,1600
+430,25-Afgnan,Afganan ,170,Bilal,Yamin,Afganan ,6397236165,Residential Self ,1391,1566,48,223,0,0
+431,25-Afgnan,Afganan ,171,Meherban ,Najim,Afganan ,7983401456,Commercial  Self ,48,0,48,0,420,0
+432,25-Afgnan,Afganan ,171/1,Umar,Najim,Afganan ,7906401034,Residential Self ,109,229,109,514,0,0
+433,25-Afgnan,Afganan ,171/2,Umar,Najim,Afganan ,7906401034,Residential Self ,330,693,330,1531,0,0
+434,25-Afgnan,Afganan ,172,Rukkaiya,Ahmadulla ,Afganan , -,Residential Self ,88,680,73,563,0,0
+435,25-Afgnan,Afganan ,173,Rukkaiya,Ahmadulla ,Afganan , -,Residential Self ,88,744,88,680,0,0
+436,25-Afgnan,Afganan ,174,Saini Chopal,Panchayti,Afganan ,8755704610,Panchayat,0,0,0,0,0,0
+437,25-Afgnan,Afganan ,"1,75,176","Ilamchand S/O Sugga V Ramswaroop S/O Rajaram, Dilshad S/O Ahmdulla",Ahmadulla,Afganan ,8445625500,Residential Self ,44,268,44,268,0,0
+438,25-Afgnan,Afganan ,"177, 178 V 179",Dilshad So Ahmdulla,Ahmadulla,Afganan ,8445625500,Residential Self ,118,721,118,721,302,1405
+439,25-Afgnan,Afganan ,180,Lalsingh,Hardvari,Afganan ,8755704610,Residential Self ,55,524,55,0,365,3772
+440,25-Afgnan,Afganan ,181,"Dhanprakash, Rishipal, Dinesh Kumar, Kamal Kumar",Ratan Singh,Afganan ,8650350207,Residential Self ,48,455,48,1001,372,3840
+441,25-Afgnan,Afganan ,182,Lalsingh,Hardvari,Afganan ,7983429931,Residential Self ,48,101,48,101,372,744
+442,25-Afgnan,Afganan ,183,"Tarachand S/O Lijja, Suresh Rajesh S/O Tarachand",Lijja,Afganan ,7078816644,Residential Self ,330,330,330,6555,90,90
+443,25-Afgnan,Afganan ,184,Baleshver,Sukkan,Afganan ,7906995751,Residential Self ,45,67,45,55,420,420
+444,25-Afgnan,Afganan ,184/1,"Chamanlal, Mainpal S/O Shobharam",Shobharam,Afganan ,9027186464,Residential Self ,55,426,55,426,365,2010
+445,25-Afgnan,Afganan ,185,Zakir,Habib,Afganan ,7906401034,Residential Self ,85,1004,85,1004,420,2940
+446,25-Afgnan,Afganan ,185/A,Sajid,Habib,Afganan ,7206512056,Residential Self ,85,3180,85,3180,0,0
+447,25-Afgnan,Afganan ,185/B,"Rashid, Khalid, Aabid S/O Habib V Saida W/O Habib",Habib,Afganan ,8630845831,Residential Self ,85,3207,85,3180,0,0
+448,25-Afgnan,Afganan ,185/1,Shabbir,Habib,Afganan ,9045335941,Residential Self ,48,48,48,48,372,372
+449,25-Afgnan,Afganan ,186,"Sahira Hasan W/O Shahid, Shahid Hasan S/O Shabbir",Shabbir,Afganan ,9897970313,Residential Self ,77,77,77,255,343,2234
+450,25-Afgnan,Afganan ,187,Irshad,Mitto,Afganan ,8684802941,Residential Self ,48,293,48,293,372,1800
+451,25-Afgnan,Afganan ,188,Ramesh Chand,Tugal,Afganan ,9720404023,Residential Self ,88,1053,88,409,332,1288
+452,25-Afgnan,Afganan ,189,Kaliram V Dileram,Biharilal,Afganan ,8881206570,Residential Self ,44,92,44,92,376,752
+453,25-Afgnan,Afganan ,190,Kaliram V Dileram,Biharilal,Afganan ,8881206570,Residential Self ,48,101,48,101,0,0
+454,25-Afgnan,Afganan ,191,Bilal,Kala,Afganan ,9720404023,Residential Self ,48,293,48,293,372,1800
+455,25-Afgnan,Afganan ,192,Intezar,Fajjal,Afganan , -,Residential Self ,48,293,48,293,372,1800
+456,25-Afgnan,Afganan ,193,Surajbhan,Sugga,Afganan , -,Residential Self ,88,538,88,538,332,1600
+457,25-Afgnan,Afganan ,194,Pirthi V Paltu,Aasaram,Afganan ,9411930155,Residential Self ,66,66,66,66,354,354
+458,25-Afgnan,Afganan ,195,Sardara V Bhullan,Simru,Afganan ,9997666828,Residential Self ,48,0,48,0,372,0
+459,25-Afgnan,Afganan ,196,Suresh,Aabheram,Afganan ,9760594430,Residential Self ,264,3556,264,3112,0,0
+460,25-Afgnan,Afganan ,197,Munni ,Farat,Afganan ,9896383596,Residential Self ,66,404,66,905,0,0
+461,25-Afgnan,Afganan ,198,Pirthiram V Palturam S/O Asharam,Asharam,Afganan ,9411930155,Residential Self ,66,1300,66,1205,354,3192
+462,25-Afgnan,Afganan ,199,Ramswaroop,Rajaram,Afganan ,9720073300,Residential Self ,44,417,44,0,376,1240
+463,25-Afgnan,Afganan ,200,Pitam,Genda,Afganan ,9761798816,Residential Self ,44,145,44,145,0,0
+464,25-Afgnan,Afganan ,201,Bhopal Singh S/O Bhulan Singh,Manish S/O Mahipaln Singh,Afganan ,9997666828,Residential Self ,66,186,66,0,0,0
+465,25-Afgnan,Afganan ,202,Fullu,Sugga,Afganan ,9997666828,Residential Self ,55,116,55,116,0,0
+466,25-Afgnan,Afganan ,"203, 203/1, 203/2, 203/3",Sadakat,Shamshad Khan,Afganan , -,Residential Self ,66,404,66,404,354,1710
+467,25-Afgnan,Afganan ,204,Nakli,Kripa,Afganan ,9358587782,Residential Self ,50,0,50,0,370,3300
+468,25-Afgnan,Afganan ,205,Farhana,Nawab,Afganan ,9358587782,Residential Self ,178,958,88,1286,332,1288
+469,25-Afgnan,Afganan ,206,Gulzar,Idrish,Afganan ,8923652138,Commercial  Self ,396,1838,396,1838,60,240
+470,25-Afgnan,Afganan ,207,Shamshad,Ahmadulla,Afganan ,9027442812,Residential Self ,66,307,66,307,359,1376
+471,25-Afgnan,Afganan ,208,Shamshad,Ahmadulla,Afganan ,9027442812,Commercial  Self ,73,338,73,1763,0,0
+472,25-Afgnan,Afganan ,"209, 210",Shamshad,Ahmadulla,Afganan ,9027442812,Commercial  Self ,165,3924,165,3924,0,0
+473,25-Afgnan,Afganan ,211,Shamshad,Ahmadulla,Afganan ,9027442812,Commercial  Self ,66,1547,66,1547,0,0
+474,25-Afgnan,Afganan ,212,Saggo,Sada,Afganan ,8650068146,Residential Self ,45,276,45,279,420,4740
+475,25-Afgnan,Afganan ,212/2,Shamshad,Ahmadulla,Afganan ,9027442812,Commercial  Self ,45,1093,45,1093,0,0
+476,25-Afgnan,Afganan ,213,Tasleem,Hanif,Afganan ,9896400551,Residential Self ,88,292,88,292,332,976
+477,25-Afgnan,Afganan ,214,Vakila,Mangta,Afganan ,8439106005,Residential Self ,73,445,73,445,347,1675
+478,25-Afgnan,Afganan ,214/1,Intezar,Hanif,Afganan ,8930152530,Residential Self ,528,12372,88,2951,0,0
+479,25-Afgnan,Afganan ,215,Sharif,Abdul Rahim,Afganan ,8077509573,Residential Self ,88,538,88,538,332,1894
+480,25-Afgnan,Afganan ,216,Islam Aadi,Hanif,Afganan ,9528965759,Residential Self ,73,73,73,73,347,347
+481,25-Afgnan,Afganan ,217,Nasir,Abdul Rahim,Afganan ,9528965759,Residential Self ,97,592,97,540,323,1555
+482,25-Afgnan,Afganan ,218,Bashir,Abdul Rahim,Afganan ,9997780325,Residential Self ,88,88,88,88,332,332
+483,25-Afgnan,Afganan ,219,Ninna,Abdul Rahim,Afganan ,9458546039,Residential Self ,88,538,88,538,332,1600
+484,25-Afgnan,Afganan ,220,Raeesa,Yasin,Afganan ,7310955016,Residential Self ,55,337,55,337,420,2040
+485,25-Afgnan,Afganan ,221,Rafiq,Sharif,Afganan ,9319901091,Residential Self ,48,293,48,293,372,1800
+486,25-Afgnan,Afganan ,222,Israna,Salam,Afganan ,9897302416,Residential Self ,55,1005,55,1007,0,0
+487,25-Afgnan,Afganan ,223,Shokat,Masita,Afganan ,9897302416,Residential Self ,88,88,88,88,332,332
+488,25-Afgnan,Afganan ,224,Milkiyat Masjid Pathano Wali,-,Afganan ,7417952394,Commercial  Self ,0,0,0,0,0,0
+489,25-Afgnan,Afganan ,225,Milkiyat Masjid Pathano Wali,-,Afganan ,7417952394,Commercial  Self ,0,0,0,0,0,0
+490,25-Afgnan,Afganan ,226,Milkiyat Masjid Pathano Wali,-,Afganan ,7417952394,Commercial  Self ,31,31,0,0,0,0
+491,25-Afgnan,Afganan ,227,Milkiyat Masjid Pathano Wali,-,Afganan ,7417952394,Commercial  Self ,44,44,44,44,0,0
+492,25-Afgnan,Afganan ,228,Masjid Ibadatghah,-,Afganan ,7417952394,Mosque,0,0,0,0,0,0
+493,25-Afgnan,Afganan ,228/1,Milkiyat Masjid Pathano Wali,-,Afganan ,7417952394,Commercial  Self ,61,61,61,261,0,0
+494,25-Afgnan,Afganan ,229,Milkiyat Masjid Pathano Wali,-,Afganan ,7417952394,Commercial  Self ,61,61,61,61,0,0
+495,25-Afgnan,Afganan ,230,Nafis ,Mahmood,Afganan ,9639480802,Residential Self ,61,372,61,372,420,1240
+496,25-Afgnan,Afganan ,230/1,Babu,Baghirath,Afganan , -,Residential Self ,44,145,388,1285,0,0
+497,25-Afgnan,Afganan ,230/1A,Allah Rakha,Mahmood,Afganan ,9639480802,Residential Self ,61,202,61,202,0,0
+498,25-Afgnan,Afganan ,230/2,Shakir,Mahmood,Afganan ,7017055459,Residential Self ,61,61,61,61,0,0
+499,25-Afgnan,Afganan ,231,Liyakat,Masita,Afganan ,9690009085,Residential Self ,79,166,79,166,420,840
+500,25-Afgnan,Afganan ,232,Jahid ,Mahmood,Afganan ,7017082507,Residential Self ,145,1709,145,1708,275,1780
+501,25-Afgnan,Afganan ,233,Jahid ,Mahmood,Afganan ,7017082507,Residential Self ,61,721,61,721,0,0
+502,25-Afgnan,Afganan ,234,Kala Urf Ejaj,Najar Mohammad,Afganan ,9027599856,Residential Self ,88,1607,88,1607,332,2896
+503,25-Afgnan,Afganan ,235,Mustafa,Najar Mohammad,Afganan , -,Residential Self ,45,150,45,150,375,1105
+504,25-Afgnan,Afganan ,236,Kaliram  ,Dileram,Afganan ,8881206570,Residential Self ,48,1001,48,1001,0,0
+505,25-Afgnan,Afganan ,236/1,Fajal,Abulla,Afganan ,7983083109,Residential Self ,48,223,48,223,372,1448
+506,25-Afgnan,Afganan ,236/2,Raees Ahmad,Abulla,Afganan ,6397392971,Residential Self ,48,293,48,293,0,0
+507,25-Afgnan,Afganan ,237,Moh. Shakil,Najir,Afganan ,8439302301,Residential Self ,77,682,77,910,343,2324
+508,25-Afgnan,Afganan ,237/1,Intezar,Najir,Afganan ,9536699494,Residential Self ,44,92,44,92,376,2300
+509,25-Afgnan,Afganan ,237/2,Moh. Rashid,Najir,Afganan ,8307731167,Residential Self ,55,183,55,183,0,0
+510,25-Afgnan,Afganan ,238,Anwar Ahmad,Noor Ahmad,Afganan ,8171724655,Residential Self ,110,848,110,848,420,2340
+511,25-Afgnan,Afganan ,239,Mohd.Mustafa,Liyakat,Afganan ,9690009085,Residential Self ,145,0,145,0,275,0
+512,25-Afgnan,Afganan ,240,Mehtab,Ishaq,Afganan , -,Residential Self ,48,223,48,223,0,0
+513,25-Afgnan,Afganan ,241,Ikbal,Sattar,Afganan , -,Open Plot,0,0,0,0,0,0
+514,25-Afgnan,Afganan ,242,Sharif,Rashid,Afganan ,9997393497,Residential Self ,73,563,73,563,0,0
+515,25-Afgnan,Afganan ,242/1,Shafiq,Gafur,Afganan , -,Residential Self ,462,0,462,0,0,0
+516,25-Afgnan,Afganan ,242/2,Hanif,Noor Mohmmad,Afganan , -, -,0,0,0,0,372,0
+517,25-Afgnan,Afganan ,242/3,Aamir Ahmad,Nur Ahmad,Afganan ,7417758163,Residential Self ,48,877,48,877,372,3584
+518,25-Afgnan,Afganan ,243,Hanif,Midda,Afganan ,9729933515,Residential Self ,61,61,61,61,359,359
+519,25-Afgnan,Afganan ,244,Dilshad,Asgar,Afganan ,9729933515,Residential Self ,0,0,0,0,0,0
+520,25-Afgnan,Afganan ,244/1,Naseera,Nanu,Afganan ,9729933515,Residential Self ,88,1607,88,1603,332,2896
+521,25-Afgnan,Afganan ,245,Ahsan,Ikram,Afganan ,7017082682,Residential Self ,462,11741,462,11820,0,2400
+522,25-Afgnan,Afganan ,246,Ramjani,Nanu,Afganan ,6395803972,Open Plot,61,283,61,369,0,0
+523,25-Afgnan,Afganan ,247,Ahsan,Dulla,Afganan , -,Residential Self ,110,671,110,671,310,1490
+524,25-Afgnan,Afganan ,248,Noordeen,Sukha,Afganan ,7505012568,Residential Self ,48,223,48,223,0,0
+525,25-Afgnan,Afganan ,249,Nisha Begum,Hanif,Afganan ,8630141034,Residential Self ,200,1639,200,1543,0,0
+526,25-Afgnan,Afganan ,250,Haji Ninna,Nijamudeen,Afganan ,9761419490,Residential Self ,88,0,88,0,332,0
+527,25-Afgnan,Afganan ,251,Nafis ,Salla,Afganan ,7060185446,Residential Self ,48,0,48,0,0,0
+528,25-Afgnan,Afganan ,251/1,Anis,Salla,Afganan ,7060185446,Residential Self ,48,0,48,0,420,1640
+529,25-Afgnan,Afganan ,251/2,Ayyub,Salla,Afganan ,7060185446,Residential Self ,45,210,45,211,0,0
+530,25-Afgnan,Afganan ,252,Nasir,Rahaudeen,Afganan ,9548058150,Residential Self ,88,88,88,65,332,332
+531,25-Afgnan,Afganan ,253,Shabir,Nura,Afganan ,8433485246,Residential Self ,88,836,88,538,332,2024
+532,25-Afgnan,Afganan ,254,Saeed,Naseebudeen,Afganan , -,Residential Self ,88,836,88,836,332,2024
+533,25-Afgnan,Afganan ,255,Nusi,Vakil,Afganan , -,Open Plot,55,4630,61,3077,365,1075
+534,25-Afgnan,Afganan ,256,Sageer ,Naseebudeen,Afganan ,8899708482,Residential Self ,55,183,55,183,365,1075
+535,25-Afgnan,Afganan ,257,Bashiran,Gafur,Afganan ,9045208218,Residential Self ,51,51,51,51,420,420
+536,25-Afgnan,Afganan ,258,Janudeen,Moh. Ahmad ,Afganan ,9027485327,Residential Self ,88,538,88,409,332,1288
+537,25-Afgnan,Afganan ,259,Akhatari,Haji Irshad,Afganan , -,Open Plot,48,101,48,101,0,0
+538,25-Afgnan,Afganan ,259/1,Samsida,Sajid,Afganan , -,Residential Self ,55,1782,55,1782,0,0
+539,25-Afgnan,Afganan ,260,Jahurdeen,Nijamudeen,Afganan ,9027772590,Residential Self ,88,0,88,0,332,0
+540,25-Afgnan,Afganan ,261,Yusuf,Jahur,Afganan ,8954076624,Residential Self ,88,409,88,538,332,0
+541,25-Afgnan,Afganan ,262,Aamir Ahmad,Jahur,Afganan ,7895742162,Residential Self ,48,370,48,370,372,2052
+542,25-Afgnan,Afganan ,263,Masjid Bilal Ibadatghah,-,Afganan , -,Mosque,0,0,0,0,420,1706
+543,25-Afgnan,Afganan ,264,Jubaida,Fakhru,Afganan ,7015883314,Residential Self ,88,2648,88,2649,332,3800
+544,25-Afgnan,Afganan ,265,Batul,Sageer,Afganan ,9045614026,Open Plot,44,44,44,44,0,0
+545,25-Afgnan,Afganan ,266,Jameel,Vahid,Afganan ,8232079035,Residential Self ,200,1221,200,1221,332,1600
+546,25-Afgnan,Afganan ,266/1,Akhtar,Vahid,Afganan ,8077107931,Residential Self ,88,1048,88,1036,420,2940
+547,25-Afgnan,Afganan ,267,Hameed,Mammad,Afganan ,9528282467,Residential Self ,88,409,88,1458,332,1288
+548,25-Afgnan,Afganan ,268,Muniba,Sharif,Afganan , -, -,0,0,0,0,420,5172
+549,25-Afgnan,Afganan ,269,Ikbal,Vaheed,Afganan ,9812978438,Residential Self ,48,48,48,48,372,372
+550,25-Afgnan,Afganan ,270,"Yameen S/O Najim, Jahida W/O ",Yameen,Afganan ,8279654566,Residential Self ,88,409,88,409,332,1288
+551,25-Afgnan,Afganan ,271,Gafuran,Yusuf,Afganan ,8279654566,Residential Self ,110,1043,110,1723,420,2640
+552,25-Afgnan,Afganan ,272,"Mohd Imran S/O Gafur, Sajila",Imran,Afganan ,9897446200,Residential Self ,55,1007,55,865,420,3808
+553,25-Afgnan,Afganan ,273,Muniba,Saleem,Afganan ,9045706048,Residential Self ,110,364,110,364,310,910
+554,25-Afgnan,Afganan ,274,Yunus,Hameed,Afganan ,9528159452,Residential Self ,48,48,48,48,372,372
+555,25-Afgnan,Afganan ,275,"Shahid S/O Jaheer,Shabnam W/O",Shahid,Afganan ,7617162019,Residential Self ,48,293,48,866,372,1800
+556,25-Afgnan,Afganan ,276,Jahurdeen,Nijamudeen,Afganan ,9041174566,Residential Self ,66,0,66,0,354,354
+557,25-Afgnan,Afganan ,277,Haji Shakoor,Nijamudeen,Afganan ,9761419490,Residential Self ,66,0,66,0,0,0
+558,25-Afgnan,Afganan ,278,Haji Vahid,Ahmadulla,Afganan ,8791589859,Residential Self ,48,292,48,877,372,3784
+559,25-Afgnan,Afganan ,279,Mustakeem,Ahmadulla,Afganan ,8439414056,Residential Self ,55,778,55,778,0,0
+560,25-Afgnan,Afganan ,279/1,Karim,Ahmadulla,Afganan ,8171835530,Residential Self ,61,971,61,873,0,0
+561,25-Afgnan,Afganan ,279/2,Karim,Ahmadulla,Afganan ,8171835530,Commercial  Self ,66,1051,66,1051,0,0
+562,25-Afgnan,Afganan ,280,Basheer,Vali Mohammad,Afganan ,9012937147,Residential Self ,61,283,61,283,359,1396
+563,25-Afgnan,Afganan ,280/1,Basheer,Vali Mohammad,Afganan ,9012937147,Residential Self ,132,613,132,613,0,0
+564,25-Afgnan,Afganan ,281,"Gafoor,Shakoor,Maksood, Naseem ",Karimulla,Afganan ,9416628821,Residential Self ,48,48,48,48,420,420
+565,25-Afgnan,Afganan ,282,Mohd Usman Urf Sanna,Masita,Afganan ,7455868284,Residential Self ,73,1331,73,1331,347,1458
+566,25-Afgnan,Afganan ,283,Yaseen,Ismail,Afganan ,9027334386,Residential Self ,85,395,85,395,335,985
+567,25-Afgnan,Afganan ,283/1,Yusuf,Ismail,Afganan ,9027334386,Residential Self ,150,0,150,0,320,0
+568,25-Afgnan,Afganan ,284,Jubair Khan,Najbul Rehman Khan,Afganan ,9760749440,Residential Self ,150,0,150,0,270,0
+569,25-Afgnan,Afganan ,285,Ilyas,Gos Mohammad Khan,Afganan ,6396256370,Residential Self ,121,3656,121,3656,299,3532
+570,25-Afgnan,Afganan ,286,Sukeb Khan,Najibur Rehman,Afganan ,9045637515,Residential Self ,200,1897,200,2430,220,1912
+571,25-Afgnan,Afganan ,"28,72,88,289",Saina,Aarif,Afganan ,9045986461,Residential Self ,165,1568,165,1568,255,1485
+572,25-Afgnan,Afganan ,290,Haji Abdul Karim,Ahmadulla,Afganan ,8026911921,Residential Self ,44,1033,44,1033,0,0
+573,25-Afgnan,Afganan ,291,Mukim,Ghasita,Afganan ,8126911921,Residential Self ,88,538,88,88,332,332
+574,25-Afgnan,Afganan ,292,Furkan,Seeda,Afganan ,9548285244,Residential Self ,88,538,88,538,332,3116
+575,25-Afgnan,Afganan ,294,Farhana,Mohd.Imran,Afganan ,7500351582,Residential Self ,61,372,61,372,359,1735
+576,25-Afgnan,Afganan ,295,Uzair,Ramjani,Afganan ,7500351582,Residential Self ,61,283,61,283,359,1396
+577,25-Afgnan,Afganan ,296,Iddu,Mohd Ahmad,Afganan ,7500351582,Residential Self ,61,470,61,470,420,2340
+578,25-Afgnan,Afganan ,293,Milkiyat Masjid Pathano Wali,-,Afganan , -,Mosque,0,0,0,0,0,0
+579,25-Afgnan,Afganan ,297,Sajida,Anees,Afganan ,7217461300,Residential Self ,88,1036,88,538,420,2040
+580,25-Afgnan,Afganan ,298,Nadeem,Shareef,Afganan ,8430051861,Residential Self ,100,100,100,100,320,320
+581,25-Afgnan,Afganan ,299,Umardeen,Banda,Afganan ,9997473756,Residential Self ,73,153,974,2045,0,0
+582,25-Afgnan,Afganan ,299/1,"Mohd Ismail S/O Sallam,Saleem",Basheer,Afganan ,9997473756,Residential Self ,88,538,88,538,332,1600
+583,25-Afgnan,Afganan ,300,Basheer,Hafijulla,Afganan ,7455924374,Residential Self ,88,0,88,0,332,332
+584,25-Afgnan,Afganan ,300/1,Fajal Ilahi,Nasira,Afganan ,9927181632,Residential Self ,110,848,110,848,310,1680
+585,25-Afgnan,Afganan ,300/2,Yameen,Banda,Afganan ,9634516351,Residential Self ,66,510,66,510,0,0
+586,25-Afgnan,Afganan ,300/3,Nafees,Basheer,Afganan ,9915787911,Residential Self ,45,0,44,0,376,0
+587,25-Afgnan,Afganan ,301,Mangta,Ghasita,Afganan ,7895648638,Residential Self ,48,0,48,0,0,0
+588,25-Afgnan,Afganan ,302,Haji Maksood,Ahmadulla,Afganan ,6398466223,Residential Self ,48,238,48,2476,0,0
+589,25-Afgnan,Afganan ,302/1,Haji Maksood,Ahmadulla,Afganan ,6398466223,Residential Self ,66,404,66,1205,372,2079
+590,25-Afgnan,Afganan ,303,Abdul Vaheed,Ahmadulla,Afganan ,7906604032,Residential Self ,110,1043,110,1043,0,0
+591,25-Afgnan,Afganan ,304,Rafeek Ahmad,Ahmadulla,Afganan ,6395803972,Residential Self ,88,0,88,0,420,1240
+592,25-Afgnan,Afganan ,305,Anisa,Asgar,Afganan ,9548285244,Residential Self ,165,2267,165,2267,255,1770
+593,25-Afgnan,Afganan ,306,Ayyub,Jahurdeen,Afganan ,7895722464,Residential Self ,88,292,88,292,332,976
+594,25-Afgnan,Afganan ,306/1,Hajra,Jahurdeen,Afganan ,9045297212,Residential Self ,66,404,66,404,0,0
+595,25-Afgnan,Afganan ,306/1A,Mursaleen,Naseem Ahmad,Afganan ,9997523505,Residential Self ,66,510,66,510,354,1944
+596,25-Afgnan,Afganan ,306/2,Sibudeen,Sharfudeen,Afganan , -,Residential Self ,132,0,132,0,288,0
+597,25-Afgnan,Afganan ,307,Meer Hasan,Ajimulla,Afganan ,8923655892,Residential Self ,91,91,91,555,329,1585
+598,25-Afgnan,Afganan ,307/1,Sageer ,Nasibudeen,Afganan ,8851072418,Residential Self ,73,241,73,241,347,1121
+599,25-Afgnan,Afganan ,308,Hakimudeen,Fimudeen,Afganan ,8126866684,Residential Self ,88,292,88,292,332,976
+600,25-Afgnan,Afganan ,309,Shakil,Chajju,Afganan ,8192003078,Residential Self ,77,0,77,0,343,0
+601,25-Afgnan,Afganan ,309/1,Anisa,Asgar,Afganan ,9045232213,Residential Self ,55,183,55,183,0,0
+602,25-Afgnan,Afganan ,310,"Mohd Mudassir,Mohd Mujammil,Mohd Aabid S/O Yaseen,Rasida W/O Saidudeen, Sanjida",Yaseen,Afganan ,9996418085,Residential Self ,48,388,48,370,420,2744
+603,25-Afgnan,Afganan ,310/A,Baskari,Rasheed,Afganan ,9058095412,Residential Self ,55,1007,55,1007,0,0
+604,25-Afgnan,Afganan ,310/1,Yaseen,Karimulla,Afganan ,9084306351,Residential Self ,48,1278,48,1454,372,4360
+605,25-Afgnan,Afganan ,310/2,Irshad,Allaraji,Afganan ,9870701514,Residential Self ,48,0,48,48,372,372
+606,25-Afgnan,Afganan ,310/3,Nisar,Shamshad,Afganan ,9997867172,Residential Self ,61,61,61,128,359,974
+607,25-Afgnan,Afganan ,311,"Afsari W/O Inamulla, Afsar",Maksood Khan,Afganan ,8392830325,Residential Self ,0,0,0,0,0,0
+608,25-Afgnan,Afganan ,312,"Azeez,Anis",Basheer,Afganan ,7417896819,Residential Self ,88,88,88,185,332,664
+609,25-Afgnan,Afganan ,313,Yameen,Yaseen,Afganan ,8791525531,Residential Self ,48,223,48,565,372,1800
+610,25-Afgnan,Afganan ,314,Mobin,Yaseen,Afganan ,8392830325,Residential Self ,45,1335,45,1515,0,0
+611,25-Afgnan,Afganan ,315,Shakila,Aslam,Afganan ,7055683946,Residential Self ,48,0,48,48,372,372
+612,25-Afgnan,Afganan ,316,Ikbal,Karimulla,Afganan ,8279780840,Residential Self ,44,204,44,339,376,3408
+613,25-Afgnan,Afganan ,317,Irshad,Karimulla,Afganan ,9152320650,Residential Self ,88,88,88,185,332,664
+614,25-Afgnan,Afganan ,317/1,Ikram,Karimulla,Afganan ,8077792847,Residential Self ,73,563,73,692,347,4012
+615,25-Afgnan,Afganan ,318,"Rafeek,Vaheed,Shafeek",Ahmad,Afganan ,7078726338,Residential Self ,88,409,88,538,332,1600
+616,25-Afgnan,Afganan ,319,Irshad,Bhura,Afganan ,9058982060,Residential Self ,44,145,44,204,376,1464
+617,25-Afgnan,Afganan ,320,Shameem,Alenabi,Afganan ,9034159300,Residential Self ,48,293,48,370,372,2052
+618,25-Afgnan,Afganan ,321,Naseem,Alenabi,Afganan ,6395242160,Residential Self ,48,159,48,223,372,1448
+619,25-Afgnan,Afganan ,322,Umardeen,Rasheed Khan,Afganan ,9759653592,Residential Self ,55,865,55,1007,0,0
+620,25-Afgnan,Afganan ,323,Sajid,Banda,Afganan ,9812922968,Residential Self ,48,902,48,1040,372,3580
+621,25-Afgnan,Afganan ,323/1,Yaseen,Banda,Afganan ,8837752642,Residential Self ,48,0,48,293,372,372
+622,25-Afgnan,Afganan ,324,Raseed,Saddik,Afganan ,8791596179,Residential Self ,73,73,43,153,347,2356
+623,25-Afgnan,Afganan ,325,Haji Habeeb,Ahmadulla,Afganan ,9152659589,Residential Self ,61,128,61,202,359,1057
+624,25-Afgnan,Afganan ,325/1,Rani,Naseem,Afganan ,9761216717,Residential Self ,61,0,61,61,359,359
+625,25-Afgnan,Afganan ,326,Shokat,Masita,Afganan ,8864838830,Residential Self ,145,886,145,1118,275,1470
+626,25-Afgnan,Afganan ,327,"Umardeen S/O Yaseen, Kalli",Yameen,Afganan ,8449191975,Residential Self ,88,409,88,538,332,1600
+627,25-Afgnan,Afganan ,328,Saleem,Basheer,Afganan ,9997473756,Residential Self ,48,48,48,101,0,0
+628,25-Afgnan,Afganan ,328/1,Saleem,Basheer,Afganan ,9997473756,Residential Self ,48,48,48,101,0,0
+629,25-Afgnan,Afganan ,329,Saleem,Basheer,Afganan ,9997473756,Residential Self ,61,61,61,128,359,718
+630,25-Afgnan,Afganan ,330,Dilshad,Yameen,Afganan ,6395478715,Residential Self ,88,0,88,0,208,208
+631,25-Afgnan,Afganan ,331,Ramjani,Nanu,Afganan ,7056143990,Residential Self ,73,445,73,445,347,2864
+632,25-Afgnan,Afganan ,332,Lateef S/O Majeed S/O,Jamshed,Afganan ,9917268801,Residential Self ,55,1007,55,1007,0,0
+633,25-Afgnan,Afganan ,333,"Ikram,Inam",Nanu,Afganan ,7505831564,Residential Self ,88,292,88,292,420,1240
+634,25-Afgnan,Afganan ,334,Khurshida,Mustakeem,Afganan ,8954723738,Residential Self ,73,1522,73,1522,359,3731
+635,25-Afgnan,Afganan ,335,"Rashida W/O Shafeek, Shafeek S/O",Shareef,Afganan ,8439373521,Residential Self ,350,350,350,350,420,420
+636,25-Afgnan,Afganan ,336,Yameen,Bunda,Afganan ,9027499388,Residential Self ,88,1210,88,1211,0,0
+637,25-Afgnan,Afganan ,337,Basheer,Saddik,Afganan ,7551698873,Residential Self ,110,110,110,110,310,310
+638,25-Afgnan,Afganan ,338,Jahura,Mahfooj Khan,Afganan ,9027512537,Residential Self ,55,651,55,650,365,2500
+639,25-Afgnan,Afganan ,339,Yameen,Yaseen,Afganan ,8791525531,Residential Self ,45,45,45,45,375,375
+640,25-Afgnan,Afganan ,339/1,Yameen,Yaseen,Afganan ,8791525531,Residential Self ,66,66,66,66,0,0
+641,25-Afgnan,Afganan ,335/1,"Aarif S/O Rasheed , Saain W/O",Aarif,Afganan , -,Residential Self ,88,1607,88,1036,332,2236
+642,25-Afgnan,Afganan ,340,"Shahnavaj,Saleem,Arshad",Mobin,Afganan ,7668964272,Residential Self ,66,627,66,627,354,2178
+643,25-Afgnan,Afganan ,340/1,"Shahnavaj,Saleem,Arshad",Mobin,Afganan ,7668964272,Residential Self ,0,0,0,0,0,0
+644,25-Afgnan,Afganan ,341,Fajil Khan,Lateef Khan,Afganan ,9027719300,Residential Self ,145,145,145,145,420,420
+645,25-Afgnan,Afganan ,341/1,Naseem Khan,Lateef Khan,Afganan ,7668293455,Residential Self ,88,409,88,409,332,1288
+646,25-Afgnan,Afganan ,342,Shameem Khan,Lateef Khan,Afganan ,9149335513,Residential Self ,97,2091,97,2091,323,3028
+647,25-Afgnan,Afganan ,343,Rasid Khan,Raseed Khan,Afganan ,7078749019,Residential Self ,97,1771,97,1771,0,0
+648,25-Afgnan,Afganan ,344,Abdul Kayyum,Raseed Khan,Afganan ,9058843528,Residential Self ,182,2296,182,4918,420,6900
+649,25-Afgnan,Afganan ,345,Aarif Khan,Raseed Khan,Afganan ,9058843528,Residential Self ,73,153,73,153,347,694
+650,25-Afgnan,Afganan ,345/1,Aarif Khan,Raseed Khan,Afganan ,9058843528,Residential Self ,73,153,73,153,0,0
+651,25-Afgnan,Afganan ,346,Mohd Kamil,Haji Shadi,Afganan ,9997523226,Residential Self ,0,0,0,0,310,0
+652,25-Afgnan,Afganan ,346/1,Mohd Kamil,Haji Shadi,Afganan ,9997523226,Residential Self ,110,0,110,0,0,0
+653,25-Afgnan,Afganan ,346/2,Mohd Kamil,Haji Shadi,Afganan ,9997523226,Residential Self ,0,0,0,0,0,0
+654,25-Afgnan,Afganan ,346/3,Mohd Kamil,Haji Shadi,Afganan ,9997523226,Residential Self ,0,0,0,0,0,0
+655,25-Afgnan,Afganan ,347,Irfan Khan,Irshad Khan,Afganan ,8791508302,Residential Self ,44,268,44,519,0,0
+656,25-Afgnan,Afganan ,347/A,Irfan Khan,Irshad Khan,Afganan ,8791508303,Residential Self ,55,337,55,337,0,0
+657,25-Afgnan,Afganan ,347/1,Irfan Khan,Irshad Khan,Afganan ,8791508304,Residential Self ,48,293,48,293,372,1800
+658,25-Afgnan,Afganan ,348,Allarakha,Mahmood Khan,Afganan ,8791508304,Residential Self ,73,241,73,241,347,1348
+659,25-Afgnan,Afganan ,349,Raseed,Raji,Afganan ,9368883741,Residential Self ,110,853,110,848,0,0
+660,25-Afgnan,Afganan ,350,Saeed,Raji,Afganan ,9368883741,Residential Self ,48,370,48,877,372,2052
+661,25-Afgnan,Afganan ,351,Siraj,Ikbal,Afganan ,8439119495,Residential Self ,110,848,110,848,0,0
+662,25-Afgnan,Afganan ,352,Yameen,Karimulla,Afganan ,9084306351,Residential Self ,61,372,61,372,359,1735
+663,25-Afgnan,Afganan ,353,Saddik,Ahmad,Afganan ,9897021716,Residential Self ,97,2606,97,2927,323,3672
+664,25-Afgnan,Afganan ,354,Yaseen,Rafeek,Afganan ,9997911523,Residential Self ,145,886,145,886,275,1315
+665,25-Afgnan,Afganan ,354/1,Nafees S/O Nasra C/O Jarifa W/O,Hameed,Afganan ,9997911523,Residential Self ,528,528,528,927,0,0
+666,25-Afgnan,Afganan ,355,Shareef,Mohammad,Afganan ,8864905899,Residential Self ,48,293,48,293,372,1800
+667,25-Afgnan,Afganan ,355/1,Farida,Aslam,Afganan ,8430004432,Residential Self ,61,283,61,283,359,1396
+668,25-Afgnan,Afganan ,356,Sakir,Majeed,Afganan ,7351250953,Residential Self ,61,61,61,61,359,368
+669,25-Afgnan,Afganan ,356/1,Raees,Najra,Afganan ,9997911523,Residential Self ,61,372,0,0,420,3795
+670,25-Afgnan,Afganan ,357,Najra,Basheer,Afganan ,9997911523,Residential Self ,0,0,0,0,0,0
+671,25-Afgnan,Afganan ,357/A,Naseem,Jareef,Afganan , -,Residential Self ,66,1205,66,1203,0,0
+672,25-Afgnan,Afganan ,357/1,Vajeer Ahmad,Basheer Ahmad,Afganan ,9997752317,Residential Self ,66,404,66,404,354,1710
+673,25-Afgnan,Afganan ,357/2,Vajeer Ahmad,Basheer Ahmad,Afganan ,9997752317,Residential Self ,0,0,0,0,0,0
+674,25-Afgnan,Afganan ,358,Pakija,Anees,Afganan ,6397790482,Residential Self ,66,1765,66,404,354,1710
+675,25-Afgnan,Afganan ,359,Islam,Jamshed,Afganan ,9528387672,Residential Self ,45,0,45,0,375,1460
+676,25-Afgnan,Afganan ,360,Khurshida,Ajmal,Afganan ,9528387672,Residential Self ,88,1834,88,1834,332,3116
+677,25-Afgnan,Afganan ,361,Mumtaj Khan,Najar Mohd Khan,Afganan ,6397051351,Residential Self ,121,437,121,1427,299,299
+678,25-Afgnan,Afganan ,362,Shokeen,Shabbira,Afganan ,7668685163,Residential Self ,66,0,66,0,354,0
+679,25-Afgnan,Afganan ,363,Shahid,Sajid,Afganan ,9997124489,Residential Self ,48,48,48,48,0,0
+680,25-Afgnan,Afganan ,364,Jareef Ahmad,Sharif Ahmad,Afganan ,7417139549,Residential Self ,85,395,85,396,335,1300
+681,25-Afgnan,Afganan ,365,Sharif Ahmad,Basheer Ahmad,Afganan ,6397869957,Residential Self ,85,0,85,520,335,1615
+682,25-Afgnan,Afganan ,366,Sharfaraj,Shabbir,Afganan , -,Residential Self ,61,520,61,0,359,359
+683,25-Afgnan,Afganan ,367,Manno Khatun,Saeed,Afganan ,7906156546,Residential Self ,56,0,56,0,365,0
+684,25-Afgnan,Afganan ,368,Manga,Ishak,Afganan ,9634578115,Residential Self ,55,524,56,343,0,0
+685,25-Afgnan,Afganan ,369,Meharban,Shamsher,Afganan ,7017439902,Residential Self ,100,210,44,92,0,0
+686,25-Afgnan,Afganan ,370,Umardeen,Yameen,Afganan ,9068733837,Residential Self ,91,422,91,422,329,1276
+687,25-Afgnan,Afganan ,371,"Saleem,Naim",Abdul Rahim,Afganan ,9068733837,Residential Self ,48,877,48,877,0,0
+688,25-Afgnan,Afganan ,372,Ali Hasan,Basheer,Afganan ,9897651017,Residential Self ,97,450,97,450,323,1252
+689,25-Afgnan,Afganan ,373,Ali Hasan,Basheer ,Afganan ,9897651017,Residential Self ,0,0,0,0,0,0
+690,25-Afgnan,Afganan ,374,Shabudeen,Basheer,Afganan ,9837246480,Residential Self ,73,241,73,241,347,1021
+691,25-Afgnan,Afganan ,375,Intajar,Yameen,Afganan ,9045707350,Residential Self ,45,276,45,276,0,0
+692,25-Afgnan,Afganan ,376,Ali Hasan,Naseer,Afganan ,8439537119,Residential Self ,45,0,45,0,375,2839
+693,25-Afgnan,Afganan ,376/1,Ali Hasan,Naseer,Afganan ,8439537119,Residential Self ,88,0,88,0,0,0
+694,25-Afgnan,Afganan ,377,Gaffar,Nazar Khan,Afganan ,7417296819,Residential Self ,45,276,45,276,0,0
+695,25-Afgnan,Afganan ,377/1,Shahid,Sajid,Afganan ,9997124489,Residential Self ,0,0,0,0,0,0
+696,25-Afgnan,Afganan ,378,Sageer ,Saddik,Afganan ,9520910865,Residential Self ,45,45,45,45,375,375
+697,25-Afgnan,Afganan ,379,Shafeek,Bulla,Afganan ,7126164890,Residential Self ,61,768,61,721,359,2452
+698,25-Afgnan,Afganan ,380,Masjid Madina Ibadatgah Talab,-,Afganan ,9837246480,Mosque,0,0,0,0,420,840
+699,25-Afgnan,Afganan ,381,Saleem Etc.,Shafi,Afganan ,7505479591,Residential Self ,61,61,61,61,0,0
+700,25-Afgnan,Afganan ,382,Sabir,Shafi,Afganan ,7505479591,Residential Self ,44,145,44,145,0,0
+701,25-Afgnan,Afganan ,383,Saeed,Shafi,Afganan ,7505479591,Residential Self ,88,409,88,409,332,2552
+702,25-Afgnan,Afganan ,384,Liyakat,Shafi,Afganan ,7505479591,Residential Self ,0,0,0,0,0,0
+703,25-Afgnan,Afganan ,385,Azeez,Jamu,Afganan ,9568608487,Residential Self ,66,905,66,905,0,0
+704,25-Afgnan,Afganan ,386,Jamu,Majeed,Afganan ,9760008698,Open Plot,0,0,0,0,0,0
+705,25-Afgnan,Afganan ,387,"Munija W/O Yaseen, Harun,Farukh,Sarun,Shahrukh",Yaseen,Afganan ,9548626991,Residential Self ,55,55,55,55,365,1420
+706,25-Afgnan,Afganan ,388,Saleem,Meer Hasan,Afganan ,9557349259,Residential Self ,165,0,165,0,0,0
+707,25-Afgnan,Afganan ,389,Asgar,Salla,Afganan ,9557349259,Open Plot,739,739,205,205,0,0
+708,25-Afgnan,Afganan ,390,Saleem,Basheer,Afganan ,9368586651,Residential Self ,110,2005,110,1867,310,2660
+709,25-Afgnan,Afganan ,391,Hamida Urf Choti,Ninna,Afganan ,9548626991,Residential Self ,44,339,44,339,420,2424
+710,25-Afgnan,Afganan ,392,Plat,-,Afganan , -,Open Plot,0,0,0,0,0,0
+711,25-Afgnan,Afganan ,393,Mohsina ,Shabbir,Afganan ,9255000342,Residential Self ,132,613,132,613,288,372
+712,25-Afgnan,Afganan ,394,Jahuran,Shareef,Afganan ,9255000342,Open Plot,0,0,0,0,0,0
+713,25-Afgnan,Afganan ,400,Shakila,Ikram,Afganan ,8683829692,Residential Self ,44,417,44,417,376,2332
+714,25-Afgnan,Afganan ,401,"Abdul Vahab, Noshad",Ikram,Afganan ,9870994021,Residential Self ,55,55,55,55,0,0
+715,25-Afgnan,Afganan ,402,Vaheed,Rasheed,Afganan ,7668604439,Residential Self ,55,55,55,55,0,0
+716,25-Afgnan,Afganan ,403,Saeed,Shafi,Afganan ,7505014774,Residential Self ,77,595,77,595,0,0
+717,25-Afgnan,Afganan ,404,Irfana,Islam,Afganan ,7820077534,Open Plot,0,0,0,0,0,0
+718,25-Afgnan,Afganan ,405,Inam,Islam,Afganan ,7820077534,Residential Self ,66,0,66,66,0,0
+719,25-Afgnan,Afganan ,406,Sukhu,Jareef,Afganan ,7820077534,Open Plot,0,0,0,0,0,0
+720,25-Afgnan,Afganan ,407,Kalu,Yaseen,Afganan ,8126725883,Residential Self ,0,0,0,0,0,0
+721,25-Afgnan,Afganan ,408,Shakeel,Naseem,Afganan ,8126725883,Open Plot,0,0,0,0,0,0
+722,25-Afgnan,Afganan ,409,Jabbar,-,Afganan ,8126725883,Open Plot,0,0,0,0,0,0
+723,25-Afgnan,Afganan ,410,Jareef,Nanu,Afganan ,8433244069,Residential Self ,121,121,121,2178,299,1156
+724,25-Afgnan,Afganan ,411,Liyakat,Shafi,Afganan ,8433244069,Open Plot,0,0,0,0,0,0
+725,25-Afgnan,Afganan ,412,Bhura Khan,Lateef,Afganan ,8433244069,Open Plot,0,0,0,0,0,0
+726,25-Afgnan,Afganan ,413,Yusuf,Musa,Afganan ,8433244069,Open Plot,0,0,0,0,0,0
+727,25-Afgnan,Afganan ,414,Ikrar Husain,Istkhar,Afganan ,9548704921,Residential Self ,61,0,61,0,0,0
+728,25-Afgnan,Afganan ,409/1,Shafeek,Najrudeen,Afganan ,8791524076,Residential Self ,77,0,77,0,0,0
+729,25-Afgnan,Afganan ,414/1,Shahina,Mohd Haseen,Afganan ,7505831473,Residential Self ,44,92,44,92,0,0
+730,25-Afgnan,Afganan ,414/3,Intajar,Mahmood,Afganan ,8755161922,Residential Self ,55,524,55,524,365,2255
+731,25-Afgnan,Afganan ,414/4,Ameer Ahmad Ansari,Ruda,Afganan ,9012202448,Residential Self ,66,905,66,404,0,0
+732,25-Afgnan,Afganan ,414/5,Shabbira,Vajeer,Afganan ,9012202448,Residential Self ,50,666,50,1168,0,0
+733,25-Afgnan,Afganan ,414/6,Sayra,Naseem,Afganan ,9012202448,Residential Self ,66,0,66,0,354,354
+734,25-Afgnan,Afganan ,414/7,Sajid,Majeed,Afganan ,8791739356,Residential Self ,44,44,44,44,0,0
+735,25-Afgnan,Afganan ,414/8,Afsar Khan,Maksood Khan,Afganan ,9761928769,Residential Self ,55,0,55,0,0,0
+736,25-Afgnan,Afganan ,415,Yaseen,Bunda,Afganan ,8791739356,Residential Self ,77,77,77,391,0,0
+737,25-Afgnan,Afganan ,416,Shakeel,Badrudeen,Afganan ,8923809005,Residential Self ,220,220,220,220,0,0
+738,25-Afgnan,Afganan ,417,Nasiran,Basheer,Afganan ,8295841886,Residential Self ,44,802,44,802,0,0
+739,25-Afgnan,Afganan ,418,Nasiran,Basheer,Afganan ,8295841886,Residential Self ,44,1033,44,802,0,0
+740,25-Afgnan,Afganan ,419,Nasiran,Basheer,Afganan ,8295841886,Residential Self ,44,802,44,802,0,0
+741,25-Afgnan,Afganan ,420,Vahidan,Basheer,Afganan ,7027214730,Residential Self ,44,1043,44,1033,0,0
+742,25-Afgnan,Afganan ,421,Yusuf,Ibrahim,Afganan ,8171860783,Residential Self ,44,1033,44,1033,0,0
+743,25-Afgnan,Afganan ,422,Sabir,Shafi,Afganan ,7505479591,Residential Self ,50,105,50,105,0,0
+744,25-Afgnan,Afganan ,423,Yusuf,Allaraji,Afganan ,8171860783,Residential Self ,66,424,66,414,354,1644
+745,25-Afgnan,Afganan ,424,Asgar,Akbar,Afganan ,9728773334,Residential Self ,44,92,44,110,0,0
+746,25-Afgnan,Afganan ,424/1,Kayyum,Haneef,Afganan ,9149163561,Residential Self ,44,339,44,339,0,0
+747,25-Afgnan,Afganan ,424/2,Ahmad,Ali Koshar,Afganan ,9149163561,Residential Self ,396,396,396,396,0,0
+748,25-Afgnan,Afganan ,425,Gafur,Allaraji,Afganan ,7248737595,Residential Self ,66,66,66,66,0,0
+749,25-Afgnan,Afganan ,426,Akbari,Yameen,Afganan ,7248737595,Open Plot,66,0,66,1529,0,0
+750,25-Afgnan,Afganan ,"4,27,428",Shahjad,Asgar,Afganan ,7248737595,Residential Self ,396,2418,396,2418,0,0
+751,25-Afgnan,Afganan ,429,Imran,Irshad ,Afganan ,7500351582,Residential Self ,55,256,55,256,0,0
+752,25-Afgnan,Afganan ,430,Yunus,Basheer,Afganan ,7500351582,Residential Self ,88,680,88,680,332,1812
+753,25-Afgnan,Afganan ,431,Aadil,Shareef,Afganan ,8126888545,Residential Self ,55,1007,55,1007,365,3000
+754,25-Afgnan,Afganan ,432,Yaseen,Shareef,Afganan ,8791524076,Residential Self ,48,48,48,48,372,372
+755,25-Afgnan,Afganan ,433,Salim,Hameed,Afganan ,9448873984,Residential Self ,61,61,61,78,359,359
+756,25-Afgnan,Afganan ,434,Nafisa,Samim,Afganan ,9045322549,Residential Self ,88,88,88,88,347,2080
+757,25-Afgnan,Afganan ,435,Yameen,Shareef,Afganan ,9045164847,Residential Self ,99,605,99,605,0,0
+758,25-Afgnan,Afganan ,436,Umardeen,Yaseen,Afganan ,9837707414,Residential Self ,73,73,73,338,347,347
+759,25-Afgnan,Afganan ,436/A,Umardeen,Yaseen,Afganan ,9837707414,Residential Self ,66,66,66,510,0,0
+760,25-Afgnan,Afganan ,436/1,Kamar Jahan,Ateek Ahmad,Afganan ,8791591316,Residential Self ,132,0,132,0,285,0
+761,25-Afgnan,Afganan ,436/2,Aakil,Haneef,Afganan ,8430857273,Residential Self ,132,1558,132,1558,0,0
+762,25-Afgnan,Afganan ,436/3,Mahfooz,Yameen,Afganan ,9760779330,Residential Self ,77,0,77,0,0,0
+763,25-Afgnan,Afganan ,437,Shafi,Shareef,Afganan ,7351429883,Residential Self ,44,222,44,222,0,0
+764,25-Afgnan,Afganan ,438,Sabir,Shabbir Rai,Afganan ,7453863638,Residential Self ,61,372,61,372,359,1735
+765,25-Afgnan,Afganan ,439,Islaman,Nasibudeen,Afganan , -,Residential Self ,110,0,110,0,0,0
+766,25-Afgnan,Afganan ,439/1,"Saleem S/O Samedeen, Shehnaj Begam W/O",Saleem,Afganan ,7060923513,Residential Self ,61,470,61,470,0,0
+767,25-Afgnan,Afganan ,440,Ghissan,Banda,Afganan , -,Open Plot,0,0,0,0,0,0
+768,25-Afgnan,Afganan ,441,Shamsheer,Hameed,Afganan ,9045207873,Residential Self ,0,0,55,55,359,359
+769,25-Afgnan,Afganan ,442,Sanjeeda Khatun,Shokat Ali,Afganan ,8630403830,Residential Self ,97,0,97,0,420,0
+770,25-Afgnan,Afganan ,443,Sharafat,Meer Hasan,Afganan ,8168891059,Residential Self ,73,153,73,153,347,694
+771,25-Afgnan,Afganan ,443/1,Bhura ,Sado Khan,Afganan ,8295721572,Residential Self ,61,202,61,202,359,4432
+772,25-Afgnan,Afganan ,444,Meer Hasan,Jamu,Afganan ,7017138192,Residential Self ,55,197,55,197,0,0
+773,25-Afgnan,Afganan ,445,Asgar,Salla,Afganan ,7819077930,Residential Self ,77,162,77,162,343,686
+774,25-Afgnan,Afganan ,446,Ateek,Shafeek,Afganan ,8433450112,Residential Self ,66,0,66,0,354,0
+775,25-Afgnan,Afganan ,447,Islam,Shafeek,Afganan ,7900483857,Residential Self ,264,6185,264,6185,0,0
+776,25-Afgnan,Afganan ,448,Akila,Maksood,Afganan ,7900483857,Residential Self ,55,55,55,55,0,0
+777,25-Afgnan,Afganan ,448/1,Famida,Noshad,Afganan ,9012177092,Residential Self ,198,0,198,0,0,0
+778,25-Afgnan,Afganan ,448/2,Mobin,Basheer,Afganan ,7505153034,Residential Self ,55,183,55,183,0,0
+779,25-Afgnan,Afganan ,448/3,Azeez Etc,Ahmad Hasan,Afganan , -, -,0,0,0,0,0,0
+780,25-Afgnan,Afganan ,449,Kabristan Valmiki Samaj,-,Afganan , -,Kabristan,0,0,0,0,0,0
+781,25-Afgnan,Afganan ,450,"Sagira,Anvar,Mahboob,Sarvar,Shahjad,Noshad,Shokeen",Shahdeen,Afganan ,7017144357,Residential Self ,73,73,73,73,420,420
+782,25-Afgnan,Afganan ,451,"Sagira,Anvar,Mahboob,Sarvar,Shahjad,Noshad,Shokeen",Shahdeen,Afganan ,7017144357,Open Plot,0,0,0,0,0,0
+783,25-Afgnan,Afganan ,452,Imarat Ghari,-,Afganan , -,Park,0,0,0,0,0,0
+784,25-Afgnan,Afganan ,453,Shareef,Chota,Afganan ,9027630053,Residential Self ,88,88,88,88,332,332
+785,25-Afgnan,Afganan ,453/1,Yameen,Basheer,Afganan , -,Residential Self ,88,2063,88,2063,0,0
+786,25-Afgnan,Afganan ,454,Ikbal,Karam Ilahi,Afganan ,9058813533,Residential Self ,73,338,73,338,347,1348
+787,25-Afgnan,Afganan ,455,Abdul Gaffar,Najar,Afganan ,9528849590,Residential Self ,121,400,121,400,299,877
+788,25-Afgnan,Afganan ,456,Yasmeen,Mohd Shahjad,Afganan ,9045706078,Residential Self ,61,372,61,372,359,1735
+789,25-Afgnan,Afganan ,457,Rasidan,Basheer,Afganan ,8791910396,Residential Self ,97,450,97,450,420,1640
+790,25-Afgnan,Afganan ,457/1,Rasidan,Basheer,Afganan ,8786856792,Residential Self ,55,1269,55,1289,0,0
+791,25-Afgnan,Afganan ,454/1,Ikbal,Karam Ilahi,Afganan ,9105516882,Residential Self ,0,0,0,0,0,0
+792,25-Afgnan,Afganan ,454/2,Ikbal,Karam Ilahi,Afganan ,9105516882,Commercial  Self ,88,409,88,409,0,0
+793,25-Afgnan,Afganan ,464,"Matloob Khan,Shamsher Khan",Shamshad Khan,Afganan ,6398442617,Residential Self ,88,1036,88,2599,0,0
+794,25-Afgnan,Afganan ,458,Akeel,Idreesh,Afganan ,8881956150,Residential Self ,67,5496,67,3434,420,4480
+795,25-Afgnan,Afganan ,459,Bano,Jameel,Afganan ,8389737315,Residential Self ,0,0,0,0,0,0
+796,25-Afgnan,Afganan ,460,Bano,Jameel,Afganan ,8389737315,Commercial  Self ,55,756,55,756,0,0
+797,25-Afgnan,Afganan ,461,Bano,Jameel,Afganan ,8389737315,Commercial  Self ,55,756,55,756,0,0
+798,25-Afgnan,Afganan ,462,Bano,Jameel,Afganan ,8389737315,Commercial  Self ,55,756,55,756,0,0
+799,25-Afgnan,Afganan ,458/1,Anaro Devi,Laxmi Ram,Afganan ,7300587006,Residential Self ,44,1033,44,0,0,0
+800,25-Afgnan,Afganan ,183/1,Mahmood ,Mahboob,Afganan ,9027186464,Residential Self ,220,5902,220,5902,200,760
+801,25-Afgnan,Afganan ,242/4,Mahmood ,Basheer Ahmad,Afganan ,9027186464,Residential Self ,48,0,48,0,0,0
+802,25-Afgnan,Afganan ,A/27/A,Saheed,Kalu,Afganan ,9045546747,Residential Self ,100,0,100,1357,0,0
+803,25-Afgnan,Afganan ,A/27/B,Shahdeen,Fatehdeen,Afganan ,9045546747,Residential Self ,100,0,100,1357,0,0
+804,25-Afgnan,Afganan ,387/1,Meharban,Samsher,Afganan ,9045546747,Residential Self ,150,0,165,1568,0,0
+805,25-Afgnan,Afganan ,A30/A,Gulshana,Akbar,Afganan ,9045546747,Residential Self ,50,0,50,0,0,0
+806,25-Afgnan,Afganan ,A/12/A,Nasir,Saddik,Afganan ,9045546747,Residential Self ,200,0,200,3188,0,0
+807,25-Afgnan,Afganan ,A9/A,Sajid,Hameed Urf Haneef,Afganan ,9045546747,Residential Self ,300,0,300,0,0,0
+808,25-Afgnan,Afganan ,37,Antu,Ramji Lal,Afganan ,9760972630,Residential Self ,50,0,50,50,0,0
+809,25-Afgnan,Afganan ,79/3A,Imran,Abdul Hameed,Afganan ,9045165011,Open Plot,0,0,0,0,0,0
+810,25-Afgnan,Afganan ,351/1,Shehnaj,Arshad,Afganan , -,Residential Self ,100,0,110,848,310,1680
+811,25-Afgnan,Afganan ,346/1A,Mehboob Ahmad,Sharif Ahmad,Afganan ,9045165011,Residential Self ,100,0,100,100,0,0
+812,25-Afgnan,Afganan ,A/14/A,"Furkan S/O Inam,Momina W/O",Inam,Afganan ,9817108574,Residential Self ,100,0,110,1297,0,0
+813,25-Afgnan,Afganan ,A/12/C/2,Anees,Mehmood,Afganan ,9837893905,Residential Self ,100,0,110,1297,0,0
+814,25-Afgnan,Afganan ,400/1,Nisa,Noshad,Afganan ,9837893905,Residential Self ,100,0,110,763,0,0
+815,25-Afgnan,Afganan ,400/2,Rubina,Farukh,Afganan ,7668604439,Residential Self ,50,0,50,306,0,0
+816,25-Afgnan,Afganan ,A/12/C/1,Aalim,Mahfooj,Afganan ,7668604439,Residential Self ,100,0,110,1297,0,0
+817,25-Afgnan,Afganan ,400/3,Kasturi,Yaseen,Afganan ,7668604439,Residential Self ,50,0,50,0,0,0
+818,25-Afgnan,Afganan ,87/1A,Nafees Ahmad,Naseer Urf Nasra,Afganan , -,Residential Self ,0,0,0,0,0,0
+819,25-Afgnan,Afganan ,300/4,Abdul Kadir,Nasibudeen,Afganan , -,Residential Self ,200,0,200,200,0,0
+820,25-Afgnan,Afganan ,346/1B,Jaitoon,Akeel,Afganan , -,Residential Self ,100,0,100,100,0,0
+821,25-Afgnan,Afganan ,387/2A,Mohd Sharafat,Liyakat,Afganan , -,Residential Self ,150,0,150,917,0,0
+822,25-Afgnan,Afganan ,414/9,Mohammad Ahsan,Irshad Ahmad,Afganan , -,Residential Self ,100,0,100,0,0,0
+823,25-Afgnan,Afganan ,82/11A,Mohd Usman,Riyasat Ali,Afganan , -,Residential Self ,100,0,100,0,0,0
+824,25-Afgnan,Afganan ,300/4A,Munni,Ikbal,Afganan , -,Residential Self ,200,0,200,200,0,0
+825,25-Afgnan,Afganan ,31/1,Brahampal,Ramesh,Afganan , -,Residential Self ,100,0,100,948,0,0
+826,25-Afgnan,Afganan ,420/1,Nafees,Shabbir,Afganan , -,Residential Self ,400,0,2442,8083,0,0
+827,25-Afgnan,Afganan ,1/15B,Matloob,Najeer,Afganan ,8791729624,Residential Self ,100,0,100,0,0,0
+828,25-Afgnan,Afganan ,387/3,"Aamir Khan S/O Aarif,Allarakha Khan",Mehmood Khan,Afganan ,8791729624,Residential Self ,150,0,150,315,0,0
+829,25-Afgnan,Afganan ,63/1,Shameem,Idrish,Afganan , -,Residential Self ,200,0,200,1897,0,0
+830,25-Afgnan,Afganan ,63/2,Basharat,Raees,Afganan , -,Residential Self ,200,0,200,0,0,0
+831,25-Afgnan,Afganan ,286/1A,Vakeel,Vaheed,Afganan , -,Residential Self ,200,0,200,0,0,0
+832,25-Afgnan,Afganan ,266/1B,Shakeel,Vaheed,Afganan , -,Residential Self ,200,0,200,1864,0,0
+833,25-Afgnan,Afganan ,462/1,Rukaiyya,Ateh Mohammad,Afganan , -,Residential Self ,150,0,150,1159,0,0
+834,25-Afgnan,Afganan ,387/2,Mohd Aabid,Shamsher,Afganan , -,Residential Self ,100,0,100,771,0,0
+835,25-Afgnan,Afganan ,311/1,Aamir Khan,Aarif Khan,Afganan , -,Residential Self ,250,0,250,888,0,0
+836,25-Afgnan,Afganan ,82/3A/1,Sajid,Sabbir,Afganan , -, -,454,1502,0,0,0,0
+837,25-Afgnan,Afganan ,55/2A,Aamir,Sabir,Afganan , -, -,413,1917,0,0,0,0
+838,25-Afgnan,Afganan ,291/1,"Mangta,Shadin",Gashetta,Afganan , -, -,88,315,88,442,0,0
+839,25-Afgnan,Afganan ,458/1A,"Rashid Ali Khan,Jamshed Ali Khan",Baseer Khan,Afganan , -, -,328,689,328,1086,0,0
+840,25-Afgnan,Afganan ,405/1,Sabnam,Dilshad,Afganan , -, -,163,539,0,0,0,0
+841,25-Afgnan,Afganan ,82/3DA,Islam,Intjar,Afganan , -, -,390,2381,390,2381,0,0
+842,25-Afgnan,Afganan ,414/3A,Meharban,Gaffur,Afganan , -, -,1840,1840,0,0,0,0
+843,25-Afgnan,Afganan ,448/1A,Famida,Noshad,Afganan , -, -,410,861,410,1357,0,0
+844,25-Afgnan,Afganan ,152/1,Sadma,Faizan,Afganan , -, -,734,1541,734,1541,0,0
+845,25-Afgnan,Afganan ,388/1,Shanaj,Ali Hasan,Afganan , -, -,428,428,428,0,0,0
+846,25-Afgnan,Afganan ,A/12B,Sada,Mohd.Yasin,Afganan , -, -,213,473,213,473,0,0
+847,25-Afgnan,Afganan ,A/28/1,Anees,Mida,Afganan , -, -,156,156,156,345,0,0
+848,25-Afgnan,Afganan ,82/3A/2,Ahsan Rana,Sabbir,Afganan , -, -,162,536,162,536,0,0
+849,25-Afgnan,Afganan ,A/12A,Sadma,Shajad,Afganan , -, -,101,101,101,101,0,0
+850,25-Afgnan,Afganan ,410/1,Imrana,Nawab,Afganan , -, -,143,300,143,300,0,0
+851,25-Afgnan,Afganan ,A/25/1,Momin,Yamin,Afganan , -, -,413,413,413,413,0,0
+852,25-Afgnan,Afganan ,A/31/A,Samim,Rashid,Afganan , -, -,129,271,129,271,0,0
+853,25-Afgnan,Afganan ,A/18/1,Mohd.Samim Urf Sahddu,Mohd. Ilyas,Afganan , -, -,481,481,481,481,0,0
+854,25-Afgnan,Afganan ,443/1A,Afsana,Mohd.Kasim,Afganan , -, -,122,256,122,256,0,0
+855,25-Afgnan,Afganan ,A/26/3,Mohd.Imran,Sameddin,Afganan , -, -,112,112,112,112,0,0
+856,25-Afgnan,Afganan ,A/26/11,Saniya,Javed,Afganan , -, -,91,191,91,191,0,0
+857,25-Afgnan,Afganan ,A/26/11/A,Imrana,Vasila,Afganan , -, -,81,170,81,170,0,0
+858,25-Afgnan,Afganan ,414/1A,Sagufta,Imran,Afganan , -, -,97,204,97,204,0,0
+859,25-Afgnan,Afganan ,A/26/7,Nur Nisha,Mamu Urf Imamuddin,Afganan , -, -,162,340,162,340,0,0
+860,25-Afgnan,Afganan ,300/3A,Nawab,Baseer,Afganan , -, -,266,266,266,266,0,0
+861,25-Afgnan,Afganan ,A/26/12,Imrana,Naseem,Afganan , -, -,180,378,180,378,0,0
+862,25-Afgnan,Afganan ,26/1,Anees,Midda,Afganan , -, -,156,156,156,328,0,0
+863,25-Afgnan,Afganan ,A/26/4,Gulshana,Mehboob,Afganan , -, -,162,162,162,162,0,0
+864,25-Afgnan,Afganan ,26/5,Vaseem,Ajij,Afganan , -, -,203,0,203,0,0,0
+865,25-Afgnan,Afganan ,26/13,Aamna,Rashid,Afganan , -, -,242,288,242,326,0,0
+866,25-Afgnan,Afganan ,A/26/1,Nisha,Mohd. Jareef,Afganan , -, -,171,359,171,359,0,0
+867,25-Afgnan,Afganan ,A/26/5,Najma,Salim,Afganan , -, -,675,1418,675,1418,0,0
+868,25-Afgnan,Afganan ,A/26/8,Afsana,Islam,Afganan , -, -,138,290,138,290,0,0
+869,25-Afgnan,Afganan ,A/26/14,Aasma,Narul,Afganan , -, -,69,145,69,145,0,0
+870,25-Afgnan,Afganan ,414/1A,Daud,Yamin,Afganan , -, -,177,177,177,177,0,0
+871,25-Afgnan,Afganan ,A/26/1B,Meharban,Lateef,Afganan , -, -,78,165,78,164,0,0
+872,25-Afgnan,Afganan ,A/305,Jitendra,Shyamlal,Afganan , -, -,81,170,81,170,0,0
+873,25-Afgnan,Afganan ,414/2,Jarena,Yasin,Afganan , -, -,145,145,145,145,0,0
+874,25-Afgnan,Afganan ,A/26/13,Akhtari,Maksood,Afganan , -, -,163,342,163,342,0,0
+875,25-Afgnan,Afganan ,A/17B,Samim,Hamid,Afganan , -, -,564,564,564,564,0,0
+876,25-Afgnan,Afganan ,A/26/20,Furkan,Lateef,Afganan , -, -,217,0,217,217,0,0
+877,25-Afgnan,Afganan ,A/10A,Shokin Ahmad,Nafees Ahmad,Afganan , -, -,196,196,196,196,0,0
+878,25-Afgnan,Afganan ,82/3G,Dilshad,Nijamuddin,Afganan , -, -,455,0,455,0,0,0
+879,25-Afgnan,Afganan ,A/9A,Rashida W/O Israr Ahmad,Israra Ahmad S/O Naseer Ahmad,Afganan , -, -,747,0,747,0,0,0
+880,25-Afgnan,Afganan ,83/1,Sahida,Mursallin,Afganan , -, -,332,332,332,332,0,0
+881,25-Afgnan,Afganan ,A/11A,Sallan,Khusimuddin,Afganan , -, -,481,0,481,0,0,0
+882,25-Afgnan,Afganan ,A/15A,Faiyaza,Aarif,Afganan , -, -,170,0,170,0,0,0
+883,25-Afgnan,Afganan ,A/7A,Irfan Pathan,Iqbal Pathan,Afganan , -, -,759,0,759,0,0,0
+884,25-Afgnan,Afganan ,A/6A,Gulfasa,Vaseem,Afganan , -, -,119,119,119,119,0,0
+885,25-Afgnan,Afganan ,A/4A,Haseen,Jareeef,Afganan , -, -,677,0,677,0,0,0
+886,25-Afgnan,Afganan ,458/1AB,Shanwaj,Anees,Afganan , -, -,334,0,334,0,0,0
+887,25-Afgnan,Afganan ,A/30/1,Bilal,Afsar,Afganan , -, -,132,0,132,0,0,0
+888,25-Afgnan,Afganan ,A/26/1A,Mangta,Tasin,Afganan , -, -,129,246,129,246,0,0
+889,25-Afgnan,Afganan ,A/26/19,Akhtari,Yusuf,Afganan , -, -,499,953,499,873,0,0
+890,25-Afgnan,Afganan ,A/31/1A,Sarfat,Liyakat,Afganan , -, -,410,0,410,0,0,0
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,

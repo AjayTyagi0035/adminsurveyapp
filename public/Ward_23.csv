@@ -1,0 +1,552 @@
+PROPERTY ID,WARD NAME,MOHALLA NAME,HOUSE NO,OWNER NAME,FATHER NAME,ADDRESS,MOBILE NO,PROPERTY USE AS,OLD HOUSE TAX 2025-2026,HOUSE TAX ARRER 2025-2026,OLD WATER TAX 2025-2026,WATER TAX ARRER 2025-2026,OLD WATER TANK TAX 2025-2026,OLD WATER TANK ARRER 2025-2026
+1,23-Khailkalan,Khailkalan,1,Mahmud,Khalifa,Khailkalan,9675191931,Residential Self ,44,268,44,268,376,2588
+2,23-Khailkalan,Khailkalan,2,Mohd akhtar,Khalifa,Khailkalan,9897833698,Residential Self ,48,0,48,0,376,0
+3,23-Khailkalan,Khailkalan,2/1,Muntiyaj,Akhtar,Khailkalan,-,Residential Self ,44,0,44,0,0,0
+4,23-Khailkalan,Khailkalan,3,Naseem,Sadeek,Khailkalan,7983910973,Residential Self ,48,659,48,659,372,2812
+5,23-Khailkalan,Khailkalan,3/1,Maskur,Nisar,Khailkalan,-,-,48,223,48,223,372,1448
+6,23-Khailkalan,Khailkalan,3/2,Irshad,Sadeek,Khailkalan,-,Residential Self ,55,116,55,116,420,840
+7,23-Khailkalan,Khailkalan,4,Haneef,Salamtulla,Khailkalan,7906105617,Residential Self ,48,659,48,659,372,2812
+8,23-Khailkalan,Khailkalan,5,Saleem,Naseer,Khailkalan,9759033877,Residential Self ,48,48,48,48,420,420
+9,23-Khailkalan,Khailkalan,6,"Hamidan,Yaseen,yameen,rashid",Maksud,Khailkalan,-,Residential Self ,110,510,110,510,420,2340
+10,23-Khailkalan,Khailkalan,7,Asgar,Sarfudin,Khailkalan,9045331765,Residential Self ,55,55,55,55,0,0
+11,23-Khailkalan,Khailkalan,7/1,Asgar,Sarfudin,Khailkalan,9045331765,Commerial Self ,48,48,48,48,0,0
+12,23-Khailkalan,Khailkalan,8,Islam,Karimulla,Khailkalan,9458786785,Residential Self ,48,223,48,223,372,2812
+13,23-Khailkalan,Khailkalan,9,Yaseen,Khalifa,Khailkalan,9997520880,Residential Self ,48,455,48,456,420,2640
+14,23-Khailkalan,Khailkalan,10,INTZAR,SAEED,Khailkalan,8499423122,Residential Self ,48,0,48,0,372,0
+15,23-Khailkalan,Khailkalan,11,Najir,Alihasan,Khailkalan,9634541189,Residential Self ,48,223,48,223,372,1448
+16,23-Khailkalan,Khailkalan,12,Intjar,Tulla,Khailkalan,9634755753,Residential Self ,45,210,45,210,420,1640
+17,23-Khailkalan,Khailkalan,12/1,Mustkeem,Tulla,Khailkalan,9760437610,Residential Self ,45,530,45,530,0,0
+18,23-Khailkalan,Khailkalan,13,Kurban,Salimudin,Khailkalan,9690177506,Residential Self ,48,1165,48,1168,372,3840
+19,23-Khailkalan,Khailkalan,14,Patshala Primary kalalan,-,Khailkalan,-, Govermet School,0,0,0,0,0,0
+20,23-Khailkalan,Khailkalan,15,Nasir,Banda,Khailkalan,9548806721,Residential Self ,48,48,48,48,420,420
+21,23-Khailkalan,Khailkalan,16,Naseem,Banda,Khailkalan,8126593613,Residential Self ,48,48,48,659,372,4499
+22,23-Khailkalan,Khailkalan,16/1,Asgar,Banda,Khailkalan,-,Residential Self ,55,55,55,55,365,1262
+23,23-Khailkalan,Khailkalan,17,"Anwar,sakir,shamser",Yaseen,Khailkalan,-,Residential Self ,55,116,55,116,420,840
+24,23-Khailkalan,Khailkalan,18,Sajid,Tahir,Khailkalan,-,Residential Self ,44,802,44,803,0,0
+25,23-Khailkalan,Khailkalan,19,Aabid,Tahir,Khailkalan,9536349100,Residential Self ,44,802,44,803,0,0
+26,23-Khailkalan,Khailkalan,20,Hameed,Imamudin,Khailkalan,8791809345,Residential Self ,44,145,44,145,376,1108
+27,23-Khailkalan,Khailkalan,21,Yameen,Sarajudin,Khailkalan,8630191412,Residential Self ,61,3117,61,3117,420,3540
+28,23-Khailkalan,Khailkalan,22,Haneef,Sunda,Khailkalan,9045306003,Residential Self ,73,241,73,241,0,0
+29,23-Khailkalan,Khailkalan,23,Shamshad,Kimma,Khailkalan,-,-,73,3050,73,3033,347,5536
+30,23-Khailkalan,Khailkalan,24,Nanu,Kimma,Khailkalan,9149374685,Residential Self ,55,873,55,878,420,3540
+31,23-Khailkalan,Khailkalan,25,Mohd Yaseen,Saadi,Khailkalan,-,Residential Self ,109,5,109,0,311,0
+32,23-Khailkalan,Khailkalan,26,Majhar imam shab,-,Khailkalan,-,Majhar,0,0,0,0,0,0
+33,23-Khailkalan,Khailkalan,27,Islam,Sila,Khailkalan,9837649464,Residential Self ,218,0,218,0,420,0
+34,23-Khailkalan,Khailkalan,27/1,Islam,Sila,Khailkalan,9837649464,Commerial Self ,220,0,220,0,0,0
+35,23-Khailkalan,Khailkalan,28,Islam,Sila,Khailkalan,9837649464,Commerial Self ,48,0,48,0,0,0
+36,23-Khailkalan,Khailkalan,28/1,Sabir,Sila,Khailkalan,9359615353,Residential Self ,48,101,48,101,0,0
+37,23-Khailkalan,Khailkalan,28/2,Umardin,Sila,Khailkalan,9359615353,-,44,339,44,802,0,0
+38,23-Khailkalan,Khailkalan,28/3,Sabir,Sila,Khailkalan,9359615353,Residential Self ,2624,20373,2624,24895,0,0
+39,23-Khailkalan,Khailkalan,28/4,Sabir,Sila,Khailkalan,9359615353,Residential Self ,330,2545,330,31561,0,0
+40,23-Khailkalan,Khailkalan,29,Ayyub,Banda,Khailkalan,9520646217,Residential Self ,121,2206,121,2211,299,2542
+41,23-Khailkalan,Khailkalan,29/1,Ayyub,Banda,Khailkalan,9520646217,Commerial Self ,220,728,220,728,0,0
+42,23-Khailkalan,Khailkalan,29/2,Tahira,Rashid,Khailkalan,7417826986,Residential Self ,44,92,44,92,0,0
+43,23-Khailkalan,Khailkalan,29/3,Ayyub,Banda,Khailkalan,-,-,0,0,0,0,0,0
+44,23-Khailkalan,Khailkalan,30,Margub,shabir,Khailkalan,843386215,Residential Self ,48,48,48,48,420,420
+45,23-Khailkalan,Khailkalan,30/1,Tahira W/O Radshid,Rashid S/O Sabir,Khailkalan,7417826986,Commerial Self ,55,0,55,0,0,0
+46,23-Khailkalan,Khailkalan,31,Rashid,shabir,Khailkalan,7417826986,Commerial Self ,55,116,55,116,0,0
+47,23-Khailkalan,Khailkalan,31/1,Mohd kamil S/O SALIM,BANO W/O KAMIL,Khailkalan,-,Residential Self ,528,7255,528,7255,0,0
+48,23-Khailkalan,Khailkalan,31/2,Mohd kamil S/O SALIM,BANO W/O KAMIL,Khailkalan,-,Commerial Self ,528,7255,528,7255,0,0
+49,23-Khailkalan,Khailkalan,31/3,Mohd kamil S/O SALIM,BANO W/O KAMIL,Khailkalan,-,Commerial Self ,528,7255,528,3334,0,0
+50,23-Khailkalan,Khailkalan,31/4,Fareeda Begum,Naseem Ahmad,Khailkalan,9528474247,Residential Self ,330,3891,330,3891,90,390
+51,23-Khailkalan,Khailkalan,31/5,Fareeda Begum,Naseem Ahmad,Khailkalan,9528474247,-,0,0,0,0,0,0
+52,23-Khailkalan,Khailkalan,31/6,Fareeda Begum,Naseem Ahmad,Khailkalan,9528474247,-,0,0,0,0,0,0
+53,23-Khailkalan,Khailkalan,32,Meerhasan,Habib,Khailkalan,-,-,48,293,48,293,372,2556
+54,23-Khailkalan,Khailkalan,33,Yameen,Habib,Khailkalan,6395454275,Residential Self ,55,756,55,756,0,0
+55,23-Khailkalan,Khailkalan,34,Mohd kamil S/O SALIM,BANO W/O KAMIL,Khailkalan,-,-,220,3023,220,3023,200,1280
+56,23-Khailkalan,Khailkalan,35,Jinda,Jammu,Khailkalan,-,Residential Self ,48,0,48,0,420,0
+57,23-Khailkalan,Khailkalan,36,janni,Aliahmad,Khailkalan,7351621435,Residential Self ,73,1005,73,1005,347,2590
+58,23-Khailkalan,Khailkalan,37/1,Shaida W/O Nasir,Nasir S/O ASHFAK,Khailkalan,8755323436,Residential Self ,55,0,55,0,365,0
+59,23-Khailkalan,Khailkalan,38,Naseera W/O Mustkeem,"Murslin, Khursid,samer, Aadil S/O Mustkeem",Khailkalan,9045158081,Residential Self ,198,1529,198,1529,222,1152
+60,23-Khailkalan,Khailkalan,39,Saida,Ishak,Khailkalan,8267868009,Residential Self ,55,183,55,183,420,1240
+61,23-Khailkalan,Khailkalan,40,Sareef Ahmad,Aladiya,Khailkalan,-,-,56,343,56,343,365,1762
+62,23-Khailkalan,Khailkalan,41,Shabir,Banda,Khailkalan,9627707790,Residential Self ,45,1093,45,1096,0,0
+63,23-Khailkalan,Khailkalan,42,Shahdin,Banda,Khailkalan,8859601412,Residential Self ,55,524,55,524,0,0
+64,23-Khailkalan,Khailkalan,43,Chamo,shabir,Khailkalan,8006069090,Residential Self ,61,1478,61,1478,420,4884
+65,23-Khailkalan,Khailkalan,44,Islam,Masita,Khailkalan,8006781236,Residential Self ,55,256,55,256,365,1420
+66,23-Khailkalan,Khailkalan,45,Ishak,Masita,Khailkalan,9027475566,Residential Self ,55,2510,55,1289,0,0
+67,23-Khailkalan,Khailkalan,46,Anees,Safi,Khailkalan,8077971572,Residential Self ,73,445,73,445,347,1902
+68,23-Khailkalan,Khailkalan,47,Mahmud,Ahmad hasan,Khailkalan,7251091975,Residential Self ,121,1427,121,1427,299,1972
+69,23-Khailkalan,Khailkalan,48,Mobin,Safi,Khailkalan,9319111157,Residential Self ,44,204,44,268,376,1820
+70,23-Khailkalan,Khailkalan,"49,50",Istkar,Barkat urf babu,Khailkalan,8439267173,Residential Self ,100,100,100,100,320,320
+71,23-Khailkalan,Khailkalan,51,Mahboob,Jhandu,Khailkalan,9953136752,Residential Self ,110,1297,110,1305,310,2060
+72,23-Khailkalan,Khailkalan,51/1,"Kamil,aamil",Raseed,Khailkalan,8791680021,Residential Self ,165,547,165,547,255,745
+73,23-Khailkalan,Khailkalan,52,Aamil,Raseed,Khailkalan,9837505067,Residential Self ,165,767,165,767,0,0
+74,23-Khailkalan,Khailkalan,52/1,Raseed,Alarakha,Khailkalan,8630109591,Residential Self ,48,48,48,48,372,372
+75,23-Khailkalan,Khailkalan,52/2,Raseed,Alarakha,Khailkalan,8630109591,Residential Self ,48,121,121,121,299,299
+76,23-Khailkalan,Khailkalan,53,Noushad,Irshad,Khailkalan,7417262646,Residential Self ,87,1028,87,1028,333,2244
+77,23-Khailkalan,Khailkalan,54,Panchayti Chopal,-,Khailkalan,-,Residential Self ,0,0,0,0,420,7116
+78,23-Khailkalan,Khailkalan,55,Panchayti Chopal,-,Khailkalan,-,Residential Self ,0,0,0,0,0,0
+79,23-Khailkalan,Khailkalan,56,Manager Haneef,Rahimudin,Khailkalan,7505643439,Commerial Self ,121,1147,121,1925,0,0
+80,23-Khailkalan,Khailkalan,57,Manager Haneef,Rahimudin,Khailkalan,7505643439,-,0,4635,0,376,0,0
+81,23-Khailkalan,Khailkalan,57/1,Manager Haneef,Rahimudin,Khailkalan,7505643439,-,0,0,0,0,0,0
+82,23-Khailkalan,Khailkalan,58,"Sajjad,meharban,sakeel Mubsira","Kalu urf yaseen ,Ikram",Khailkalan,-,-,61,578,61,840,420,3185
+83,23-Khailkalan,Khailkalan,59,"Sajjad,meharban,sakeel Mubsira","Kalu urf yaseen ,Ikram",Khailkalan,-,-,0,0,0,0,0,0
+84,23-Khailkalan,Khailkalan,59/1,Noushad,Irshad,Khailkalan,7417262646,Commerial Self ,73,445,73,445,347,1675
+85,23-Khailkalan,Khailkalan,60,Jandu,Alabaksh,Khailkalan,9917669650,Residential Self ,48,565,48,565,420,2940
+86,23-Khailkalan,Khailkalan,60/1,Umardin,Jhandu,Khailkalan,8077164371,Commerial Self ,88,409,88,409,0,0
+87,23-Khailkalan,Khailkalan,60/2,Umardin,Jhandu,Khailkalan,8077164371,Commerial Self ,55,256,55,256,0,0
+88,23-Khailkalan,Khailkalan,61,Jandu,Alabaksh,Khailkalan,9917669650,Commerial Self ,44,519,44,519,376,2588
+89,23-Khailkalan,Khailkalan,62,Abdul Kayyum,Jareef,Khailkalan,9897871700,Residential Self ,165,1836,165,2289,255,510
+90,23-Khailkalan,Khailkalan,62/1,Ayyub,Jareef,Khailkalan,9568958989,Residential Self ,77,1058,77,909,420,3509
+91,23-Khailkalan,Khailkalan,63,Yusuf,Majeed,Khailkalan,9286790546,Residential Self ,330,2014,330,2014,0,0
+92,23-Khailkalan,Khailkalan,64,Yameen,Ibrahim,Khailkalan,8439789963,Residential Self ,55,0,55,0,0,0
+93,23-Khailkalan,Khailkalan,65,Naseem,Yameen,Khailkalan,8439789963,Residential Self ,48,0,48,0,372,0
+94,23-Khailkalan,Khailkalan,66,Gulista,Salimudin,Khailkalan,9068928631,Residential Self ,44,44,44,44,376,376
+95,23-Khailkalan,Khailkalan,66/1,Vakeel,Hameed,Khailkalan,7838570553,Residential Self ,48,299,48,293,0,0
+96,23-Khailkalan,Khailkalan,67,Haneef,Habib,Khailkalan,9012309360,Residential Self ,44,339,44,339,376,2076
+97,23-Khailkalan,Khailkalan,68,Haneef,Raisudin,Khailkalan,7505643439,Residential Self ,121,933,121,933,299,1614
+98,23-Khailkalan,Khailkalan,69,Rafeek,Hameed,Khailkalan,7895895495,Residential Self ,61,0,61,0,359,0
+99,23-Khailkalan,Khailkalan,70,Tahsen,Yaseen,Khailkalan,9568328786,Residential Self ,61,61,61,61,359,359
+100,23-Khailkalan,Khailkalan,70/1,Sabir,Fatha,Khailkalan,9557900121,Residential Self ,55,2230,55,1007,365,3510
+101,23-Khailkalan,Khailkalan,71,Sitara,Meerhasan,Khailkalan,9997932979,Residential Self ,55,756,55,756,420,3240
+102,23-Khailkalan,Khailkalan,72,Safeek,Karimulla,Khailkalan,7417679437,Residential Self ,73,1005,73,1005,420,5300
+103,23-Khailkalan,Khailkalan,73,Ghasita,Suleman,Khailkalan,-,-,88,88,88,88,420,420
+104,23-Khailkalan,Khailkalan,74,Mangta,Chandu,Khailkalan,-,-,77,358,77,358,343,1332
+105,23-Khailkalan,Khailkalan,75,Naseer,Chandu,Khailkalan,9634186017,Residential Self ,48,223,48,223,372,1448
+106,23-Khailkalan,Khailkalan,76,Maksud,Kalla,Khailkalan,9219778865,Residential Self ,109,229,109,229,311,622
+107,23-Khailkalan,Khailkalan,77,Kharunisha,Maksud,Khailkalan,9219778865,-,44,92,44,92,0,0
+108,23-Khailkalan,Khailkalan,78,Islam,Imamudin,Khailkalan,9927579388,Residential Self ,48,101,48,101,420,936
+109,23-Khailkalan,Khailkalan,79,Islam,Imamudin,Khailkalan,9927579388,Residential Self ,55,116,55,116,0,0
+110,23-Khailkalan,Khailkalan,80,Imamudin,Ismail,Khailkalan,-,-,48,293,48,293,372,1800
+111,23-Khailkalan,Khailkalan,81,Ruksana begum,Haji kamrudin,Khailkalan,9045139792,Residential Self ,165,0,165,0,255,0
+112,23-Khailkalan,Khailkalan,82,Vahid,Rasulla,Khailkalan,8937008176,Residential Self ,48,101,48,102,372,744
+113,23-Khailkalan,Khailkalan,83,Sabir,Rasulla,Khailkalan,9045195038,Residential Self ,73,153,73,153,347,694
+114,23-Khailkalan,Khailkalan,84,Baseer,Ismail,Khailkalan,9997015570,Residential Self ,61,0,61,0,359,0
+115,23-Khailkalan,Khailkalan,85,Baseer,Ismail,Khailkalan,9997015570,Commerial Self ,55,0,55,0,0,0
+116,23-Khailkalan,Khailkalan,86,Majidan,Hameed,Khailkalan,8273948527,Residential Self ,73,73,73,74,420,840
+117,23-Khailkalan,Khailkalan,87,Janam,Majeed,Khailkalan,8439544881,Residential Self ,48,236,48,2477,372,2052
+118,23-Khailkalan,Khailkalan,88,Janam,Majeed,Khailkalan,8439544881,Residential Self ,88,680,88,1036,0,0
+119,23-Khailkalan,Khailkalan,89,Samaydin,Baru,Khailkalan,9045687242,-,55,337,55,337,420,3638
+120,23-Khailkalan,Khailkalan,90,Hameed,Baru,Khailkalan,9897658456,Residential Self ,165,3872,165,3440,255,2205
+121,23-Khailkalan,Khailkalan,91,Lateef,Saidudin,Khailkalan,9729646592,Residential Self ,66,778,66,778,354,2412
+122,23-Khailkalan,Khailkalan,91/1,Jahur,Saidudin,Khailkalan,9897465313,Residential Self ,55,116,55,116,365,730
+123,23-Khailkalan,Khailkalan,91/2,Anees,Saidudin,Khailkalan,8755524338,Residential Self ,55,116,55,116,365,730
+124,23-Khailkalan,Khailkalan,92,Intiyaj,Raseed,Khailkalan,8791358182,Residential Self ,55,55,55,55,420,420
+125,23-Khailkalan,Khailkalan,92/1,Mumtaj,Raseed,Khailkalan,9528613617,Residential Self ,55,0,55,0,0,0
+126,23-Khailkalan,Khailkalan,93,Janudin,Sakrudin,Khailkalan,9897772135,Residential Self ,61,128,61,128,0,0
+127,23-Khailkalan,Khailkalan,94,Samaydin,Baru,Khailkalan,-,-,73,445,73,445,347,1675
+128,23-Khailkalan,Khailkalan,95,Intiyaj,Najeer,Khailkalan,7668786489,Residential Self ,73,241,73,241,0,0
+129,23-Khailkalan,Khailkalan,96,Inam,Mangta,Khailkalan,8265809471,Residential Self ,110,110,110,110,0,0
+130,23-Khailkalan,Khailkalan,"96/1,97",Inam,Mangta,Khailkalan,8265809471,Commerial Self ,165,560,165,1275,255,1350
+131,23-Khailkalan,Khailkalan,98,Naseer,Najeer,Khailkalan,9045368427,Residential Self ,73,338,73,338,347,1348
+132,23-Khailkalan,Khailkalan,99,Raseed,Najeer,Khailkalan,9760610816,Residential Self ,73,153,73,153,347,694
+133,23-Khailkalan,Khailkalan,99/1,Mumtaj,Roshan,Khailkalan,9761870009,Residential Self ,55,183,55,183,365,2500
+134,23-Khailkalan,Khailkalan,100,Inam,Mangta,Khailkalan,8630614658,Residential Self ,48,293,48,293,0,0
+135,23-Khailkalan,Khailkalan,101,Batul,Said,Khailkalan,8954607084,Residential Self ,87,87,87,87,333,333
+136,23-Khailkalan,Khailkalan,102,Shokin,Yasin,Khailkalan,7017482186,Residential Self ,44,417,44,417,376,2332
+137,23-Khailkalan,Khailkalan,103,Nura,Mangta,Khailkalan,7417905537,Residential Self ,87,1383,87,1383,333,2686
+138,23-Khailkalan,Khailkalan,104,"Ahsan, imran ,Gulsher","alimudin ,Mustafa",Khailkalan,6395885630,Residential Self ,110,631,110,1297,310,2060
+139,23-Khailkalan,Khailkalan,104/1,"Ahsan, imran ,Gulsher","alimudin ,Mustafa",Khailkalan,6395885630,Residential Self ,110,1297,110,1510,310,2060
+140,23-Khailkalan,Khailkalan,105,Fareeda ,Faiyaj,Khailkalan,9639481651,Residential Self ,100,100,100,100,420,2496
+141,23-Khailkalan,Khailkalan,105/1,Mumtaj,Roshan,Khailkalan,8899193909,Residential Self ,55,650,55,650,0,0
+142,23-Khailkalan,Khailkalan,106,Majeed,Sarfudin,Khailkalan,9012177005,Residential Self ,87,87,87,87,333,333
+143,23-Khailkalan,Khailkalan,107,Ikram,Ajimulla,Khailkalan,9917109918,Residential Self ,31,65,0,0,0,0
+144,23-Khailkalan,Khailkalan,108,Ikram,Ajimulla,Khailkalan,9917109918,Residential Self ,110,231,110,231,310,620
+145,23-Khailkalan,Khailkalan,108/1,Aslam,Ikram,Khailkalan,8430303020,Residential Self ,110,1297,110,1297,310,2060
+146,23-Khailkalan,Khailkalan,109,Mangta,Majeed,Khailkalan,7983162374,Residential Self ,44,519,44,519,376,2588
+147,23-Khailkalan,Khailkalan,110,"Jareena ,Manavar,mustkim,azim.aarish",Yusuf,Khailkalan,7055727130,Residential Self ,396,3758,396,3758,24,60
+148,23-Khailkalan,Khailkalan,111,Ilyash,Vahid,Khailkalan,7217287928,Residential Self ,48,0,48,0,372,0
+149,23-Khailkalan,Khailkalan,112,Shanoo,Shahid,Khailkalan,-,Residential Self ,100,889,100,874,0,0
+150,23-Khailkalan,Khailkalan,113,Vakeela,Nuru,Khailkalan,-,-,110,1748,110,1750,0,0
+151,23-Khailkalan,Khailkalan,113/1,Dilshad,Haji ali hasan,Khailkalan,9650834727,Residential Self ,110,0,110,0,320,0
+152,23-Khailkalan,Khailkalan,114,Shalim,Banda,Khailkalan,-,-,55,256,55,256,365,1420
+153,23-Khailkalan,Khailkalan,115,Vahid,Karimulla,Khailkalan,9759742314,Residential Self ,48,159,48,160,372,1096
+154,23-Khailkalan,Khailkalan,116,Seeda,Najeer,Khailkalan,9012377072,Residential Self ,66,404,66,404,354,2692
+155,23-Khailkalan,Khailkalan,117,Najeer,Alarazi,Khailkalan,-,Residential Self ,55,426,55,650,372,2061
+156,23-Khailkalan,Khailkalan,118,Raseed,Najeer,Khailkalan,-,Residential Self ,44,519,44,519,376,2588
+157,23-Khailkalan,Khailkalan,119,Saidudin,Noormohmmad,Khailkalan,-,Residential Self ,55,756,55,756,365,2750
+158,23-Khailkalan,Khailkalan,120,MAhboob,Sareef,Khailkalan,-,-,73,1160,73,1160,347,2824
+159,23-Khailkalan,Khailkalan,121,Saleem,Habib,Khailkalan,9355529042,Residential Self ,48,370,48,455,372,2052
+160,23-Khailkalan,Khailkalan,121/1,Saleem,Habib,Khailkalan,9355529042,Residential Self ,48,0,48,0,0,0
+161,23-Khailkalan,Khailkalan,121/2,Saleem,Habib,Khailkalan,9355529042,Residential Self ,44,0,44,0,376,0
+162,23-Khailkalan,Khailkalan,122,Sareef,Khudabaksh,Khailkalan,-,Residential Self ,396,0,396,0,420,0
+163,23-Khailkalan,Khailkalan,123,Islam,Ramjani,Khailkalan,9897768492,Residential Self ,73,153,73,153,347,694
+164,23-Khailkalan,Khailkalan,123/1,Ikbal,Nura,Khailkalan,-,-,66,778,66,778,0,0
+165,23-Khailkalan,Khailkalan,124,Nura,Mangta,Khailkalan,-,-,44,204,44,204,376,1464
+166,23-Khailkalan,Khailkalan,124/1,Afjal,Mangta,Khailkalan,-,-,77,1821,77,1804,0,0
+167,23-Khailkalan,Khailkalan,125,Manjura,Saidudin,Khailkalan,7417217090,Residential Self ,55,337,55,337,365,1765
+168,23-Khailkalan,Khailkalan,126,Chandu,Abdul kareem,Khailkalan,9897980826,Residential Self ,55,426,55,426,365,2010
+169,23-Khailkalan,Khailkalan,127,Liyakat,Sabeer,Khailkalan,9149296377,Residential Self ,48,565,48,565,372,2556
+170,23-Khailkalan,Khailkalan,127/1,Sabeer,Yusuf,Khailkalan,8265919939,Residential Self ,87,1028,87,1028,333,2244
+171,23-Khailkalan,Khailkalan,128,Rafeef Ahmad,Raseed Ahmad,Khailkalan,9897582066,Residential Self ,55,0,55,0,0,0
+172,23-Khailkalan,Khailkalan,128/1,"Sabeer ,Fatma","Majeed ,Sabeer",Khailkalan,9027442742,Residential Self ,44,204,44,204,376,1464
+173,23-Khailkalan,Khailkalan,129,Rafeek,Raseed,Khailkalan,9897582066,Residential Self ,97,0,97,0,323,0
+174,23-Khailkalan,Khailkalan,129/1,Jakiya bano,Rafeek,Khailkalan,8791116474,Tower,4620,0,4620,0,0,0
+175,23-Khailkalan,Khailkalan,130,Aziz,Mohmmad,Khailkalan,8791853602,-,97,748,97,748,323,1758
+176,23-Khailkalan,Khailkalan,131,Aamna,Sabeer,Khailkalan,9528515428,Residential Self ,87,292,87,1124,333,1292
+177,23-Khailkalan,Khailkalan,131/1,Naseema,Kamil,Khailkalan,-,Residential Self ,110,683,110,1510,365,2500
+178,23-Khailkalan,Khailkalan,131/2,Sakeela,Ikram,Khailkalan,9760145191,Residential Self ,109,109,109,229,420,420
+179,23-Khailkalan,Khailkalan,131/3,Sherdin,Peeru,Khailkalan,-,-,55,270,55,55,420,1149
+180,23-Khailkalan,Khailkalan,131/3A,Shahdin,Peeru,Khailkalan,-,-,48,297,48,659,0,0
+181,23-Khailkalan,Khailkalan,133,Sakuri,Ismail,Khailkalan,8510032552,Open Plot ,87,541,87,2932,333,4952
+182,23-Khailkalan,Khailkalan,133/1,Kamil,Ismail,Khailkalan,8510032552,Open Plot ,44,44,44,268,0,0
+183,23-Khailkalan,Khailkalan,134,Noorjaha,Vahid,Khailkalan,-,Residential Self ,88,1334,88,2064,332,4056
+184,23-Khailkalan,Khailkalan,134/1,Dilshad,Vahid,Khailkalan,9997786915,Residential Self ,44,92,44,95,0,0
+185,23-Khailkalan,Khailkalan,135,Yusuf,Majeed,Khailkalan,750052400,Residential Self ,55,55,55,55,365,365
+186,23-Khailkalan,Khailkalan,136,Nafees,Majeed,Khailkalan,7417213873,Residential Self ,73,338,73,338,420,1713
+187,23-Khailkalan,Khailkalan,136/1,Afjal,Raseed,Khailkalan,9897765014,-,55,116,55,116,0,0
+188,23-Khailkalan,Khailkalan,136/2,Afjal,Raseed,Khailkalan,9897765014,-,44,92,44,92,0,0
+189,23-Khailkalan,Khailkalan,136/3,Sareef,Raseed,Khailkalan,9368314699,Residential Self ,88,185,88,185,420,840
+190,23-Khailkalan,Khailkalan,136/4,Rafeek,Raseed,Khailkalan,9897582066,Residential Self ,55,0,55,0,0,0
+191,23-Khailkalan,Khailkalan,137,Zero,Raseed,Khailkalan,7505843852,Residential Self ,97,450,97,450,323,1252
+192,23-Khailkalan,Khailkalan,138,"Mahboob, nafees",Sareef,Khailkalan,8439309407,Residential Self ,67,141,67,141,353,706
+193,23-Khailkalan,Khailkalan,139,Nafees,Sareef,Khailkalan,9997352380,Residential Self ,55,116,55,116,365,730
+194,23-Khailkalan,Khailkalan,140,Gulshan,Irshad,Khailkalan,6396828035,Residential Self ,55,337,55,337,365,1765
+195,23-Khailkalan,Khailkalan,141,Haneef,Ismail,Khailkalan,8755941790,Residential Self ,55,55,55,55,365,365
+196,23-Khailkalan,Khailkalan,141/1,Ismail,Majeed,Khailkalan,-,-,61,1478,61,1480,359,4682
+197,23-Khailkalan,Khailkalan,141/2,Anees,Ismail,Khailkalan,-,-,48,1174,48,1168,0,0
+198,23-Khailkalan,Khailkalan,141/3,Sareef,Ismail,Khailkalan,9528734030,Residential Self ,48,0,48,92,0,0
+199,23-Khailkalan,Khailkalan,142,Ayyub,Sabeer,Khailkalan,-,-,73,1331,73,1331,420,3840
+200,23-Khailkalan,Khailkalan,142/1,Nejamudin,Salimudin,Khailkalan,8535032913,Residential Self ,55,55,55,55,420,420
+201,23-Khailkalan,Khailkalan,143,Saida,Baseer,Khailkalan,8791477582,Residential Self ,55,116,55,116,420,840
+202,23-Khailkalan,Khailkalan,144,"Mahmudan ,Abdulhak",Yameen,Khailkalan,7017541961,Residential Self ,88,0,88,0,332,1876
+203,23-Khailkalan,Khailkalan,145,"Intjar ,Nahid ,Jahida","Mohd Yusuf ,Abdul rahman",Khailkalan,-,-,110,364,110,364,310,910
+204,23-Khailkalan,Khailkalan,146,Ikram,Majeed,Khailkalan,9082359543,Residential Self ,48,48,48,48,420,420
+205,23-Khailkalan,Khailkalan,146/1,Israr,Majeed,Khailkalan,7534889247,Residential Self ,110,1748,110,1750,0,0
+206,23-Khailkalan,Khailkalan,146/2,salamati,islam,Khailkalan,-,-,66,66,66,66,354,354
+207,23-Khailkalan,Khailkalan,146/3,Inam,Majeed,Khailkalan,7988596827,Residential Self ,55,55,55,55,0,0
+208,23-Khailkalan,Khailkalan,147,Najeer,Majeed,Khailkalan,7417745493,Residential Self ,44,0,44,0,376,0
+209,23-Khailkalan,Khailkalan,148,Alihasan,Majeed,Khailkalan,-,Residential Self ,55,337,55,337,365,1765
+210,23-Khailkalan,Khailkalan,149,Ajimulla,Ilahibaksh,Khailkalan,7455868140,Residential Self ,87,0,87,288,420,0
+211,23-Khailkalan,Khailkalan,150,Hakimulla,Imamudin,Khailkalan,7417672442,Residential Self ,61,283,61,283,359,1396
+212,23-Khailkalan,Khailkalan,151,Aliahmad,Vahid,Khailkalan,8445755735,Residential Self ,48,48,48,48,420,420
+213,23-Khailkalan,Khailkalan,151/1,Sabeer,Vahid,Khailkalan,7417290925,Residential Self ,48,293,48,293,0,0
+214,23-Khailkalan,Khailkalan,152,Badlu,Ajimulla,Khailkalan,7417868834,Residential Self ,55,55,55,55,365,365
+215,23-Khailkalan,Khailkalan,153,"Nafeesa ,Islam, ikram, khursid, intjar,imran,akbar,rizvan",Idrish,Khailkalan,6396734838,Residential Self ,330,3891,330,3891,90,390
+216,23-Khailkalan,Khailkalan,154,Ameer ahmad,Abdul Rafeek,Khailkalan,-,-,0,0,0,0,0,0
+217,23-Khailkalan,Khailkalan,155,Riyasat,Rafeek,Khailkalan,-,Open Plot ,44,2253,44,1331,0,0
+218,23-Khailkalan,Khailkalan,156,Sakur,Salla,Khailkalan,-,-,66,219,66,219,0,0
+219,23-Khailkalan,Khailkalan,157,Masjid Darvaja kaji ka bagh Ibabat gah,-,Khailkalan,-,Masjid,0,0,0,0,0,0
+220,23-Khailkalan,Khailkalan,157/2,Fareed,Yaseen,Khailkalan,-,-,165,547,165,547,255,1515
+221,23-Khailkalan,Khailkalan,158,Ikram,Said,Khailkalan,7417626651,Residential Self ,48,48,48,48,0,0
+222,23-Khailkalan,Khailkalan,158/1,"Jarifa ,Furkan,irfan,faijan,jishan",Ikbal,Khailkalan,7310868082,Residential Self ,55,183,55,183,365,1075
+223,23-Khailkalan,Khailkalan,159,Anees,Habib,Khailkalan,-,-,61,721,61,721,359,2452
+224,23-Khailkalan,Khailkalan,160,"Asgar s/o Jahur
+v
+Aarish, Monish s/o Akbar
+v
+Sanjeeda w/o Akbar",Jahur,Khailkalan,8899501027,Residential Self ,97,722,97,939,420,2640
+225,23-Khailkalan,Khailkalan,161,Hamidan,Nejamudin,Khailkalan,8077036026,Residential Self ,87,87,87,87,333,333
+226,23-Khailkalan,Khailkalan,161/1,Kasim,Nejamudin,Khailkalan,-,-,45,95,45,95,375,750
+227,23-Khailkalan,Khailkalan,162,"Sageer, sabeer, ikram",kaala,Khailkalan,7505393535,Residential Self ,87,531,87,531,420,2340
+228,23-Khailkalan,Khailkalan,161/2,"Hamidan ,Hasim",Nejamudin,Khailkalan,8077036026,Residential Self ,55,116,55,116,0,0
+229,23-Khailkalan,Khailkalan,161/3,"Hamidan ,Hasim",Nejamudin,Khailkalan,8439756598,Residential Self ,56,118,55,116,365,730
+230,23-Khailkalan,Khailkalan,163,Mahmud,Baseer,Khailkalan,-,Residential Self ,109,0,109,0,311,0
+231,23-Khailkalan,Khailkalan,164,Alimudin,Vahid,Khailkalan,9897382421,Residential Self ,110,231,110,231,310,620
+232,23-Khailkalan,Khailkalan,165,Sabeer,Abdul kareem,Khailkalan,7017532148,Residential Self ,77,255,77,369,343,1009
+233,23-Khailkalan,Khailkalan,166,Nafees,Rafeek,Khailkalan,7351810933,Residential Self ,120,1139,120,1139,300,1800
+234,23-Khailkalan,Khailkalan,"167,167/1",Sakeel,Ismail,Khailkalan,6397718591,Residential Self ,66,323,66,323,420,1640
+235,23-Khailkalan,Khailkalan,168,Baru,Kishan,Khailkalan,-,Residential Self ,55,183,55,183,365,1075
+236,23-Khailkalan,Khailkalan,169,Jaypal,Malkhan,Khailkalan,-,Open Plot ,48,1807,48,1807,420,4140
+237,23-Khailkalan,Khailkalan,170,Iqbal,Sadeek,Khailkalan,9897999689,Residential Self ,48,763,48,763,0,0
+238,23-Khailkalan,Khailkalan,171,Nanha,Sadeek,Khailkalan,8755140691,Residential Self ,145,674,145,674,275,1060
+239,23-Khailkalan,Khailkalan,172,Hameed,Imamudin,Khailkalan,9634153914,Residential Self ,55,116,55,116,420,420
+240,23-Khailkalan,Khailkalan,173,Mohd Shokin,Baseer Ahmad,Khailkalan,-,-,120,926,120,926,300,1620
+241,23-Khailkalan,Khailkalan,174,Said,Vahid,Khailkalan,-,Open Plot ,44,0,44,0,420,0
+242,23-Khailkalan,Khailkalan,175,Nanu,Chuniya,Khailkalan,9997505284,Residential Self ,88,538,88,538,332,1600
+243,23-Khailkalan,Khailkalan,176,Rais,Hameed,Khailkalan,-,-,87,1383,87,1383,333,3818
+244,23-Khailkalan,Khailkalan,176/1,Alimudin,Vahid,Khailkalan,-,-,87,183,87,183,333,2686
+245,23-Khailkalan,Khailkalan,176/A,Saleem,Vahid,Khailkalan,-,-,55,756,55,756,0,0
+246,23-Khailkalan,Khailkalan,176/B,Harun,Said,Khailkalan,-,-,145,674,145,674,420,1640
+247,23-Khailkalan,Khailkalan,174/1,Islam,Imamudin,Khailkalan,-,Open Plot ,87,0,87,0,333,0
+248,23-Khailkalan,Khailkalan,176/2,Safeek,Sareef,Khailkalan,8439719376,Residential Self ,45,617,45,617,375,2839
+249,23-Khailkalan,Khailkalan,176/2A,Yakub,Islam,Khailkalan,8477866700,Residential Self ,55,337,55,337,365,1765
+250,23-Khailkalan,Khailkalan,176/C,Mohd Umar,Said,Khailkalan,-,-,88,680,88,680,332,0
+251,23-Khailkalan,Khailkalan,176/3,Mahboob,Sareef,Khailkalan,8439525452,Residential Self ,77,0,77,0,0,0
+252,23-Khailkalan,Khailkalan,176/4,Mumtaj,Yaseen,Khailkalan,7668382844,Residential Self ,77,0,77,0,420,0
+253,23-Khailkalan,Khailkalan,176/5,Intjar,Yaseen,Khailkalan,8126699232,Residential Self ,198,416,198,416,0,0
+254,23-Khailkalan,Khailkalan,177,majeed,Vahid,Khailkalan,6398443694,Residential Self ,73,241,73,241,0,0
+255,23-Khailkalan,Khailkalan,178,Maksud,Baseer,Khailkalan,6397398662,Residential Self ,55,0,55,0,365,2500
+256,23-Khailkalan,Khailkalan,179,Farukh,Ramjani,Khailkalan,7310802827,Residential Self ,48,101,48,101,420,840
+257,23-Khailkalan,Khailkalan,180,Faiyaj,Yaseen,Khailkalan,997763278,Residential Self ,97,97,97,97,323,323
+258,23-Khailkalan,Khailkalan,181,Islam,Nanha,Khailkalan,-,Residential Self ,55,55,55,55,365,365
+259,23-Khailkalan,Khailkalan,182,Naseem,Nanha,Khailkalan,8923653354,Residential Self ,48,0,48,0,372,0
+260,23-Khailkalan,Khailkalan,183,Yakub,Nanha,Khailkalan,-,-,87,0,87,0,333,0
+261,23-Khailkalan,Khailkalan,184,Ilyash,Nanha,Khailkalan,-,-,87,0,87,0,333,0
+262,23-Khailkalan,Khailkalan,185,Sadikan,Raseed,Khailkalan,-,-,330,8954,330,7733,0,0
+263,23-Khailkalan,Khailkalan,186,A. Aziz,Majeed,Khailkalan,-,-,50,233,50,233,370,1440
+264,23-Khailkalan,Khailkalan,187,Amjad,Julfkaar,Khailkalan,8266062021,Residential Self ,55,337,55,337,365,730
+265,23-Khailkalan,Khailkalan,188,Yusuf,Nanu,Khailkalan,8439414060,Residential Self ,48,565,48,565,372,2556
+266,23-Khailkalan,Khailkalan,188/1,Master Inam,Yusuf,Khailkalan,9897674911,Residential Self ,48,101,48,101,372,996
+267,23-Khailkalan,Khailkalan,189,Sadik,Ibrahim,Khailkalan,9634615040,Residential Self ,55,0,55,0,365,0
+268,23-Khailkalan,Khailkalan,190,Nijamudin,Salimudin,Khailkalan,9045651248,Residential Self ,48,48,48,48,372,372
+269,23-Khailkalan,Khailkalan,191,Haneef,Samaydin,Khailkalan,8791487880,Residential Self ,97,204,97,204,323,646
+270,23-Khailkalan,Khailkalan,192,Ilyash,Sareef,Khailkalan,9528987790,Residential Self ,55,337,55,337,365,1765
+271,23-Khailkalan,Khailkalan,193,Sameem,Sareef,Khailkalan,8194004770,Residential Self ,87,404,87,404,333,1292
+272,23-Khailkalan,Khailkalan,194,Fareed,Said,Khailkalan,9045528266,Residential Self ,87,87,87,87,333,333
+273,23-Khailkalan,Khailkalan,195,Muniba,Said,Khailkalan,9045738266,Residential Self ,87,4463,87,4424,333,333
+274,23-Khailkalan,Khailkalan,195/1,Jubeda khatun,Afjal,Khailkalan,9897765014,Residential Self ,48,101,48,101,0,0
+275,23-Khailkalan,Khailkalan,196,Aasif ali,Mohd Yasin,Khailkalan,8711972786,Residential Self ,87,1196,87,1196,0,0
+276,23-Khailkalan,Khailkalan,196/1,Manavar,Yaseen,Khailkalan,-,Residential Self ,77,909,77,909,343,2324
+277,23-Khailkalan,Khailkalan,197,Yaseen,Raseed,Khailkalan,8171932438,Residential Self ,61,721,61,721,359,2452
+278,23-Khailkalan,Khailkalan,197/1,Anjum,Mustkeem,Khailkalan,9045322542,Residential Self ,87,183,87,183,333,666
+279,23-Khailkalan,Khailkalan,197/2,Tahir,Habib,Khailkalan,8439786641,Residential Self ,264,264,264,2503,156,792
+280,23-Khailkalan,Khailkalan,197/3,Aneesa,Yaseen,Khailkalan,7817938219,Residential Self ,87,531,87,531,333,1605
+281,23-Khailkalan,Khailkalan,197/4,Toheed,Said,Khailkalan,-,-,87,2106,87,2106,333,3356
+282,23-Khailkalan,Khailkalan,197/5,Imran,Riyasat,Khailkalan,8684038438,Residential Self ,200,1780,200,1897,420,2274
+283,23-Khailkalan,Khailkalan,197/5A,Islam,Ameer ahmad,Khailkalan,-,-,330,3130,330,3100,90,390
+284,23-Khailkalan,Khailkalan,197/6,Akhtar,Nura,Khailkalan,-,Residential Self ,132,132,132,132,288,288
+285,23-Khailkalan,Khailkalan,198,Khaleel,Naseer,Khailkalan,-,Residential Self ,87,1196,87,1196,420,3240
+286,23-Khailkalan,Khailkalan,198/1,Naseem,Naseer,Khailkalan,9755668178,Residential Self ,55,337,55,337,365,2010
+287,23-Khailkalan,Khailkalan,198/2,Jamil,Naseer,Khailkalan,9568959437,Residential Self ,55,55,55,55,365,365
+288,23-Khailkalan,Khailkalan,199,ISLAM,ALADDIN,Khailkalan,7988500657,Residential Self ,87,652,87,404,333,1292
+289,23-Khailkalan,Khailkalan,199/1,"Sakeel, Rafeek",Samaydin,Khailkalan,6395205107,Residential Self ,61,721,61,1647,0,0
+290,23-Khailkalan,Khailkalan,200,Kamil,raseed,Khailkalan,-,Residential Self ,133,133,133,133,287,287
+291,23-Khailkalan,Khailkalan,200/1,Saleem,Naseer,Khailkalan,9520332742,Residential Self ,87,1196,87,1196,333,4952
+292,23-Khailkalan,Khailkalan,200/2,Raseed,Rahmudin,Khailkalan,9548202651,Residential Self ,55,55,55,55,0,0
+293,23-Khailkalan,Khailkalan,201,Raseed,Rahmudin,Khailkalan,9548202651,Residential Self ,61,61,61,61,359,359
+294,23-Khailkalan,Khailkalan,202,Ikram,Yusuf,Khailkalan,9149386594,Residential Self ,73,73,73,73,420,420
+295,23-Khailkalan,Khailkalan,203,Maksud,Shalim,Khailkalan,9368983673,Residential Self ,85,520,85,520,0,0
+296,23-Khailkalan,Khailkalan,203/1,Shokat,Maksud,Khailkalan,9368983673,Residential Self ,88,727,88,538,332,1600
+297,23-Khailkalan,Khailkalan,203/2,Yusuf,Maksud,Khailkalan,8859903655,Residential Self ,88,409,88,409,332,1288
+298,23-Khailkalan,Khailkalan,204,Sarifan,Naseer,Khailkalan,-,Residential Self ,110,510,110,510,420,1640
+299,23-Khailkalan,Khailkalan,204/1,Mahmud,Imamudin,Khailkalan,9557031198,Residential Self ,48,293,48,293,420,2640
+300,23-Khailkalan,Khailkalan,204/2,Mahmud,Imamudin,Khailkalan,9557031198,Residential Self ,44,417,44,417,420,2640
+301,23-Khailkalan,Khailkalan,204/3,Mahmud,Imamudin,Khailkalan,9557031198,Residential Self ,66,627,66,627,0,0
+302,23-Khailkalan,Khailkalan,205,Rafeek,Jalaludin,Khailkalan,-,Residential Self ,73,866,73,864,347,2356
+303,23-Khailkalan,Khailkalan,205/1,Meerhasan,Naseer,Khailkalan,-,Residential Self ,66,307,66,307,0,0
+304,23-Khailkalan,Khailkalan,206,Rasidan,Ali hasan,Khailkalan,-,Residential Self ,109,506,109,506,317,1228
+305,23-Khailkalan,Khailkalan,207,Naseema,Mangta,Khailkalan,8273275194,Residential Self ,48,48,48,48,420,420
+306,23-Khailkalan,Khailkalan,208,Vahid,Karimulla,Khailkalan,-,Residential Self ,85,85,85,85,420,1240
+307,23-Khailkalan,Khailkalan,209,Sareef,Vahid,Khailkalan,9045765065,Residential Self ,85,520,85,520,335,1615
+308,23-Khailkalan,Khailkalan,210,Islam,Vahid,Khailkalan,-,Residential Self ,77,162,77,162,420,1240
+309,23-Khailkalan,Khailkalan,210/1,"Rafeek ,Meena","Baseer ,Rafeek",Khailkalan,8433174533,Residential Self ,61,0,61,0,359,0
+310,23-Khailkalan,Khailkalan,211,Yameen,Mida,Khailkalan,-,Residential Self ,55,256,55,256,0,0
+311,23-Khailkalan,Khailkalan,211/1,Yaseen,Mida,Khailkalan,8979677898,Residential Self ,61,578,61,578,359,1396
+312,23-Khailkalan,Khailkalan,212,Niyaj,Rahamtulla,Khailkalan,9897871696,Residential Self ,48,48,48,48,372,372
+313,23-Khailkalan,Khailkalan,213,Khurseda,Ilyas,Khailkalan,9761600014,Residential Self ,48,101,48,101,372,1096
+314,23-Khailkalan,Khailkalan,214,Jamel,Kamaludin,Khailkalan,6397952757,Residential Self ,73,445,73,445,347,1675
+315,23-Khailkalan,Khailkalan,215,majeed,Baru,Khailkalan,9760367600,Residential Self ,55,0,55,55,365,2750
+316,23-Khailkalan,Khailkalan,215/1,Khusnuda,Sameem ahmad,Khailkalan,6397702745,Residential Self ,87,671,87,825,420,2340
+317,23-Khailkalan,Khailkalan,216,Jareef Ahmad,Alabanda,Khailkalan,9897871696,Residential Self ,87,87,87,87,0,0
+318,23-Khailkalan,Khailkalan,216/1,Said,Chandu,Khailkalan,9557820485,Residential Self ,48,48,48,48,372,372
+319,23-Khailkalan,Khailkalan,217,Najeer,Gaffur,Khailkalan,-,Residential Self ,87,0,87,428,333,2244
+320,23-Khailkalan,Khailkalan,218,Shalim,Majeed,Khailkalan,9917943921,Residential Self ,55,0,55,0,365,0
+321,23-Khailkalan,Khailkalan,219,Hameed,Majeed,Khailkalan,-,Residential Self ,264,0,264,0,0,0
+322,23-Khailkalan,Khailkalan,220,Alimudin,Bundu,Khailkalan,8791431758,Residential Self ,61,61,61,61,359,359
+323,23-Khailkalan,Khailkalan,219/1,Islam,Jamil,Khailkalan,7464820342,Residential Self ,66,66,66,66,354,354
+324,23-Khailkalan,Khailkalan,219/2,Tahir,Jamil,Khailkalan,7417431618,Residential Self ,66,66,66,66,354,1178
+325,23-Khailkalan,Khailkalan,220/1,Hameed,Raseed,Khailkalan,8954928154,Residential Self ,44,145,44,145,0,0
+326,23-Khailkalan,Khailkalan,220/2,"Yameen ,Sajoo","Baru ,Yaseen",Khailkalan,6397778784,Residential Self ,87,87,87,87,420,420
+327,23-Khailkalan,Khailkalan,220/2A,Kamil,Naseer,Khailkalan,6395384782,Residential Self ,61,372,61,372,359,718
+328,23-Khailkalan,Khailkalan,220/2B,Raseed,Najeer,Khailkalan,9045251148,Residential Self ,87,2932,87,1028,333,2244
+329,23-Khailkalan,Khailkalan,220/3,Yakub,Vahid,Khailkalan,9389030372,Residential Self ,48,101,48,101,372,1320
+330,23-Khailkalan,Khailkalan,220/4,Said,Chandu,Khailkalan,9557860485,Residential Self ,55,55,55,55,365,365
+331,23-Khailkalan,Khailkalan,221,Yameen,Suleman,Khailkalan,-,Residential Self ,87,87,87,87,333,333
+332,23-Khailkalan,Khailkalan,222,"Safikan ,Shalim","Shalim ,Abdul majeed",Khailkalan,-,Residential Self ,110,110,110,110,0,0
+333,23-Khailkalan,Khailkalan,222/1,Islam,Mohmmad,Khailkalan,-,Residential Self ,61,61,61,61,359,359
+334,23-Khailkalan,Khailkalan,223,Mahdi hasan,Mohmmad,Khailkalan,9997578075,Residential Self ,87,531,87,531,333,1605
+335,23-Khailkalan,Khailkalan,224,Naseem,Mohmmad,Khailkalan,-,Residential Self ,48,48,48,48,0,0
+336,23-Khailkalan,Khailkalan,225,Islam,Mohmmad,Khailkalan,-,Residential Self ,48,48,48,48,372,420
+337,23-Khailkalan,Khailkalan,226,Ahsan,Majeed,Khailkalan,8650473680,Residential Self ,87,0,87,0,333,0
+338,23-Khailkalan,Khailkalan,227,"Rafikan ,Sameem A. Alim khan","Abdul hakeeb ,A. Hakeem",Khailkalan,7417803940,Residential Self ,165,1946,165,1946,255,1635
+339,23-Khailkalan,Khailkalan,"2,28,229",Said,Maanu,Khailkalan,-,Residential Self ,286,2715,286,2738,134,638
+340,23-Khailkalan,Khailkalan,230,Naseer,Umardin,Khailkalan,-,Residential Self ,198,920,198,920,0,0
+341,23-Khailkalan,Khailkalan,231,SAMIMA,GAYYUR,Khailkalan,-,Residential Self ,77,162,77,162,332,664
+342,23-Khailkalan,Khailkalan,232,Mahboob,Ramjani,Khailkalan,7533885448,Residential Self ,55,116,55,116,365,730
+343,23-Khailkalan,Khailkalan,233,Kamil,Sakeel,Khailkalan,-,Residential Self ,200,0,200,0,372,372
+344,23-Khailkalan,Khailkalan,234,Sugra,Sarfudin,Khailkalan,-,Residential Self ,48,455,48,455,0,0
+345,23-Khailkalan,Khailkalan,235,Islam,Ajimudin,Khailkalan,6395265901,Residential Self ,55,650,55,650,365,2500
+346,23-Khailkalan,Khailkalan,236,Aslam,Maksud,Khailkalan,9319595889,Residential Self ,87,87,87,87,333,333
+347,23-Khailkalan,Khailkalan,237,Haneef,Majeed,Khailkalan,9520332684,Residential Self ,77,358,77,358,420,1640
+348,23-Khailkalan,Khailkalan,238,Sareef,Sageer,Khailkalan,9528283128,Residential Self ,330,330,330,330,90,90
+349,23-Khailkalan,Khailkalan,239,Hameed,Raseed,Khailkalan,9548285770,Residential Self ,109,109,109,109,311,311
+350,23-Khailkalan,Khailkalan,240,Maksud,Sarajudin,Khailkalan,-,Residential Self ,51,51,51,51,369,369
+351,23-Khailkalan,Khailkalan,241,Sabeer,Ramjani,Khailkalan,9917102829,Residential Self ,44,0,44,0,376,0
+352,23-Khailkalan,Khailkalan,242,Nasebudin,Karimudin,Khailkalan,-,Residential Self ,51,2353,51,942,369,4114
+353,23-Khailkalan,Khailkalan,242/1,Imrana,Irshad,Khailkalan,8439862055,Residential Self ,110,110,110,110,310,310
+354,23-Khailkalan,Khailkalan,242/1A,Mohd saleem,Hameed,Khailkalan,-,Residential Self ,55,0,55,0,365,0
+355,23-Khailkalan,Khailkalan,242/2,Kayyum,Shabera,Khailkalan,-,Residential Self ,330,7733,330,7733,0,0
+356,23-Khailkalan,Khailkalan,242/2A,Mohd vakil,Said,Khailkalan,9012267421,Residential Self ,55,55,55,55,365,365
+357,23-Khailkalan,Khailkalan,242/3A,Hasreen,Maksud,Khailkalan,7505662020,Residential Self ,55,55,55,55,365,365
+358,23-Khailkalan,Khailkalan,242/4,Rais,Ismail,Khailkalan,8267933401,Residential Self ,77,77,77,77,343,343
+359,23-Khailkalan,Khailkalan,242/5,Naseem,Sadeek,Khailkalan,9368532522,Residential Self ,88,88,88,88,332,332
+360,23-Khailkalan,Khailkalan,242/5A,Inam,Sadeek,Khailkalan,9917748838,Residential Self ,88,88,88,88,332,332
+361,23-Khailkalan,Khailkalan,242/6,Ahsan,Sadeek,Khailkalan,8439492753,Residential Self ,77,77,77,77,420,420
+362,23-Khailkalan,Khailkalan,242/7,Nafees,Vajeer,Khailkalan,-,Residential Self ,330,7733,330,6020,90,390
+363,23-Khailkalan,Khailkalan,242/8,Sarfaraj,Ayyub,Khailkalan,-,Residential Self ,55,55,55,55,365,365
+364,23-Khailkalan,Khailkalan,242/9,Ajaj,Ayyub,Khailkalan,-,Residential Self ,55,55,55,55,332,2676
+365,23-Khailkalan,Khailkalan,242/9A,Mohd saleem,Raseed Ahmad,Khailkalan,-,Residential Self ,88,1399,88,1401,0,0
+366,23-Khailkalan,Khailkalan,242/11,Saleem Ahamd,Haji Hafijudin,Khailkalan,9837450745,Residential Self ,308,647,308,647,112,224
+367,23-Khailkalan,Khailkalan,243,Habib,Nanu,Khailkalan,9917571320,Residential Self ,61,128,61,128,420,1640
+368,23-Khailkalan,Khailkalan,243/1,SAHJAD,NIZAMU,Khailkalan,-,Residential Self ,48,48,48,48,372,372
+369,23-Khailkalan,Khailkalan,243/1A,Nafeesa,Naseem,Khailkalan,9528508766,Residential Self ,55,55,55,55,420,420
+370,23-Khailkalan,Khailkalan,243/2,Niyahidin,Hamidulla,Khailkalan,-,Residential Self ,48,159,48,159,372,1096
+371,23-Khailkalan,Khailkalan,243/3,Haneef,Raseed,Khailkalan,9897126603,Residential Self ,97,97,97,97,323,323
+372,23-Khailkalan,Khailkalan,243/4A,Irfana,Haji kaseem,Khailkalan,9996367867,Residential Self ,55,116,55,116,0,0
+373,23-Khailkalan,Khailkalan,244,"Khurseeda ,Ikram, kasim",Naseer,Khailkalan,8171105201,Residential Self ,120,1373,120,1373,300,2100
+374,23-Khailkalan,Khailkalan,245,Gaffur,Salimudin,Khailkalan,8630968779,Residential Self ,55,55,55,55,420,420
+375,23-Khailkalan,Khailkalan,246,Nasibudin,Nijamudin,Khailkalan,7505476273,Residential Self ,61,0,61,0,359,3407
+376,23-Khailkalan,Khailkalan,246/1,Varees,Nasibudin,Khailkalan,9045121612,Residential Self ,44,44,44,44,376,376
+377,23-Khailkalan,Khailkalan,246/2,Sabeer,Nasibudin,Khailkalan,8126547799,Residential Self ,44,802,44,0,0,0
+378,23-Khailkalan,Khailkalan,247,Alihasan,Tulli,Khailkalan,-,Residential Self ,66,66,66,66,354,354
+379,23-Khailkalan,Khailkalan,248,Said,Vahid,Khailkalan,-,Residential Self ,45,150,45,150,420,1240
+380,23-Khailkalan,Khailkalan,248/1,Sajid,Vahid,Khailkalan,-,Residential Self ,44,44,44,44,376,376
+381,23-Khailkalan,Khailkalan,248/2,Raseed,Vahid,Khailkalan,-,Residential Self ,66,510,66,510,354,1950
+382,23-Khailkalan,Khailkalan,249,Sageer,Karamat,Khailkalan,9084207327,Residential Self ,132,806,132,806,420,2040
+383,23-Khailkalan,Khailkalan,249/1,Imran,Islam,Khailkalan,9997008046,Residential Self ,66,219,66,219,0,0
+384,23-Khailkalan,Khailkalan,250,jahida Begum,Lateef,Khailkalan,7467078957,Residential Self ,61,61,61,118,359,359
+385,23-Khailkalan,Khailkalan,251,"Islam, Inam, Dilshad, Rijwan, (na.ba. Furkan, Irshad,farman Najma",Sabeer,Khailkalan,-,Residential Self ,110,110,110,110,420,1515
+386,23-Khailkalan,Khailkalan,252,Ghasita,Risala,Khailkalan,9528301513,Residential Self ,61,128,61,128,359,718
+387,23-Khailkalan,Khailkalan,253,Janudin,Chuniya,Khailkalan,-,Residential Self ,61,971,61,971,359,2942
+388,23-Khailkalan,Khailkalan,253/1,Sherdin,Janudin,Khailkalan,9729230786,Residential Self ,110,1510,110,1510,310,2260
+389,23-Khailkalan,Khailkalan,254,Janudin,Chuniya,Khailkalan,-,-,0,4649,0,0,0,0
+390,23-Khailkalan,Khailkalan,255,Gafuran,Sareef,Khailkalan,9897871693,Residential Self ,55,256,55,256,0,0
+391,23-Khailkalan,Khailkalan,255/1,Gafuran,Sareef,Khailkalan,9897871693,Residential Self ,110,510,110,510,310,1200
+392,23-Khailkalan,Khailkalan,256,Nijamudin,Ghasita,Khailkalan,8755853792,Residential Self ,77,471,77,471,420,1640
+393,23-Khailkalan,Khailkalan,257,Said,Ghasita,Khailkalan,8755853792,Residential Self ,44,2253,44,1331,0,0
+394,23-Khailkalan,Khailkalan,258,Hafijudin,Badrudin,Khailkalan,6397576215,Residential Self ,77,1224,77,1225,343,2784
+395,23-Khailkalan,Khailkalan,258/1,Hafijudin,Badrudin,Khailkalan,6397576215,Commerial Self ,48,762,48,763,0,0
+396,23-Khailkalan,Khailkalan,259,Sabeer,Vajeer,Khailkalan,9368667758,Residential Self ,48,223,48,223,372,1448
+397,23-Khailkalan,Khailkalan,260,Sadeek,Vajeer,Khailkalan,-,Residential Self ,77,162,77,162,343,686
+398,23-Khailkalan,Khailkalan,261,Idresh,Raseed,Khailkalan,-,Residential Self ,73,153,73,153,347,694
+399,23-Khailkalan,Khailkalan,262,Sakeel,Sareef,Khailkalan,-,Residential Self ,330,3895,330,3891,90,390
+400,23-Khailkalan,Khailkalan,263,Aalamger,A.kareem,Khailkalan,8630039160,Residential Self ,79,166,79,166,341,682
+401,23-Khailkalan,Khailkalan,264,Alijan,Salmu,Khailkalan,8445009250,Residential Self ,73,1160,73,1160,347,2824
+402,23-Khailkalan,Khailkalan,265,Masuman,Riyasat,Khailkalan,8950118838,Residential Self ,48,48,48,48,372,372
+403,23-Khailkalan,Khailkalan,266,Akhtar,Ghasita,Khailkalan,-,Residential Self ,73,445,73,563,347,1902
+404,23-Khailkalan,Khailkalan,267,Mohd Safi,Abdul Gaffur,Khailkalan,9760294494,Residential Self ,150,0,150,0,270,0
+405,23-Khailkalan,Khailkalan,268,"Ahsan,Mohd. Yasin, Akbar",Jenuddin,Khailkalan,9557412170,Residential Self ,87,183,87,183,333,2465
+406,23-Khailkalan,Khailkalan,269,Seeda,Rasulla,Khailkalan,9927476664,Residential Self ,61,578,61,579,420,2640
+407,23-Khailkalan,Khailkalan,270,Sarifan,Rahmat,Khailkalan,9917971185,Residential Self ,48,48,48,48,372,372
+408,23-Khailkalan,Khailkalan,271,Nisha,Ahamdulla,Khailkalan,-,Residential Self ,165,165,165,165,0,0
+409,23-Khailkalan,Khailkalan,272,Mehraj,Kalan,Khailkalan,-,Residential Self ,87,0,87,0,333,0
+410,23-Khailkalan,Khailkalan,273,Tajudin,Kalan,Khailkalan,-,Residential Self ,87,0,87,0,420,0
+411,23-Khailkalan,Khailkalan,274,Sareef,Jumma,Khailkalan,7819925381,Residential Self ,165,165,165,165,255,255
+412,23-Khailkalan,Khailkalan,275,Baseer,Jumma,Khailkalan,9758369343,Residential Self ,330,3130,330,3130,90,390
+413,23-Khailkalan,Khailkalan,276,Sageeran,Noormohmmad,Khailkalan,-,Residential Self ,264,2035,264,2090,0,0
+414,23-Khailkalan,Khailkalan,276/1,Haneef,Noormohmmad,Khailkalan,7417778317,Residential Self ,77,471,77,471,420,2040
+415,23-Khailkalan,Khailkalan,277,Noordin,Shakur,Khailkalan,8218807146,Residential Self ,77,0,77,0,343,0
+416,23-Khailkalan,Khailkalan,277/1,Umardin,a. Shakur,Khailkalan,-,Residential Self ,110,0,110,0,310,0
+417,23-Khailkalan,Khailkalan,277/2,Islam,Shakur,Khailkalan,-,Residential Self ,77,77,77,77,420,420
+418,23-Khailkalan,Khailkalan,277/3,Saleem,Tajudin,Khailkalan,-,Residential Self ,66,66,66,66,0,0
+419,23-Khailkalan,Khailkalan,277/4,Naseem,Tajudin,Khailkalan,-,Residential Self ,77,77,77,77,343,343
+420,23-Khailkalan,Khailkalan,277/5,Kasim,Tajudin,Khailkalan,-,Residential Self ,55,0,55,0,365,0
+421,23-Khailkalan,Khailkalan,278,Baseer,Yaseen,Khailkalan,-,Residential Self ,48,2476,48,2477,0,0
+422,23-Khailkalan,Khailkalan,279,Meerhasan,Ali hasan,Khailkalan,8126546655,Residential Self ,85,0,85,534,335,1615
+423,23-Khailkalan,Khailkalan,279/1,Rahisudin,Ali hasan,Khailkalan,-,Residential Self ,150,1765,150,1766,270,1600
+424,23-Khailkalan,Khailkalan,280,Nadeem Ansari,Salim Ansari,Khailkalan,-,Residential Self ,73,0,73,0,420,0
+425,23-Khailkalan,Khailkalan,281,"Yaseen, Sajid",Peeru,Khailkalan,-,Residential Self ,73,153,73,153,347,694
+426,23-Khailkalan,Khailkalan,280/1,Kayyum,Jahur,Khailkalan,-,Residential Self ,55,272,55,256,0,0
+427,23-Khailkalan,Khailkalan,281/1,Sadda,Peeru,Khailkalan,-,Residential Self ,264,264,264,264,256,0
+428,23-Khailkalan,Khailkalan,282,Jahur,Senda,Khailkalan,-,Residential Self ,45,45,45,45,375,375
+429,23-Khailkalan,Khailkalan,283,Sadeek,Vajeer,Khailkalan,-,Residential Self ,48,455,48,455,372,2304
+430,23-Khailkalan,Khailkalan,283/1,Sadda,Fatta,Khailkalan,8439856319,Residential Self ,85,85,85,85,335,2706
+431,23-Khailkalan,Khailkalan,283/2,Muskeem,Sadda,Khailkalan,9760794771,Residential Self ,77,471,77,471,0,0
+432,23-Khailkalan,Khailkalan,284,Raseed,Fatta,Khailkalan,9897766598,Residential Self ,87,825,87,825,420,2640
+433,23-Khailkalan,Khailkalan,285,Safeek,Gaffur,Khailkalan,-,Residential Self ,48,48,48,48,420,420
+434,23-Khailkalan,Khailkalan,285/1,Tofeek,Gaffur,Khailkalan,-,Residential Self ,55,55,55,55,0,0
+435,23-Khailkalan,Khailkalan,286,"Sageeran ,Nafees, Mustkeem, Harun, ajij",Majeed,Khailkalan,-,Residential Self ,165,0,165,0,255,0
+436,23-Khailkalan,Khailkalan,286/1,Aalim,Sabeer,Khailkalan,9639520124,Residential Self ,48,370,48,370,372,2052
+437,23-Khailkalan,Khailkalan,286/2,"Irfan,Mustfa",Abdul Rahman,Khailkalan,8168153504,Residential Self ,61,128,61,128,420,4335
+438,23-Khailkalan,Khailkalan,286/3,"Mohd hasan, Ahsan, Mustkeem",Ahmad hasan,Khailkalan,8864908006,Residential Self ,350,350,350,350,347,347
+439,23-Khailkalan,Khailkalan,286/4,Jahid,Salmu,Khailkalan,9671400982,Residential Self ,48,565,48,565,372,2556
+440,23-Khailkalan,Khailkalan,286/5,Nanha,Habib,Khailkalan,9520853911,Residential Self ,87,183,87,183,333,666
+441,23-Khailkalan,Khailkalan,286/6,Ilyash,Meda,Khailkalan,844923888,Residential Self ,87,1196,87,1196,333,2500
+442,23-Khailkalan,Khailkalan,286/6A,Muskeem,Meeda,Khailkalan,9897932814,Residential Self ,87,671,87,671,333,1818
+443,23-Khailkalan,Khailkalan,286/7,Said,Habib,Khailkalan,8279964483,Residential Self ,48,159,48,159,372,1096
+444,23-Khailkalan,Khailkalan,286/8,Islam,Majeed,Khailkalan,9557032276,Residential Self ,73,153,73,153,347,694
+445,23-Khailkalan,Khailkalan,286/8A,Shahnaj,umarshad s% jamil,Khailkalan,9675434835,Residential Self ,110,1297,110,1297,0,0
+446,23-Khailkalan,Khailkalan,286/8B,Rihana,Intjar,Khailkalan,-,Residential Self ,88,1036,88,1040,332,2236
+447,23-Khailkalan,Khailkalan,286/9,Shamser Ahmad,Mohd yameen,Khailkalan,8267997331,Residential Self ,48,101,48,101,420,936
+448,23-Khailkalan,Khailkalan,286/9A,Dilavar,Ibrahim,Khailkalan,8791592000,Residential Self ,264,1224,264,1224,0,0
+449,23-Khailkalan,Khailkalan,286/9A/1,Shah aalan,Khalif Ahmad,Khailkalan,7520075900,Residential Self ,242,3373,242,3373,178,2204
+450,23-Khailkalan,Khailkalan,286/9B,Haneef,Vahid,Khailkalan,7300981905,Residential Self ,61,61,61,61,359,359
+451,23-Khailkalan,Khailkalan,286/9C,Shahnaj,Tahir A.,Khailkalan,7078868004,Residential Self ,182,1110,182,1110,238,1130
+452,23-Khailkalan,Khailkalan,286/9H,"Rais, Najim, Irfan",Saleem,Khailkalan,-,Residential Self ,110,231,110,231,0,0
+453,23-Khailkalan,Khailkalan,286/11,Badulla Kha,Ahamdulla,Khailkalan,8923652163,Residential Self ,87,899,87,890,420,2940
+454,23-Khailkalan,Khailkalan,286/11A,Sugra,Haji Hafeej,Khailkalan,6395221065,Residential Self ,77,1224,77,1225,343,2784
+455,23-Khailkalan,Khailkalan,286/11B,Saleem,Mohd Rahman,Khailkalan,8755246400,Residential Self ,66,139,66,139,354,708
+456,23-Khailkalan,Khailkalan,286/12,Seedu,Hamidulla,Khailkalan,9557751210,Residential Self ,48,159,48,159,372,1096
+457,23-Khailkalan,Khailkalan,286/12A,Inam,Mustfa,Khailkalan,6396116483,Residential Self ,48,48,48,48,372,372
+458,23-Khailkalan,Khailkalan,286/12B,Safeek,Samaydin,Khailkalan,9557417072,Residential Self ,44,268,44,268,376,1820
+459,23-Khailkalan,Khailkalan,286/12C,Hameed,Samaydin,Khailkalan,9012137171,Residential Self ,44,145,44,145,376,1108
+460,23-Khailkalan,Khailkalan,286/12D,Rihana,Mustafa,Khailkalan,9634495886,Residential Self ,165,165,165,165,0,0
+461,23-Khailkalan,Khailkalan,286/12E,Shabana,Sameem,Khailkalan,7417294076,Residential Self ,88,292,88,292,332,976
+462,23-Khailkalan,Khailkalan,286/12F,A. Hameed,Samaydin,Khailkalan,9634495886,Residential Self ,44,339,44,417,0,0
+463,23-Khailkalan,Khailkalan,287,Sherdin,Gaffur,Khailkalan,-,Residential Self ,48,101,48,101,372,744
+464,23-Khailkalan,Khailkalan,287/1,Kasim,Naseem,Khailkalan,9996367867,Residential Self ,121,128,121,254,299,598
+465,23-Khailkalan,Khailkalan,288,Sameem,Yaseen,Khailkalan,-,Residential Self ,121,254,121,128,359,718
+466,23-Khailkalan,Khailkalan,289,Sameem,a. Rahman,Khailkalan,9518011142,Residential Self ,73,1160,73,1160,347,3358
+467,23-Khailkalan,Khailkalan,290,"Khalid, Kadir,Aabid, Fajil",Altaf Urf Babu,Khailkalan,9760749381,Residential Self ,145,2303,145,2305,275,2116
+468,23-Khailkalan,Khailkalan,291,Khurseeda,Sareef,Khailkalan,8755534667,Residential Self ,87,87,87,0,333,333
+469,23-Khailkalan,Khailkalan,292,Fareeda,Babu,Khailkalan,9528474247,Residential Self ,55,256,55,257,365,1420
+470,23-Khailkalan,Khailkalan,293,Nafeesa,Sageer,Khailkalan,9306690371,Residential Self ,97,450,97,450,323,1252
+471,23-Khailkalan,Khailkalan,294,Haneef,Rakha,Khailkalan,-,Residential Self ,121,254,121,254,299,598
+472,23-Khailkalan,Khailkalan,295,Saleem,Sareef,Khailkalan,-,Residential Self ,73,0,73,0,0,0
+473,23-Khailkalan,Khailkalan,296,A. Gaffar urf Chandu,Akhlac,Khailkalan,9045135657,Residential Self ,97,1144,97,1144,323,2164
+474,23-Khailkalan,Khailkalan,297,"Khursida ,Shalim","Shalim ,Mahrajudin",Khailkalan,-,Residential Self ,132,0,132,0,289,0
+475,23-Khailkalan,Khailkalan,298,Malika,Aashiq,Khailkalan,6395625717,Residential Self ,87,1028,87,1028,333,2244
+476,23-Khailkalan,Khailkalan,299,Sadda,Fatta,Khailkalan,9027813129,Residential Self ,87,404,87,404,333,1292
+477,23-Khailkalan,Khailkalan,300,Akhtar,Shako,Khailkalan,7217285125,Residential Self ,87,531,87,531,333,1605
+478,23-Khailkalan,Khailkalan,301,Naseema,Mahfuj,Khailkalan,-,Residential Self ,61,1478,61,1479,359,3682
+479,23-Khailkalan,Khailkalan,302,Naseem,Yusuf,Khailkalan,-,Residential Self ,61,1478,61,3117,0,0
+480,23-Khailkalan,Khailkalan,303,"Mahboob ahmad, Mohd akbar",Naseer Ahmad,Khailkalan,9837767210,Residential Self ,45,45,45,45,375,375
+481,23-Khailkalan,Khailkalan,304,Baseran,Tulla,Khailkalan,9012888660,Residential Self ,48,223,48,223,420,1640
+482,23-Khailkalan,Khailkalan,305,Nafees,Ismail,Khailkalan,-,Residential Self ,48,0,48,0,372,0
+483,23-Khailkalan,Khailkalan,306,Sareef Ahmad,Ramjani,Khailkalan,7060919235,Residential Self ,200,200,200,200,220,220
+484,23-Khailkalan,Khailkalan,307,Lateef,Bundu,Khailkalan,9997926222,Residential Self ,48,223,48,223,372,1448
+485,23-Khailkalan,Khailkalan,308,Ikram,Sadeek,Khailkalan,8791740871,Residential Self ,97,97,97,1544,323,2588
+486,23-Khailkalan,Khailkalan,309,A. rahman,Sadeek,Khailkalan,-,Residential Self ,121,2929,121,2929,299,2816
+487,23-Khailkalan,Khailkalan,310,A. Kareem,Sadeek,Khailkalan,9045469994,Residential Self ,97,592,97,640,323,1555
+488,23-Khailkalan,Khailkalan,310/1,Ikbal,Sadeek,Khailkalan,8265809553,-,61,1409,61,1318,0,0
+489,23-Khailkalan,Khailkalan,311,Haseena,Sakeel Ahmad,Khailkalan,9897871693,Residential Self ,792,9338,792,9339,0,0
+490,23-Khailkalan,Khailkalan,311/1,Sabeer,Ismail,Khailkalan,9012141516,Residential Self ,109,229,109,244,311,622
+491,23-Khailkalan,Khailkalan,312,Intiyajan,Ikram,Khailkalan,9045277030,Residential Self ,73,445,73,445,347,2356
+492,23-Khailkalan,Khailkalan,313,Intiyajan,Ikram,Khailkalan,9045277030,Commerial Self ,121,738,121,738,0,0
+493,23-Khailkalan,Khailkalan,313/1,Chandra,Mukhtar Singh,Khailkalan,-,-,0,0,0,0,0,0
+494,23-Khailkalan,Khailkalan,314,Mohd Aslam,A. hasan,Khailkalan,7060590075,Residential Self ,73,73,73,73,420,466
+495,23-Khailkalan,Khailkalan,314/1,Mohd Aslam,A. hasan,Khailkalan,7060590075,Residential Self ,24,228,0,0,0,0
+496,23-Khailkalan,Khailkalan,315,Nafees Ahmad,Abdul Hameed Urf meeda,Khailkalan,9837447000,Residential Self ,110,1510,110,1510,310,2260
+497,23-Khailkalan,Khailkalan,37,Ashfak,Ismail,Khailkalan,-,-,44,605,44,605,0,0
+498,23-Khailkalan,Khailkalan,286/12P,Khurseda,Baseer,Khailkalan,8630789795,Residential Self ,110,1043,110,1043,420,2420
+499,23-Khailkalan,Khailkalan,315/1,Intjar,Majeed,Khailkalan,-,Residential Self ,110,0,110,0,310,0
+500,23-Khailkalan,Khailkalan,289/1,Mohd Shahid urf Kalu,Niyaj,Khailkalan,8791524140,Residential Self ,48,48,48,48,0,0
+501,23-Khailkalan,Khailkalan,313/2,Mohd Murtaja,Mangta,Khailkalan,9639605795,Residential Self ,200,662,200,662,220,640
+502,23-Khailkalan,Khailkalan,286/12G,Dinmohmmad Urf dinu,Gyasudin,Khailkalan,-,-,120,1373,120,1424,300,1980
+503,23-Khailkalan,Khailkalan,92/2,"Jubaid  ,Mohd aabad","Mohd Aabad ,A. Gaffur",Khailkalan,-,-,100,1143,100,1143,0,0
+504,23-Khailkalan,Khailkalan,286/12H,Sanjeeda,Jahur Ahmad,Khailkalan,-,-,120,120,120,120,300,300
+505,23-Khailkalan,Khailkalan,173/1,Meena,Idrish,Khailkalan,8630880486,Residential Self ,200,2287,200,2270,220,1500
+506,23-Khailkalan,Khailkalan,47/1,Mahmud,Ahmad hasan,Khailkalan,-, -,600,6862,600,6862,0,0
+507,23-Khailkalan,Khailkalan,52/3,Umardin,Jhandu,Khailkalan,9837155199,Residential Self ,300,3430,300,3430,0,0
+508,23-Khailkalan,Khailkalan,289/1,Rukhsana,Shokin,Khailkalan,-,-,120,1373,120,1373,0,0
+509,23-Khailkalan,Khailkalan,242/1B,Jatuin,Sabeer,Khailkalan,-,-,200,200,200,200,220,220
+510,23-Khailkalan,Khailkalan,131/A,Vakeel,Sabeer,Khailkalan,-,-,150,1425,150,1425,420,2640
+511,23-Khailkalan,Khailkalan,131/B,Shahjad,Sabeer,Khailkalan,-,-,150,1159,150,1159,0,0
+512,23-Khailkalan,Khailkalan,131/C,Matlub,Sabeer,Khailkalan,-,-,150,0,150,0,270,0
+513,23-Khailkalan,Khailkalan,83/1,Javed,Irshad,Khailkalan,-,-,100,610,100,610,320,1540
+514,23-Khailkalan,Khailkalan,166/1,Aneesa,Alimudin,Khailkalan,9897382421,Residential Self ,300,3430,300,3430,0,0
+515,23-Khailkalan,Khailkalan,176/3A,"Aasiya ,Irfan,ikram,irfan,sareef,mahboob",Sareef,Khailkalan,-,-,300,1831,300,1831,120,540
+516,23-Khailkalan,Khailkalan,279/B,Noorhasan,Alihasan,Khailkalan,-,-,150,0,150,0,0,0
+517,23-Khailkalan,Khailkalan,279/C,Islam,Alihasan,Khailkalan,-,-,150,1718,150,1718,0,0
+518,23-Khailkalan,Khailkalan,279/E,Meerhasan,Alihasan,Khailkalan,-,-,150,917,150,150,270,1290
+519,23-Khailkalan,Khailkalan,279/F,Shokin,Alihasan,Khailkalan,-,-,150,697,150,697,270,790
+520,23-Khailkalan,Khailkalan,50,Vaseem,Barkat urf babu,Khailkalan,-,-,100,100,100,100,0,0
+521,23-Khailkalan,Khailkalan,50/1,Sameem,Barkat urf babu,Khailkalan,-,-,100,100,100,100,0,0
+522,23-Khailkalan,Khailkalan,242/3K,Sabeela,H.saleem,Khailkalan,-,-,400,1324,400,1324,0,0
+523,23-Khailkalan,Khailkalan,242/4K,"Sabeela ,Rukhsana ,Aaysha","H.saleem ,Farukh ,Vaseem",Khailkalan,-,-,600,1986,600,1986,0,0
+524,23-Khailkalan,Khailkalan,242/B,Sabeer Ahmad,Kala,Khailkalan,-,-,250,1746,250,250,0,0
+525,23-Khailkalan,Khailkalan,242/3L,Sabnam,Rais,Khailkalan,-,-,200,200,200,200,220,220
+526,23-Khailkalan,Khailkalan,242/E,Sajda Praveen,Intjar Ahmad,Khailkalan,-,-,250,2373,250,2373,170,840
+527,23-Khailkalan,Khailkalan,242/3BD,Jubeda,Saleem,Khailkalan,-,-,200,1221,200,1221,220,1040
+528,23-Khailkalan,Khailkalan,331/1,Rahat,Jamser Ahmad,Khailkalan,-,-,150,1159,150,1159,0,0
+529,23-Khailkalan,Khailkalan,242/3M,Mahboob Ali,Ameer ahmad,Khailkalan,-,-,150,1425,150,1425,270,1440
+530,23-Khailkalan,Khailkalan,242/3B,"Munija ,Imrana","Mohd Ikram ,Mohd Kayyum",Khailkalan,-,-,100,100,100,100,420,3240
+531,23-Khailkalan,Khailkalan,242/5P,Shamseeda,Ikram,Khailkalan,-,-,200,0,200,0,220,0
+532,23-Khailkalan,Khailkalan,306/1,"Murslin, Umardeen",Famudeen,Khailkalan,8433120462,-,250,1527,250,1527,170,790
+533,23-Khailkalan,Khailkalan,187/1,Sitara,w/o Intajaar,Khailkalan,8439414060,-,100,771,100,771,0,0
+534,23-Khailkalan,Khailkalan,242/1D,Shokeen,Janudin,Khailkalan,-,-,100,100,100,100,320,320
+535,23-Khailkalan,Khailkalan,176/3AC,Haroon ,Sageer,Khailkalan,8266996403,-,200,1221,200,1221,220,940
+536,23-Khailkalan,Khailkalan,242/3BD,Smt Jubeda,w/o Saleem,Khailkalan,9311529193, -,200,1221,200,200,0,0
+537,23-Khailkalan,Khailkalan,242/4B,FURKANA,KOSAR,Khailkalan,-, -,454,1502,454,1502,0,0
+538,23-Khailkalan,Khailkalan,242/4D,FURKANA,KOSAR,Khailkalan,-, -,726,2404,726,2404,0,0
+539,23-Khailkalan,Khailkalan,242/3N,DILSHAD,HAMEED,Khailkalan,-, -,78,0,78,0,343,0
+540,23-Khailkalan,Khailkalan,242/4F,SABILA,SHERDDIN,Khailkalan,-, -,454,1502,454,1502,0,0
+541,23-Khailkalan,Khailkalan,242/4C,IMRANA,GAYYUR,Khailkalan,-, -,454,1502,454,1502,0,0
+542,23-Khailkalan,Khailkalan,242/4A,MOHD.ISMIEL,RASHID AHMAD,Khailkalan,-, -,76,0,76,0,344,0
+543,23-Khailkalan,Khailkalan,242/11B,TAHIR,HABIB AHMAD,Khailkalan,-, -,136,451,136,451,284,568
+544,23-Khailkalan,Khailkalan,286/12J,KANIJA W/O NAFEES,NAFEES S/O SARIF,Khailkalan,-, -,156,0,95,315,325,955
+545,23-Khailkalan,Khailkalan,6//1,INAM,RASHID,Khailkalan,-, -,110,364,110,354,0,0
+546,23-Khailkalan,Khailkalan,242/4AC,NISHA,JAMSHED,Khailkalan,-, -,121,254,121,254,420,420
+547,23-Khailkalan,Khailkalan,242/4AB,MOHD.RASHID,RSHID AHMAD,Khailkalan,-, -,156,0,156,0,270,0

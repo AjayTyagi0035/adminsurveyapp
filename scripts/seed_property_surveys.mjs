@@ -4,7 +4,7 @@ import dotenv from 'dotenv'
 
 
 dotenv.config()
-const csvPath = process.argv[2] || 'public/Ward_18.csv'
+const csvPath = process.argv[2] || 'public/Ward_25.csv'
 const DATABASE_URL = process.env.DATABASE_URL
 if (!DATABASE_URL) {
   console.error('Please set DATABASE_URL environment variable')
@@ -55,7 +55,7 @@ function generateHouseNo(index) {
     n = Math.floor(n / 26)
   }
 
-  return `18${result}`
+  return `25${result}`
 }
 async function main() {
   const data = fs.readFileSync(csvPath, 'utf8')
@@ -88,10 +88,10 @@ try {
   (row['MOHALLA NAME'] || '').toString().trim()
 
 const mohalla_id =
-  old_moholla_name === 'Aal Darmayan'
-    ? 27
-    : old_moholla_name === 'Zer Ansariyan'
-    ? 30
+  old_moholla_name === 'Afganan'
+    ? 38
+    : old_moholla_name === 'Afgnan'
+    ? 36
     : null;
 
 const address =
@@ -205,7 +205,7 @@ const address =
     [
   1,
   1,
-  18,
+  25,
   mohalla_id,
   old_moholla_name,
   old_house_no || null,
